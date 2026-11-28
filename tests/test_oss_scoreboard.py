@@ -57,10 +57,23 @@ class OssScoreboardTests(unittest.TestCase):
         )
 
     def test_readme_company_table_matches_snapshot(self):
-        section = self.readme.split("#### By company group", 1)[1].split("#### Selected Engineering Impact", 1)[0]
+        sections = re.findall(
+            r"^#### By company group[^\n]*\n(.*?)(?=^#{1,4} |\Z)",
+            self.readme,
+            re.MULTILINE | re.DOTALL,
+        )
+        self.assertEqual(len(sections), 1, "Expected one company scoreboard section")
+        tables = re.findall(
+            r"^\| Organization / Company \| GitHub Owner \| Merged \| Scope \| Repositories & Focus \|[ \t]*\n"
+            r"\|(?:[ \t]*:?-+:?[ \t]*\|){5}[ \t]*\n"
+            r"((?:^\|[^\n]*\|[ \t]*(?:\n|$))+)",
+            sections[0],
+            re.MULTILINE,
+        )
+        self.assertEqual(len(tables), 1, "Expected one contiguous company scoreboard table")
         matches = re.findall(
             r"^\| \[([^]]+)\]\([^)]+\) \| ([^|]+) \| (\d+) \| (Target Company|External Org|External OSS) \|",
-            section,
+            tables[0],
             re.MULTILINE,
         )
         target_dict = {m[0]: int(m[2]) for m in matches if m[3] == "Target Company"}
@@ -76,22 +89,38 @@ class OssScoreboardTests(unittest.TestCase):
         self.assertGreaterEqual(external_total, total)
 
     def test_five_cases_are_backed_by_merged_prs_and_tests(self):
-        section = self.readme.split("#### Selected Engineering Impact", 1)[1].split("### More projects", 1)[0]
+        sections = re.findall(
+            r"^### +Selected engineering impact[ \t]*\n(.*?)(?=^#{1,3} |\Z)",
+            self.readme,
+            re.MULTILINE | re.DOTALL,
+        )
+        self.assertEqual(len(sections), 1, "Expected one selected engineering impact section")
+        entries = re.split(r"^#### +[^\n]+$", sections[0], flags=re.MULTILINE)[1:]
         cases = self.data["selected_case_studies"]
         records = {record["url"]: record for record in self.data["merge_evidence"]}
         self.assertEqual(len(cases), 5)
-        self.assertIn(f'Five case studies selected from those {self.data["total"]} public external merges (including {self.data["company_total"]} target company merges)', section)
-        self.assertEqual(len({case["url"] for case in cases}), 5)
-        self.assertEqual(section.count("<summary>"), 5)
-        self.assertEqual(section.count("</details>"), 5)
+        self.assertEqual(len(entries), len(cases))
+        self.assertEqual(len({case["url"] for case in cases}), len(cases))
+
         for case in cases:
-            self.assertIn(case["url"], records)
-            self.assertIn(case["url"], section)
-            self.assertRegex(case["merge_commit"], r"^[0-9a-f]{40}$")
-            self.assertTrue(case["test_paths"])
-            repo = records[case["url"]]["repo"]
-            for path in case["test_paths"]:
-                self.assertIn(f'https://github.com/{repo}/blob/{case["merge_commit"]}/{path}', section)
+            with self.subTest(pr=case["url"]):
+                url = case["url"]
+                self.assertIn(url, records)
+                self.assertTrue(records[url]["merged"])
+                self.assertEqual(case["merge_commit"], records[url]["merge_commit"])
+                self.assertRegex(case["merge_commit"], r"^[0-9a-f]{40}$")
+                self.assertTrue(case["test_paths"])
+                matches = [entry for entry in entries if f"]({url})" in entry]
+                self.assertEqual(len(matches), 1)
+                entry = matches[0]
+                # One showcased merge per case; its immutable tests belong with it.
+                self.assertEqual(
+                    [item["url"] for item in cases if f"]({item['url']})" in entry],
+                    [url],
+                )
+                for path in case["test_paths"]:
+                    target = f"https://github.com/{records[url]['repo']}/blob/{case['merge_commit']}/{path}"
+                    self.assertIn(f"]({target})", entry)
 
 
 if __name__ == "__main__":
