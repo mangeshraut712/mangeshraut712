@@ -1,6 +1,6 @@
 {
-  "checked_on": "2026-11-28",
-  "source": "The November 23 scoped search returned 99 distinct public merged PRs, with three previously verified records carried forward. Canonical refreshes added AWS VAMS #1822, AWS MCP #5079, and IBM Carbon #24019, for 105 entries in external_merge_evidence; the November 28 canonical refresh added AWS VAMS #2078, for 106 entries.",
+  "checked_on": "2026-11-29",
+  "source": "November 29, 2026: the paginated public GitHub merged-PR search matched all 106 external_merge_evidence URLs after the documented owner exclusions.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
   "external_merged_total": 106,

@@ -107,13 +107,13 @@ VAD figures are from the [Sep 11, 2026 CI run](https://github.com/mangeshraut712
 106 / 150  ██████████████░░░░░░  70.7%
 ```
 
-As of **November 28, 2026 (IST)**, GitHub records **106 public external merges**, including **86 company-allowlist merges**, with **44 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
+As of **November 29, 2026 (IST)**, GitHub records **106 public external merges**, including **86 company-allowlist merges**, with **44 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
 
 The latest merge, [AWS VAMS #2078](https://github.com/awslabs/visual-asset-management-system/pull/2078), fixes File Manager tests selecting a folder instead of a same-named file. [IBM Carbon #24019](https://github.com/carbon-design-system/carbon/pull/24019) fixes a date picker that would not reopen after Enter or Escape. [AWS MCP #5079](https://github.com/awslabs/mcp/pull/5079) fixes OpenAPI MCP Server setup examples so they match its stdio behavior, including a Windows JSON example that now parses. [AWS VAMS #1822](https://github.com/awslabs/visual-asset-management-system/pull/1822) fixes false test expiry after a delay between collection and execution. Other recent maintainer merges include [Intel LLVM #23734](https://github.com/intel/llvm/pull/23734) and [AWS Stickler #556](https://github.com/awslabs/stickler/pull/556).
 
 #### By company group and open-source organization (allowlist & ecosystem scoreboard)
 
-The November 23 audit matched 99 pull request URLs to GitHub’s public merged-PR search and carried forward three previously verified entries from outside this refresh’s read scope. The November 24, 25 and 28 refreshes add four independently verified merges to that baseline. Of the 106 [recorded merges](data/oss-scoreboard.json), 86 belong to the company allowlist and 20 to the wider ecosystem. The 150-merge goal uses the full external count.
+On November 29, 2026 (IST), GitHub’s public merged-PR search matched all 106 [recorded pull requests](data/oss-scoreboard.json) by URL after the profile’s owner exclusions. The company allowlist accounts for 86 merges and the wider ecosystem for 20. The 150-merge goal includes both groups.
 
 | Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
 | :--- | :--- | ---: | :---: | :--- |
@@ -152,7 +152,7 @@ The November 23 audit matched 99 pull request URLs to GitHub’s public merged-P
 
 <br>
 
-Checked November 25, 2026 (IST). A two-page GitHub search returned 105 public upstream merges by `mangeshraut712` in the scoreboard scope. None was under the checked owners for these 11 groups. This is a watchlist, not a count of approvals: passing individual checks or a fix merged under another author does not count as a first merge.
+As of November 29, 2026 (IST), none of the 106 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |
