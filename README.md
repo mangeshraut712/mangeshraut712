@@ -326,7 +326,7 @@ xychart-beta
 <details>
 <summary><b>In review</b> — open upstream pull requests</summary>
 
-[View current open upstream PRs on GitHub](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface&type=pullrequests). Review status changes independently of merge counts; use the live list for current feedback and pending work.
+GitHub search found **139 open public upstream PRs across 72 repositories** on November 29, 2026. [View the public inventory](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests). Open PRs are not counted as merged; check the live list for current review status.
 
 </details>
 
@@ -375,6 +375,10 @@ Figures from the [repository's GitHub snapshot](data/github-snapshot.json), coll
 | All-time contributions | 9,104 |
 
 The calendar total and activity-type counts are separate GitHub measures; the rows are not presented as a sum.
+
+The [public contribution graph](https://github.com/users/mangeshraut712/contributions) has since passed **8,000 rolling-year contributions**. The table above preserves the earlier timestamped snapshot for comparison.
+
+**Public repository inventory · November 29, 2026:** **137 repositories** on this account: [46 original repositories](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) and [91 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories).
 
 <p align="center">
   <a href="https://github.com/mangeshraut712?tab=overview&from=2021-01-01&to=2026-12-31">Contribution graph</a>
