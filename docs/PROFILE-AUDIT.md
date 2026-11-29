@@ -157,3 +157,9 @@ The ledger records **108 public external merges**, including **88 company-allowl
 [#2095](https://github.com/awslabs/visual-asset-management-system/pull/2095) preserves an empty path segment in vector indexing, [#2096](https://github.com/awslabs/visual-asset-management-system/pull/2096) uses the existing bucket-registration query for versioning, and [#2104](https://github.com/awslabs/visual-asset-management-system/pull/2104) re-indexes a file using its own exact key. All three PRs were authored by `mangeshraut712` and merged by `scheurik` into `development` at 02:20:52, 02:21:27 and 02:56:11 IST, respectively. Upstream tests were not rerun for this update; a merge does not establish a release.
 
 The ledger records **111 public external merges**, including **91 company-allowlist merges**, **108 organization-owned merges**, and **37 Amazon/AWS merges**. It covers **30 owners / organizations** and **47 repositories**, with **39 remaining** toward 150 (74.0%). This is an incremental verification of three canonical merge records.
+
+## November 30, 2026 (IST): Supergateway Docker runtime upgrade, 112 external merges
+
+[Supergateway #398](https://github.com/supercorp-ai/supergateway/pull/398) updates the Node.js runtime in its Docker images from 20 to 24. Authored by `mangeshraut712`, it was merged by `Nedomas` into `main` at 03:34:15 IST as `3a0f517b1db2566455d08b5ca05ad803d0c6eb8a`. The PR reports Linux ARM64 Docker checks for its three image variants; those checks were not rerun for this update. A release was not verified.
+
+The ledger now records **112 public external merges**, including **91 company-allowlist merges**, **21 wider-ecosystem merges** and **109 organization-owned merges**, across **31 owners / organizations** and **48 repositories**. **38** remain toward 150 (74.7%). Supergateway is outside the established company allowlist.

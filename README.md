@@ -104,16 +104,16 @@ VAD figures are from the [Sep 11, 2026 CI run](https://github.com/mangeshraut712
 ### Open-source contributions
 
 ```text
-111 / 150  ███████████████░░░░░  74.0%
+112 / 150  ███████████████░░░░░  74.7%
 ```
 
-As of **November 30, 2026 (IST)**, GitHub records **111 public external merges**, including **91 company-allowlist merges**, with **39 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
+As of **November 30, 2026 (IST)**, GitHub records **112 public external merges**, including **91 company-allowlist merges**, with **38 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
 
-The latest AWS VAMS merges preserve empty path segments in [vector indexing (#2095)](https://github.com/awslabs/visual-asset-management-system/pull/2095) and [file-search re-indexing (#2104)](https://github.com/awslabs/visual-asset-management-system/pull/2104), and use the existing [bucket-registration lookup for versioning (#2096)](https://github.com/awslabs/visual-asset-management-system/pull/2096). [AWS VAMS #2090](https://github.com/awslabs/visual-asset-management-system/pull/2090) and [#2093](https://github.com/awslabs/visual-asset-management-system/pull/2093) fix order-dependent vector-indexer tests and defer creating local files until downloads succeed. [AWS VAMS #2078](https://github.com/awslabs/visual-asset-management-system/pull/2078), fixes File Manager tests selecting a folder instead of a same-named file. [IBM Carbon #24019](https://github.com/carbon-design-system/carbon/pull/24019) fixes a date picker that would not reopen after Enter or Escape. [AWS MCP #5079](https://github.com/awslabs/mcp/pull/5079) fixes OpenAPI MCP Server setup examples so they match its stdio behavior, including a Windows JSON example that now parses. [AWS VAMS #1822](https://github.com/awslabs/visual-asset-management-system/pull/1822) fixes false test expiry after a delay between collection and execution. Other recent maintainer merges include [Intel LLVM #23734](https://github.com/intel/llvm/pull/23734) and [AWS Stickler #556](https://github.com/awslabs/stickler/pull/556).
+[Supergateway #398](https://github.com/supercorp-ai/supergateway/pull/398) updates the Node runtime shipped in the project’s Docker images from 20 to 24. Recent AWS VAMS merges preserve empty path segments in [vector indexing (#2095)](https://github.com/awslabs/visual-asset-management-system/pull/2095) and [file-search re-indexing (#2104)](https://github.com/awslabs/visual-asset-management-system/pull/2104), and use the existing [bucket-registration lookup for versioning (#2096)](https://github.com/awslabs/visual-asset-management-system/pull/2096). [AWS VAMS #2090](https://github.com/awslabs/visual-asset-management-system/pull/2090) and [#2093](https://github.com/awslabs/visual-asset-management-system/pull/2093) fix order-dependent vector-indexer tests and defer creating local files until downloads succeed. [AWS VAMS #2078](https://github.com/awslabs/visual-asset-management-system/pull/2078), fixes File Manager tests selecting a folder instead of a same-named file. [IBM Carbon #24019](https://github.com/carbon-design-system/carbon/pull/24019) fixes a date picker that would not reopen after Enter or Escape. [AWS MCP #5079](https://github.com/awslabs/mcp/pull/5079) fixes OpenAPI MCP Server setup examples so they match its stdio behavior, including a Windows JSON example that now parses. [AWS VAMS #1822](https://github.com/awslabs/visual-asset-management-system/pull/1822) fixes false test expiry after a delay between collection and execution. Other recent maintainer merges include [Intel LLVM #23734](https://github.com/intel/llvm/pull/23734) and [AWS Stickler #556](https://github.com/awslabs/stickler/pull/556).
 
 #### By company group and open-source organization (allowlist & ecosystem scoreboard)
 
-On November 30, 2026 (IST), three additional canonical AWS VAMS merges brought the [verified total to 111](data/oss-scoreboard.json). The company allowlist accounts for 91 merges and the wider ecosystem for 20. The 150-merge goal includes both groups.
+On November 30, 2026 (IST), three AWS VAMS merges and one Supergateway merge brought the [verified total to 112](data/oss-scoreboard.json). The company allowlist accounts for 91 merges and the wider ecosystem for 21. The 150-merge goal includes both groups.
 
 | Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
 | :--- | :--- | ---: | :---: | :--- |
@@ -145,14 +145,15 @@ On November 30, 2026 (IST), three additional canonical AWS VAMS merges brought t
 | [Railtown AI](https://github.com/RailtownAI/railtracks/pull/1684) | `RailtownAI` | 1 | External Org | Railtracks AI runtime monitoring & diagnostics |
 | [Sentient](https://github.com/existence-master/Sentient/pull/500) | `existence-master` | 1 | External Org | Sentient autonomous agent framework coordination |
 | [Intel](https://github.com/intel/dokimi/pull/705) | `intel` | 2 | External Org | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
-| **Total** | **30 Owners / Orgs** | **111** | **91 Goal · 20 Ext** | **47 Repositories across 111 verified merged pull requests** |
+| [Supercorp AI](https://github.com/supercorp-ai/supergateway/pull/398) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
+| **Total** | **31 Owners / Orgs** | **112** | **91 Goal · 21 Ext** | **48 Repositories across 112 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 11 company groups</b></summary>
 
 <br>
 
-As of November 30, 2026 (IST), none of the 111 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of November 30, 2026 (IST), none of the 112 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |

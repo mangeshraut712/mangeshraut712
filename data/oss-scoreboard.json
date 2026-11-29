@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-11-30",
-  "source": "November 30, 2026 (IST): 108 prior public external merge records plus three newly verified canonical AWS VAMS merges (#2095, #2096 and #2104).",
+  "source": "November 30, 2026 (IST): 111 prior public external merge records plus canonical Supergateway #398.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 111,
-  "total": 111,
+  "external_merged_total": 112,
+  "total": 112,
   "company_total": 91,
   "goal": 150,
   "organizations": [
@@ -2655,9 +2655,22 @@
       "company": "Amazon/AWS",
       "id": 5552306917,
       "merge_commit": "1cc23c8dcb9a19442b47ebf8c1d0fc523f6d59ef"
+    },
+    {
+      "repo": "supercorp-ai/supergateway",
+      "owner": "supercorp-ai",
+      "number": 398,
+      "url": "https://github.com/supercorp-ai/supergateway/pull/398",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-29T22:04:15Z",
+      "title": "Use Node 24 for Supergateway Docker images",
+      "company": null,
+      "id": 5553349893,
+      "merge_commit": "3a0f517b1db2566455d08b5ca05ad803d0c6eb8a"
     }
   ],
-  "organization_owned_merged_total": 108,
+  "organization_owned_merged_total": 109,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -2838,6 +2851,12 @@
       "owner": "carbon-design-system",
       "type": "Organization",
       "repository": "carbon-design-system/carbon",
+      "count": 1
+    },
+    {
+      "owner": "supercorp-ai",
+      "type": "Organization",
+      "repository": "supercorp-ai/supergateway",
       "count": 1
     }
   ],
