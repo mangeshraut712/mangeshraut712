@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-11-30",
-  "source": "November 30, 2026 (IST): 118 prior public external merge records plus canonical Vercel Streamdown #792.",
+  "source": "November 30, 2026 (IST): 119 prior public external merge records plus canonical Lightning AI SDK #262.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 119,
-  "total": 119,
+  "external_merged_total": 120,
+  "total": 120,
   "company_total": 94,
   "goal": 150,
   "organizations": [
@@ -2793,9 +2793,21 @@
       "title": "docs: use Node 24 for contributor setup",
       "id": 5549889723,
       "merge_commit": "53ba35bd5f92e3a82d67111c3f27125f9c865055"
+    },
+    {
+      "repo": "Lightning-AI/sdk",
+      "owner": "Lightning-AI",
+      "number": 262,
+      "url": "https://github.com/Lightning-AI/sdk/pull/262",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T13:52:42Z",
+      "title": "Allow CLI startup on platforms without fork hooks",
+      "id": 5550167844,
+      "merge_commit": "2237d4361ae5f883c558b871efc0a836c8a702dd"
     }
   ],
-  "organization_owned_merged_total": 116,
+  "organization_owned_merged_total": 117,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -2989,6 +3001,12 @@
       "type": "Organization",
       "repository": "vercel/streamdown",
       "count": 2
+    },
+    {
+      "owner": "Lightning-AI",
+      "type": "Organization",
+      "repository": "Lightning-AI/sdk",
+      "count": 1
     }
   ],
   "search_merged_total_before_dayx61_exclusion": 100,

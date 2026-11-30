@@ -193,3 +193,9 @@ The ledger records **118 public external merges**, including **94 company-allowl
 [Vercel Streamdown #792](https://github.com/vercel/streamdown/pull/792) recommends Node.js 24 for contributors, matching the release tooling. It was authored by `mangeshraut712` and merged by `farnabaz` into `main` at 15:09:06 IST as `53ba35bd5f92e3a82d67111c3f27125f9c865055`. The profile check verified canonical merge metadata rather than a release; earlier offline Node compatibility checks applied to the prior PR head.
 
 The ledger records **119 public external merges**, including **94 company-allowlist merges**, **25 wider-ecosystem merges**, **116 organization-owned merges** and **2 Vercel merges**, across **32 owners / organizations** and **50 repositories**. **31** remain toward 150 (79.3%).
+
+## November 30, 2026 (IST): first verified Lightning AI merge, 120 external merges
+
+[Lightning AI SDK #262](https://github.com/Lightning-AI/sdk/pull/262) avoids registering a fork callback when the platform does not provide fork hooks, so the CLI can start. It was authored by `mangeshraut712` and merged by `ethanwharris` into `main` at 19:22:42 IST as `2237d4361ae5f883c558b871efc0a836c8a702dd`. The PR reports a fresh-interpreter regression with the fork APIs removed and a real macOS fork check; native Windows execution was not verified. The profile refresh verified canonical merge metadata and a complete authored public merge search within `Lightning-AI`, not an upstream release.
+
+The ledger records **120 public external merges**, including **94 company-allowlist merges**, **26 wider-ecosystem merges**, **117 organization-owned merges** and **1 Lightning AI merge**, across **33 owners / organizations** and **51 repositories**. **30** remain toward 150 (80.0%). Lightning AI moves off the first-merge watchlist and remains outside the established company-goal subtotal.
