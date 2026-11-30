@@ -157,15 +157,15 @@ As of November 30, 2026 (IST), none of the 115 verified merges was under the Git
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |
-| **Anthropic** | [Claude Code Action #1938](https://github.com/anthropics/claude-code-action/pull/1938) — author resolved the main-branch conflict and reported 1,448 local tests passing; [hosted CI](https://github.com/anthropics/claude-code-action/actions/runs/44804209372) still needs maintainer authorization. [#1809](https://github.com/anthropics/claude-code-action/pull/1809) overlaps. |
+| **Anthropic** | [Agent SDK #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) — the full local suite passed at head `18a0e76`; hosted Test, Lint and Security need maintainer authorization. [Python SDK #2039](https://github.com/anthropics/anthropic-sdk-python/pull/2039) is also waiting on CI authorization. [Claude Code Action #1938](https://github.com/anthropics/claude-code-action/pull/1938) was closed in favour of the earlier [#1809](https://github.com/anthropics/claude-code-action/pull/1809), which makes the same change. |
 | **Tesla** | [Fixed Containers #249](https://github.com/teslamotors/fixed-containers/pull/249) — focused local checks passed; [hosted CI](https://github.com/teslamotors/fixed-containers/actions/runs/41308585441) and human review are pending. [Kafka Helmsman #101](https://github.com/teslamotors/kafka-helmsman/pull/101) also awaits CI authorization. |
 | **SpaceX / xAI** | [x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) is conflict-free with two passing Socket checks and no Actions run on the current head. [X Chat SDK #78](https://github.com/xdevplatform/chat-xdk/pull/78) has CLA clearance and merges cleanly into upstream. The [current CI run](https://github.com/xdevplatform/chat-xdk/actions/runs/45585564960) needs maintainer authorization. [Cursor Priompt #31](https://github.com/anysphere/priompt/pull/31) has no reported head checks. Count these repositories under [one company group](https://x.ai/news/xai-joins-spacex), [including Cursor](https://cursor.com/en-US/blog/joining-spacex). |
 | **JPMorgan Chase** | [Jupyter FS #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) — feedback on per-entry network calls was addressed. The [current-head workflow](https://github.com/jpmorganchase/jupyter-fs/actions/runs/45343524537) has not run; maintainer authorization and independent review are next. |
 | **Cisco** | [Ansible ND #681](https://github.com/CiscoDevNet/ansible-nd/pull/681) — [CI](https://github.com/CiscoDevNet/ansible-nd/actions/runs/41907674298) and [collection certification](https://github.com/CiscoDevNet/ansible-nd/actions/runs/41907675336) need maintainer authorization. |
 | **Perplexity** | [Numbat #100](https://github.com/perplexityai/numbat/pull/100) — the Windows command fix is open; [hosted CI](https://github.com/perplexityai/numbat/actions/runs/42978937086) needs maintainer authorization. |
 | **LG** | [FOSSLight Util #328](https://github.com/fosslight/fosslight_util/pull/328) — maintainer says the change [looks good pending cross-scanner tests](https://github.com/fosslight/fosslight_util/pull/328#issuecomment-7133083147); no merge yet. The [current CI run](https://github.com/fosslight/fosslight_util/actions/runs/45580758534) needs authorization. |
-| **Firecrawl** | [AnyDoc #225](https://github.com/firecrawl/anydoc/pull/225) — conflict-free table-rendering fix, with a positive automated review but no human approval. [Hosted CI](https://github.com/firecrawl/anydoc/actions/runs/42987162923) needs maintainer authorization. |
-| **Supabase** | [Supabase #53197](https://github.com/supabase/supabase/pull/53197) — three Studio preview checks are red and require deployment authorization. [Studio CI](https://github.com/supabase/supabase/actions/runs/45183698886) also needs maintainer authorization. |
+| **Firecrawl** | [AnyDoc #225](https://github.com/firecrawl/anydoc/pull/225) — at head `f313135`, 301 local tests pass and the three new table-rendering tests fail without the fix. The [current hosted run](https://github.com/firecrawl/anydoc/actions/runs/46291250340) needs maintainer authorization. |
+| **Supabase** | [Supabase #53197](https://github.com/supabase/supabase/pull/53197) — head `c6fd1a0` adds `deno.jsonc` detection and keeps prefixed import maps such as `custom_import_map.json`; the description matches the code. Studio preview checks need deployment authorization, and [Studio CI](https://github.com/supabase/supabase/actions/runs/45183698886) needs maintainer authorization. |
 | **Vercel** | [Agent Browser #2415](https://github.com/vercel-labs/agent-browser/pull/2415) closed without merging after [#2687](https://github.com/vercel-labs/agent-browser/pull/2687) landed under another author. [Streamdown #786](https://github.com/vercel/streamdown/pull/786) is open. Its [test suite passed](https://github.com/vercel/streamdown/actions/runs/45616795853), and its preview needs deployment authorization. |
 | **Lightning AI** | [TorchMetrics #3576](https://github.com/Lightning-AI/torchmetrics/pull/3576) — current head `352ee3b6` is conflict-free. Docs passed; [CPU CI](https://github.com/Lightning-AI/torchmetrics/actions/runs/45556653852) needs maintainer authorization. Earlier validation was on a different head. |
 
@@ -327,7 +327,14 @@ xychart-beta
 <details>
 <summary><b>In review</b> — open upstream pull requests</summary>
 
-GitHub search found **139 open public upstream PRs across 72 repositories** on November 29, 2026. [View the public inventory](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests). Open PRs are not counted as merged; check the live list for current review status.
+GitHub search found **123 open public upstream PRs** on November 30, 2026, after stale PRs with no maintainer response were closed. [View the public inventory](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests). Open PRs are not counted as merged; check the live list for current review status.
+
+Approved but not yet merged, as of November 30, 2026:
+
+- [Adobe React Spectrum #10841](https://github.com/adobe/react-spectrum/pull/10841) — one maintainer approval; the repository requires two.
+- [AWS Stickler #557](https://github.com/awslabs/stickler/pull/557) — approved; the earlier change request (pytest-xdist crash) was addressed in `fc7aa10` and awaits re-review.
+- [AWS Stickler #558](https://github.com/awslabs/stickler/pull/558) — approved at `a9a9007`; one test-only commit since needs re-review.
+- [AWS Stickler #669](https://github.com/awslabs/stickler/pull/669) and [#670](https://github.com/awslabs/stickler/pull/670) — approved; follow-up fixes and hosted CI await maintainers.
 
 </details>
 
