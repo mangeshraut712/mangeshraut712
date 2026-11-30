@@ -169,3 +169,9 @@ The ledger now records **112 public external merges**, including **91 company-al
 [AWS VAMS #2113](https://github.com/awslabs/visual-asset-management-system/pull/2113) prevents double-counting hidden root-child links in the asset-links tree view. [#2114](https://github.com/awslabs/visual-asset-management-system/pull/2114) keeps metadata and attributes for files a version revert does not restore. Both were authored by `mangeshraut712` and merged into `development` by `scheurik` at 05:15:24 and 05:15:51 IST as `9bc24327002ca322b12524dbdf645a9c10c2a7cb` and `a60b3321169adf68cba363583f1dd235326797bd`, respectively. The hosted build-and-scan workflow passed on both PR heads. This refresh did not rerun upstream tests or verify a release.
 
 The ledger records **114 public external merges**, including **93 company-allowlist merges**, **21 wider-ecosystem merges**, **111 organization-owned merges**, and **39 Amazon/AWS merges**, across **31 owners / organizations** and **48 repositories**. **36** remain toward 150 (76.0%).
+
+## November 30, 2026 (IST): Salesforce Evalon sender identity, 115 external merges
+
+[Salesforce Evalon #28](https://github.com/salesforce/evalon/pull/28) normalizes an evaluated agent’s response sender to the configured participant before forwarding and recording it, preserving action contents and avoiding self-echo in history. Authored by `mangeshraut712`, merged by `realstraw` into `main` at 06:32:46 IST as `3132ecdb1ab9b3889e24015b23015f1fa622ee9c`. GitHub reports successful SAST and credential-scanning checks on the PR head. The PR reports 91 local tests on that revision; this refresh did not rerun upstream tests or verify a release.
+
+The ledger records **115 public external merges**, including **94 company-allowlist merges**, **21 wider-ecosystem merges**, **112 organization-owned merges**, and **3 Salesforce merges**, across **31 owners / organizations** and **49 repositories**. **35** remain toward 150 (76.7%).
