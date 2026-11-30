@@ -104,16 +104,16 @@ VAD figures are from the [Sep 11, 2026 CI run](https://github.com/mangeshraut712
 ### Open-source contributions
 
 ```text
-117 / 150  ████████████████░░░░  78.0%
+118 / 150  ████████████████░░░░  78.7%
 ```
 
-As of **November 30, 2026 (IST)**, GitHub records **117 public external merges**, including **94 company-allowlist merges**, with **33 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
+As of **November 30, 2026 (IST)**, GitHub records **118 public external merges**, including **94 company-allowlist merges**, with **32 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
 
 [Salesforce Evalon #28](https://github.com/salesforce/evalon/pull/28) records remote-agent responses under the configured participant, preventing mislabelled transcripts and duplicate self-history. [AWS VAMS #2113](https://github.com/awslabs/visual-asset-management-system/pull/2113) prevents double-counting hidden child links in the tree view, and [#2114](https://github.com/awslabs/visual-asset-management-system/pull/2114) preserves the metadata and attributes of files left untouched by a version revert. [Supergateway #398](https://github.com/supercorp-ai/supergateway/pull/398) updates the Node runtime shipped in the project’s Docker images from 20 to 24. Recent AWS VAMS merges preserve empty path segments in [vector indexing (#2095)](https://github.com/awslabs/visual-asset-management-system/pull/2095) and [file-search re-indexing (#2104)](https://github.com/awslabs/visual-asset-management-system/pull/2104), and use the existing [bucket-registration lookup for versioning (#2096)](https://github.com/awslabs/visual-asset-management-system/pull/2096). [AWS VAMS #2090](https://github.com/awslabs/visual-asset-management-system/pull/2090) and [#2093](https://github.com/awslabs/visual-asset-management-system/pull/2093) fix order-dependent vector-indexer tests and defer creating local files until downloads succeed. [AWS VAMS #2078](https://github.com/awslabs/visual-asset-management-system/pull/2078), fixes File Manager tests selecting a folder instead of a same-named file. [IBM Carbon #24019](https://github.com/carbon-design-system/carbon/pull/24019) fixes a date picker that would not reopen after Enter or Escape. [AWS MCP #5079](https://github.com/awslabs/mcp/pull/5079) fixes OpenAPI MCP Server setup examples so they match its stdio behavior, including a Windows JSON example that now parses. [AWS VAMS #1822](https://github.com/awslabs/visual-asset-management-system/pull/1822) fixes false test expiry after a delay between collection and execution. Other recent maintainer merges include [Intel LLVM #23734](https://github.com/intel/llvm/pull/23734) and [AWS Stickler #556](https://github.com/awslabs/stickler/pull/556).
 
 #### By company group and open-source organization (allowlist & ecosystem scoreboard)
 
-On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Salesforce Evalon merge and two Backlot merges brought the [verified total to 117](data/oss-scoreboard.json). The company allowlist accounts for 94 merges and the wider ecosystem for 23. The 150-merge goal includes both groups.
+On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Salesforce Evalon merge, two Backlot merges and the [first verified Vercel merge](https://github.com/vercel/streamdown/pull/786) brought the [verified total to 118](data/oss-scoreboard.json). The company allowlist accounts for 94 merges and the wider ecosystem for 24. The 150-merge goal includes both groups.
 
 | Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
 | :--- | :--- | ---: | :---: | :--- |
@@ -146,14 +146,15 @@ On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Sa
 | [Sentient](https://github.com/existence-master/Sentient/pull/500) | `existence-master` | 1 | External Org | Sentient autonomous agent framework coordination |
 | [Intel](https://github.com/intel/dokimi/pull/705) | `intel` | 2 | External Org | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
 | [Supercorp AI](https://github.com/supercorp-ai/supergateway/pull/398) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
-| **Total** | **31 Owners / Orgs** | **117** | **94 Goal · 23 Ext** | **49 Repositories across 117 verified merged pull requests** |
+| [Vercel](https://github.com/vercel/streamdown/pull/786) | `vercel` | 1 | External Org | Streamdown preserves link addresses in table copy and download |
+| **Total** | **32 Owners / Orgs** | **118** | **94 Goal · 24 Ext** | **50 Repositories across 118 verified merged pull requests** |
 
 <details>
-<summary><b>A. First-merge watchlist: 11 company groups</b></summary>
+<summary><b>A. First-merge watchlist: 10 company groups</b></summary>
 
 <br>
 
-As of November 30, 2026 (IST), none of the 117 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of November 30, 2026 (IST), none of the 118 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |
@@ -166,7 +167,6 @@ As of November 30, 2026 (IST), none of the 117 verified merges was under the Git
 | **LG** | [FOSSLight Util #328](https://github.com/fosslight/fosslight_util/pull/328) — maintainer says the change [looks good pending cross-scanner tests](https://github.com/fosslight/fosslight_util/pull/328#issuecomment-7133083147); no merge yet. The [current CI run](https://github.com/fosslight/fosslight_util/actions/runs/45580758534) needs authorization. |
 | **Firecrawl** | [AnyDoc #225](https://github.com/firecrawl/anydoc/pull/225) — at head `f313135`, 301 local tests pass and the three new table-rendering tests fail without the fix. The [current hosted run](https://github.com/firecrawl/anydoc/actions/runs/46291250340) needs maintainer authorization. |
 | **Supabase** | [Supabase #53197](https://github.com/supabase/supabase/pull/53197) — head `c6fd1a0` adds `deno.jsonc` detection and keeps prefixed import maps such as `custom_import_map.json`; the description matches the code. Studio preview checks need deployment authorization, and [Studio CI](https://github.com/supabase/supabase/actions/runs/45183698886) needs maintainer authorization. |
-| **Vercel** | [Agent Browser #2415](https://github.com/vercel-labs/agent-browser/pull/2415) closed without merging after [#2687](https://github.com/vercel-labs/agent-browser/pull/2687) landed under another author. [Streamdown #786](https://github.com/vercel/streamdown/pull/786) is open. Its [test suite passed](https://github.com/vercel/streamdown/actions/runs/45616795853), and its preview needs deployment authorization. |
 | **Lightning AI** | [TorchMetrics #3576](https://github.com/Lightning-AI/torchmetrics/pull/3576) — current head `352ee3b6` is conflict-free. Docs passed; [CPU CI](https://github.com/Lightning-AI/torchmetrics/actions/runs/45556653852) needs maintainer authorization. Earlier validation was on a different head. |
 
 **Update:** [Intel dokimi #705](https://github.com/intel/dokimi/pull/705) is now a verified public upstream merge (November 21, 2026, 5:10 AM IST). It is listed as External Org above and is not on the company allowlist.

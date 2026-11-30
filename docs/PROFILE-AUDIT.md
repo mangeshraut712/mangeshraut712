@@ -181,3 +181,9 @@ The ledger records **115 public external merges**, including **94 company-allowl
 [Backlot #1619](https://github.com/brekkylab/backlot/pull/1619) makes commit lookups return a plain SHA for the SHA media type; [#1621](https://github.com/brekkylab/backlot/pull/1621) makes issue listing respect the creator filter. Both were authored by `mangeshraut712` and merged by `nuriyoo` at 13:43:55 and 13:53:55 IST. This profile refresh verified canonical merge metadata, not an upstream release.
 
 The ledger records **117 public external merges**, including **94 company-allowlist merges**, **23 wider-ecosystem merges**, **114 organization-owned merges**, and **8 Brekkylab merges**, across **31 owners / organizations** and **49 repositories**. **33** remain toward 150 (78.0%).
+
+## November 30, 2026 (IST): first verified Vercel merge, 118 external merges
+
+[Vercel Streamdown #786](https://github.com/vercel/streamdown/pull/786) preserves link addresses when copying or downloading Markdown tables. It was authored by `mangeshraut712` and merged by `farnabaz` into `main` at 14:50:51 IST as `fc2b4f5620b2e92c9d5e9f4f3238c5212104ccbe`. Public GitHub merged history for the canonical `vercel` and `vercel-labs` owners returned this as the first authored merge. This profile refresh verified merge metadata, not a published release, and did not rerun upstream tests.
+
+The ledger records **118 public external merges**, including **94 company-allowlist merges**, **24 wider-ecosystem merges**, **115 organization-owned merges** and **1 Vercel merge**, across **32 owners / organizations** and **50 repositories**. **32** remain toward 150 (78.7%). Vercel moves off the first-merge watchlist and remains outside the established qualifying-company subtotal.
