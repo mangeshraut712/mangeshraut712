@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-11-30",
-  "source": "November 30, 2026 (IST): 117 prior public external merge records plus canonical Vercel Streamdown #786.",
+  "source": "November 30, 2026 (IST): 118 prior public external merge records plus canonical Vercel Streamdown #792.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 118,
-  "total": 118,
+  "external_merged_total": 119,
+  "total": 119,
   "company_total": 94,
   "goal": 150,
   "organizations": [
@@ -2781,9 +2781,21 @@
       "title": "fix(table): keep link addresses in table copy and download",
       "id": 5488523553,
       "merge_commit": "fc2b4f5620b2e92c9d5e9f4f3238c5212104ccbe"
+    },
+    {
+      "repo": "vercel/streamdown",
+      "owner": "vercel",
+      "number": 792,
+      "url": "https://github.com/vercel/streamdown/pull/792",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T09:39:06Z",
+      "title": "docs: use Node 24 for contributor setup",
+      "id": 5549889723,
+      "merge_commit": "53ba35bd5f92e3a82d67111c3f27125f9c865055"
     }
   ],
-  "organization_owned_merged_total": 115,
+  "organization_owned_merged_total": 116,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -2976,7 +2988,7 @@
       "owner": "vercel",
       "type": "Organization",
       "repository": "vercel/streamdown",
-      "count": 1
+      "count": 2
     }
   ],
   "search_merged_total_before_dayx61_exclusion": 100,

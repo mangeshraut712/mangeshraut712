@@ -187,3 +187,9 @@ The ledger records **117 public external merges**, including **94 company-allowl
 [Vercel Streamdown #786](https://github.com/vercel/streamdown/pull/786) preserves link addresses when copying or downloading Markdown tables. It was authored by `mangeshraut712` and merged by `farnabaz` into `main` at 14:50:51 IST as `fc2b4f5620b2e92c9d5e9f4f3238c5212104ccbe`. Public GitHub merged history for the canonical `vercel` and `vercel-labs` owners returned this as the first authored merge. This profile refresh verified merge metadata, not a published release, and did not rerun upstream tests.
 
 The ledger records **118 public external merges**, including **94 company-allowlist merges**, **24 wider-ecosystem merges**, **115 organization-owned merges** and **1 Vercel merge**, across **32 owners / organizations** and **50 repositories**. **32** remain toward 150 (78.7%). Vercel moves off the first-merge watchlist and remains outside the established qualifying-company subtotal.
+
+## November 30, 2026 (IST): Streamdown contributor setup, 119 external merges
+
+[Vercel Streamdown #792](https://github.com/vercel/streamdown/pull/792) recommends Node.js 24 for contributors, matching the release tooling. It was authored by `mangeshraut712` and merged by `farnabaz` into `main` at 15:09:06 IST as `53ba35bd5f92e3a82d67111c3f27125f9c865055`. The profile check verified canonical merge metadata rather than a release; earlier offline Node compatibility checks applied to the prior PR head.
+
+The ledger records **119 public external merges**, including **94 company-allowlist merges**, **25 wider-ecosystem merges**, **116 organization-owned merges** and **2 Vercel merges**, across **32 owners / organizations** and **50 repositories**. **31** remain toward 150 (79.3%).
