@@ -175,3 +175,9 @@ The ledger records **114 public external merges**, including **93 company-allowl
 [Salesforce Evalon #28](https://github.com/salesforce/evalon/pull/28) normalizes an evaluated agent’s response sender to the configured participant before forwarding and recording it, preserving action contents and avoiding self-echo in history. Authored by `mangeshraut712`, merged by `realstraw` into `main` at 06:32:46 IST as `3132ecdb1ab9b3889e24015b23015f1fa622ee9c`. GitHub reports successful SAST and credential-scanning checks on the PR head. The PR reports 91 local tests on that revision; this refresh did not rerun upstream tests or verify a release.
 
 The ledger records **115 public external merges**, including **94 company-allowlist merges**, **21 wider-ecosystem merges**, **112 organization-owned merges**, and **3 Salesforce merges**, across **31 owners / organizations** and **49 repositories**. **35** remain toward 150 (76.7%).
+
+## November 30, 2026 (IST): two Backlot mock GitHub API fixes, 117 external merges
+
+[Backlot #1619](https://github.com/brekkylab/backlot/pull/1619) makes commit lookups return a plain SHA for the SHA media type; [#1621](https://github.com/brekkylab/backlot/pull/1621) makes issue listing respect the creator filter. Both were authored by `mangeshraut712` and merged by `nuriyoo` at 13:43:55 and 13:53:55 IST. This profile refresh verified canonical merge metadata, not an upstream release.
+
+The ledger records **117 public external merges**, including **94 company-allowlist merges**, **23 wider-ecosystem merges**, **114 organization-owned merges**, and **8 Brekkylab merges**, across **31 owners / organizations** and **49 repositories**. **33** remain toward 150 (78.0%).

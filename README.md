@@ -104,16 +104,16 @@ VAD figures are from the [Sep 11, 2026 CI run](https://github.com/mangeshraut712
 ### Open-source contributions
 
 ```text
-115 / 150  ███████████████░░░░░  76.7%
+117 / 150  ████████████████░░░░  78.0%
 ```
 
-As of **November 30, 2026 (IST)**, GitHub records **115 public external merges**, including **94 company-allowlist merges**, with **35 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
+As of **November 30, 2026 (IST)**, GitHub records **117 public external merges**, including **94 company-allowlist merges**, with **33 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
 
 [Salesforce Evalon #28](https://github.com/salesforce/evalon/pull/28) records remote-agent responses under the configured participant, preventing mislabelled transcripts and duplicate self-history. [AWS VAMS #2113](https://github.com/awslabs/visual-asset-management-system/pull/2113) prevents double-counting hidden child links in the tree view, and [#2114](https://github.com/awslabs/visual-asset-management-system/pull/2114) preserves the metadata and attributes of files left untouched by a version revert. [Supergateway #398](https://github.com/supercorp-ai/supergateway/pull/398) updates the Node runtime shipped in the project’s Docker images from 20 to 24. Recent AWS VAMS merges preserve empty path segments in [vector indexing (#2095)](https://github.com/awslabs/visual-asset-management-system/pull/2095) and [file-search re-indexing (#2104)](https://github.com/awslabs/visual-asset-management-system/pull/2104), and use the existing [bucket-registration lookup for versioning (#2096)](https://github.com/awslabs/visual-asset-management-system/pull/2096). [AWS VAMS #2090](https://github.com/awslabs/visual-asset-management-system/pull/2090) and [#2093](https://github.com/awslabs/visual-asset-management-system/pull/2093) fix order-dependent vector-indexer tests and defer creating local files until downloads succeed. [AWS VAMS #2078](https://github.com/awslabs/visual-asset-management-system/pull/2078), fixes File Manager tests selecting a folder instead of a same-named file. [IBM Carbon #24019](https://github.com/carbon-design-system/carbon/pull/24019) fixes a date picker that would not reopen after Enter or Escape. [AWS MCP #5079](https://github.com/awslabs/mcp/pull/5079) fixes OpenAPI MCP Server setup examples so they match its stdio behavior, including a Windows JSON example that now parses. [AWS VAMS #1822](https://github.com/awslabs/visual-asset-management-system/pull/1822) fixes false test expiry after a delay between collection and execution. Other recent maintainer merges include [Intel LLVM #23734](https://github.com/intel/llvm/pull/23734) and [AWS Stickler #556](https://github.com/awslabs/stickler/pull/556).
 
 #### By company group and open-source organization (allowlist & ecosystem scoreboard)
 
-On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge and one Salesforce Evalon merge brought the [verified total to 115](data/oss-scoreboard.json). The company allowlist accounts for 94 merges and the wider ecosystem for 21. The 150-merge goal includes both groups.
+On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Salesforce Evalon merge and two Backlot merges brought the [verified total to 117](data/oss-scoreboard.json). The company allowlist accounts for 94 merges and the wider ecosystem for 23. The 150-merge goal includes both groups.
 
 | Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
 | :--- | :--- | ---: | :---: | :--- |
@@ -134,7 +134,7 @@ On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge and one
 | [OpenAI](https://github.com/openai/codex-security/pull/754) | `openai` | 1 | Target Company | codex-security CLI error guidance & output clarity |
 | [Samsung](https://github.com/Samsung/CredSweeper/pull/997) | `Samsung` | 1 | Target Company | CredSweeper credential scanner install-guide documentation |
 | [Walmart](https://github.com/walmartlabs/json-to-simple-graphql-schema/pull/50) | `walmartlabs` | 2 | Target Company | JSON-to-GraphQL CLI compatibility on Node.js 22+ & [Lacinia documentation cleanup](https://github.com/walmartlabs/lacinia/pull/478) |
-| [Brekkylab](https://github.com/brekkylab/backlot/pull/788) | `brekkylab` | 6 | External OSS | Backlot: media asset ingest, pipeline automation & test suites |
+| [Brekkylab](https://github.com/brekkylab/backlot/pull/788) | `brekkylab` | 8 | External OSS | Backlot: media asset ingest, pipeline automation & test suites |
 | [Eugenio Enko](https://github.com/eugenioenko/ttt/pull/947) | `eugenioenko` | 3 | External OSS | TTT (Terminal Text Tools): terminal stream processing & utility pipelines |
 | [FINOS](https://github.com/finos/architecture-as-code/pull/3331) | `finos` | 2 | External Org | Architecture-as-Code schema validation & model export |
 | [GitHub](https://github.com/github/gitignore/pull/4942) | `github` | 1 | External Org | GitHub official gitignore template definitions |
@@ -146,14 +146,14 @@ On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge and one
 | [Sentient](https://github.com/existence-master/Sentient/pull/500) | `existence-master` | 1 | External Org | Sentient autonomous agent framework coordination |
 | [Intel](https://github.com/intel/dokimi/pull/705) | `intel` | 2 | External Org | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
 | [Supercorp AI](https://github.com/supercorp-ai/supergateway/pull/398) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
-| **Total** | **31 Owners / Orgs** | **115** | **94 Goal · 21 Ext** | **49 Repositories across 115 verified merged pull requests** |
+| **Total** | **31 Owners / Orgs** | **117** | **94 Goal · 23 Ext** | **49 Repositories across 117 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 11 company groups</b></summary>
 
 <br>
 
-As of November 30, 2026 (IST), none of the 115 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of November 30, 2026 (IST), none of the 117 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |
