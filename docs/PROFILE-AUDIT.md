@@ -163,3 +163,9 @@ The ledger records **111 public external merges**, including **91 company-allowl
 [Supergateway #398](https://github.com/supercorp-ai/supergateway/pull/398) updates the Node.js runtime in its Docker images from 20 to 24. Authored by `mangeshraut712`, it was merged by `Nedomas` into `main` at 03:34:15 IST as `3a0f517b1db2566455d08b5ca05ad803d0c6eb8a`. The PR reports Linux ARM64 Docker checks for its three image variants; those checks were not rerun for this update. A release was not verified.
 
 The ledger now records **112 public external merges**, including **91 company-allowlist merges**, **21 wider-ecosystem merges** and **109 organization-owned merges**, across **31 owners / organizations** and **48 repositories**. **38** remain toward 150 (74.7%). Supergateway is outside the established company allowlist.
+
+## November 30, 2026 (IST): two more AWS VAMS fixes, 114 external merges
+
+[AWS VAMS #2113](https://github.com/awslabs/visual-asset-management-system/pull/2113) prevents double-counting hidden root-child links in the asset-links tree view. [#2114](https://github.com/awslabs/visual-asset-management-system/pull/2114) keeps metadata and attributes for files a version revert does not restore. Both were authored by `mangeshraut712` and merged into `development` by `scheurik` at 05:15:24 and 05:15:51 IST as `9bc24327002ca322b12524dbdf645a9c10c2a7cb` and `a60b3321169adf68cba363583f1dd235326797bd`, respectively. The hosted build-and-scan workflow passed on both PR heads. This refresh did not rerun upstream tests or verify a release.
+
+The ledger records **114 public external merges**, including **93 company-allowlist merges**, **21 wider-ecosystem merges**, **111 organization-owned merges**, and **39 Amazon/AWS merges**, across **31 owners / organizations** and **48 repositories**. **36** remain toward 150 (76.0%).

@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-11-30",
-  "source": "November 30, 2026 (IST): 111 prior public external merge records plus canonical Supergateway #398.",
+  "source": "November 30, 2026 (IST): 112 prior public external merge records plus canonical AWS VAMS #2113 and #2114.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 112,
-  "total": 112,
-  "company_total": 91,
+  "external_merged_total": 114,
+  "total": 114,
+  "company_total": 93,
   "goal": 150,
   "organizations": [
     {
@@ -47,7 +47,7 @@
     {
       "owner": "awslabs",
       "company": "Amazon/AWS",
-      "count": 37,
+      "count": 39,
       "prs": [
         "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207",
         "https://github.com/awslabs/stickler/pull/555",
@@ -85,7 +85,9 @@
         "https://github.com/awslabs/visual-asset-management-system/pull/2093",
         "https://github.com/awslabs/visual-asset-management-system/pull/2095",
         "https://github.com/awslabs/visual-asset-management-system/pull/2096",
-        "https://github.com/awslabs/visual-asset-management-system/pull/2104"
+        "https://github.com/awslabs/visual-asset-management-system/pull/2104",
+        "https://github.com/awslabs/visual-asset-management-system/pull/2113",
+        "https://github.com/awslabs/visual-asset-management-system/pull/2114"
       ]
     },
     {
@@ -1416,6 +1418,32 @@
       "company": "Amazon/AWS",
       "id": 5552306917,
       "merge_commit": "1cc23c8dcb9a19442b47ebf8c1d0fc523f6d59ef"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2113,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2113",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-29T23:45:24Z",
+      "title": "Count the root's hidden child links once in the asset-links tree view",
+      "company": "Amazon/AWS",
+      "id": 5553162281,
+      "merge_commit": "9bc24327002ca322b12524dbdf645a9c10c2a7cb"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2114,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2114",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-29T23:45:51Z",
+      "title": "Keep the metadata of files a revert does not restore",
+      "company": "Amazon/AWS",
+      "id": 5553357771,
+      "merge_commit": "a60b3321169adf68cba363583f1dd235326797bd"
     }
   ],
   "selected_case_studies": [
@@ -2668,16 +2696,42 @@
       "company": null,
       "id": 5553349893,
       "merge_commit": "3a0f517b1db2566455d08b5ca05ad803d0c6eb8a"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2113,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2113",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-29T23:45:24Z",
+      "title": "Count the root's hidden child links once in the asset-links tree view",
+      "company": "Amazon/AWS",
+      "id": 5553162281,
+      "merge_commit": "9bc24327002ca322b12524dbdf645a9c10c2a7cb"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2114,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2114",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-29T23:45:51Z",
+      "title": "Keep the metadata of files a revert does not restore",
+      "company": "Amazon/AWS",
+      "id": 5553357771,
+      "merge_commit": "a60b3321169adf68cba363583f1dd235326797bd"
     }
   ],
-  "organization_owned_merged_total": 109,
+  "organization_owned_merged_total": 111,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
       "owner": "awslabs",
       "type": "Organization",
       "repository": "awslabs/mcp",
-      "count": 37
+      "count": 39
     },
     {
       "owner": "adobe",
