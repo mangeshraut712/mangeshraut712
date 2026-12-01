@@ -104,20 +104,22 @@ VAD figures are from the [Sep 11, 2026 CI run](https://github.com/mangeshraut712
 ### Open-source contributions
 
 ```text
-120 / 150  ████████████████░░░░  80.0%
+123 / 150  ████████████████░░░░  82.0%
 ```
 
-As of **November 30, 2026 (IST)**, GitHub records **120 public external merges**, including **94 company-allowlist merges**, with **30 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
+As of **December 1, 2026 (IST)**, GitHub records **123 public external merges**, including **97 company-allowlist merges**, with **27 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
 
 [Salesforce Evalon #28](https://github.com/salesforce/evalon/pull/28) records remote-agent responses under the configured participant, preventing mislabelled transcripts and duplicate self-history. [AWS VAMS #2113](https://github.com/awslabs/visual-asset-management-system/pull/2113) prevents double-counting hidden child links in the tree view, and [#2114](https://github.com/awslabs/visual-asset-management-system/pull/2114) preserves the metadata and attributes of files left untouched by a version revert. [Supergateway #398](https://github.com/supercorp-ai/supergateway/pull/398) updates the Node runtime shipped in the project’s Docker images from 20 to 24. Recent AWS VAMS merges preserve empty path segments in [vector indexing (#2095)](https://github.com/awslabs/visual-asset-management-system/pull/2095) and [file-search re-indexing (#2104)](https://github.com/awslabs/visual-asset-management-system/pull/2104), and use the existing [bucket-registration lookup for versioning (#2096)](https://github.com/awslabs/visual-asset-management-system/pull/2096). [AWS VAMS #2090](https://github.com/awslabs/visual-asset-management-system/pull/2090) and [#2093](https://github.com/awslabs/visual-asset-management-system/pull/2093) fix order-dependent vector-indexer tests and defer creating local files until downloads succeed. [AWS VAMS #2078](https://github.com/awslabs/visual-asset-management-system/pull/2078), fixes File Manager tests selecting a folder instead of a same-named file. [IBM Carbon #24019](https://github.com/carbon-design-system/carbon/pull/24019) fixes a date picker that would not reopen after Enter or Escape. [AWS MCP #5079](https://github.com/awslabs/mcp/pull/5079) fixes OpenAPI MCP Server setup examples so they match its stdio behavior, including a Windows JSON example that now parses. [AWS VAMS #1822](https://github.com/awslabs/visual-asset-management-system/pull/1822) fixes false test expiry after a delay between collection and execution. Other recent maintainer merges include [Intel LLVM #23734](https://github.com/intel/llvm/pull/23734) and [AWS Stickler #556](https://github.com/awslabs/stickler/pull/556).
 
 #### By company group and open-source organization (allowlist & ecosystem scoreboard)
 
-On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Salesforce Evalon merge, two Backlot merges, two Vercel Streamdown merges ([#786](https://github.com/vercel/streamdown/pull/786) and [#792](https://github.com/vercel/streamdown/pull/792)), and the first [Lightning AI SDK merge (#262)](https://github.com/Lightning-AI/sdk/pull/262) brought the [verified total to 120](data/oss-scoreboard.json). The company allowlist accounts for 94 merges and the wider ecosystem for 26. The 150-merge goal includes both groups.
+On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Salesforce Evalon merge, two Backlot merges, two Vercel Streamdown merges ([#786](https://github.com/vercel/streamdown/pull/786) and [#792](https://github.com/vercel/streamdown/pull/792)), and the first [Lightning AI SDK merge (#262)](https://github.com/Lightning-AI/sdk/pull/262) brought the [verified total to 120](data/oss-scoreboard.json).
+
+On December 1 (IST), [AWS Social Messaging Toolkit #231](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/231) added a Stack Detail warning for explicitly configured legacy Bedrock models. [AWS Stickler #669](https://github.com/awslabs/stickler/pull/669) fixed exact set comparison to use membership, and [#670](https://github.com/awslabs/stickler/pull/670) fixed tuple scoring inside lists. The company allowlist now accounts for 97 merges and the wider ecosystem for 26. The 150-merge goal includes both groups.
 
 | Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
 | :--- | :--- | ---: | :---: | :--- |
-| [Amazon/AWS](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207) | `awslabs` | 39 | Target Company | MCP, Stickler, Social Messaging Agent Runtime Toolkit & Visual Asset Management System |
+| [Amazon/AWS](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207) | `awslabs` | 42 | Target Company | MCP, Stickler, Social Messaging Agent Runtime Toolkit & Visual Asset Management System |
 | [Microsoft](https://github.com/microsoft/playwright/pull/44030) | `microsoft` | 13 | Target Company | Playwright docs, [Semantic Kernel](https://github.com/microsoft/semantic-kernel/pull/14668), [physical-ai-toolchain](https://github.com/microsoft/physical-ai-toolchain/pull/2071), [WinApp CLI](https://github.com/microsoft/winappCli/pull/1258), hve-core & winget-pkgs |
 | [Apple](https://github.com/apple/pkl-intellij/pull/294) | `apple` | 8 | Target Company | Pkl IntelliJ CLI runner, password-manager resources & JSON schemas |
 | [Adobe](https://github.com/adobe/react-spectrum/pull/10860) | `adobe` | 6 | Target Company | React Aria / Spectrum: form validation, CheckboxGroup, ComboBox selection & locale dates |
@@ -148,14 +150,14 @@ On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Sa
 | [Supercorp AI](https://github.com/supercorp-ai/supergateway/pull/398) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
 | [Vercel](https://github.com/vercel/streamdown/pull/786) | `vercel` | 2 | External Org | Streamdown table links and Node.js contributor setup |
 | [Lightning AI](https://github.com/Lightning-AI/sdk/pull/262) | `Lightning-AI` | 1 | External Org | CLI startup without platform fork hooks |
-| **Total** | **33 Owners / Orgs** | **120** | **94 Goal · 26 Ext** | **51 Repositories across 120 verified merged pull requests** |
+| **Total** | **33 Owners / Orgs** | **123** | **97 Goal · 26 Ext** | **51 Repositories across 123 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 9 company groups</b></summary>
 
 <br>
 
-As of November 30, 2026 (IST), none of the 120 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of December 1, 2026 (IST), none of the 123 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |
@@ -292,11 +294,12 @@ The card lists tools I use or explore. **The manifests below verify declared dep
 | Agent tooling | [agent-console](https://github.com/mangeshraut712/agent-console) · [actions-nurse](https://github.com/mangeshraut712/actions-nurse) | Incident Desk seeded replay shipped; live Nebius path not executed |
 | MCP apps | [Gravity-SaaS-Agent](https://github.com/mangeshraut712/Gravity-SaaS-Agent) · upstream [awslabs/mcp](https://github.com/awslabs/mcp/pull/4846) | Registry simulated · 4 awslabs/mcp merges |
 | Developer tools | [Codex Insights](https://github.com/mangeshraut712/codex-insights) · [Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide) | Published npm packages with provenance and verified CLI commands |
-| OSS frameworks | [scoreboard](data/oss-scoreboard.json) | 86 of 94 allowlist merges landed in Q4 |
+| OSS frameworks | [scoreboard](data/oss-scoreboard.json) | 89 of 97 allowlist merges landed in Q4 |
 
 ```text
 Q4 2026 allowlist merges   Oct  19  ███████████████████░░░░░░░░░
                            Nov  67  ███████████████████████████████████████████████████████████████████  (through Nov 30, IST)
+                           Dec   3  ███  (through Dec 1, IST)
 ```
 
 </details>
@@ -317,10 +320,10 @@ xychart-beta
 | Repo (top 5) | Merged |
 | --- | ---: |
 | [awslabs/visual-asset-management-system](https://github.com/awslabs/visual-asset-management-system/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 18 |
+| [awslabs/stickler](https://github.com/awslabs/stickler/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 9 |
 | [microsoft/physical-ai-toolchain](https://github.com/microsoft/physical-ai-toolchain/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 8 |
 | [apple/password-manager-resources](https://github.com/apple/password-manager-resources/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 7 |
 | [adobe/react-spectrum](https://github.com/adobe/react-spectrum/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 6 |
-| [awslabs/stickler](https://github.com/awslabs/stickler/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 7 |
 
 </details>
 
@@ -334,8 +337,6 @@ Closest to merge, as of November 30, 2026 (IST):
 - [Adobe React Spectrum #10841](https://github.com/adobe/react-spectrum/pull/10841) — one approval on the current commit, with reported CircleCI checks passing. GitHub still blocks merging, and the [title workflow](https://github.com/adobe/react-spectrum/actions/runs/43832376729) has not run. The exact branch rule is not public.
 - [AWS Stickler #557](https://github.com/awslabs/stickler/pull/557) — independently approved at current head `e05181b`; [hosted tests](https://github.com/awslabs/stickler/actions/runs/46115538148) still need maintainer authorization.
 - [AWS Stickler #558](https://github.com/awslabs/stickler/pull/558) — approved at `a9a9007`; one test-only commit since needs re-review.
-- [AWS Stickler #670](https://github.com/awslabs/stickler/pull/670) — independently approved at current head `5c7dc2c`; [hosted tests](https://github.com/awslabs/stickler/actions/runs/46291318883) still need maintainer authorization.
-- [AWS Stickler #669](https://github.com/awslabs/stickler/pull/669) — previous approval was on `73f9f2b`; later comparator fixes need re-review and [hosted tests](https://github.com/awslabs/stickler/actions/runs/46282570028) need maintainer authorization.
 - [Walmart Concord #1427](https://github.com/walmartlabs/concord/pull/1427) — all six reported checks passed on the current commit; still awaiting an approving review.
 
 </details>

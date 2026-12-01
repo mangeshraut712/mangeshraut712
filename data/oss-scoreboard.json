@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-11-30",
+  "checked_on": "2026-12-01",
   "source": "November 30, 2026 (IST): 119 prior public external merge records plus canonical Lightning AI SDK #262.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 120,
-  "total": 120,
-  "company_total": 94,
+  "external_merged_total": 123,
+  "total": 123,
+  "company_total": 97,
   "goal": 150,
   "organizations": [
     {
@@ -47,7 +47,7 @@
     {
       "owner": "awslabs",
       "company": "Amazon/AWS",
-      "count": 39,
+      "count": 42,
       "prs": [
         "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207",
         "https://github.com/awslabs/stickler/pull/555",
@@ -87,7 +87,10 @@
         "https://github.com/awslabs/visual-asset-management-system/pull/2096",
         "https://github.com/awslabs/visual-asset-management-system/pull/2104",
         "https://github.com/awslabs/visual-asset-management-system/pull/2113",
-        "https://github.com/awslabs/visual-asset-management-system/pull/2114"
+        "https://github.com/awslabs/visual-asset-management-system/pull/2114",
+        "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/231",
+        "https://github.com/awslabs/stickler/pull/669",
+        "https://github.com/awslabs/stickler/pull/670"
       ]
     },
     {
@@ -1458,6 +1461,45 @@
       "company": "Salesforce",
       "id": 5293667592,
       "merge_commit": "3132ecdb1ab9b3889e24015b23015f1fa622ee9c"
+    },
+    {
+      "repo": "awslabs/social-messaging-agent-runtime-toolkit",
+      "owner": "awslabs",
+      "number": 231,
+      "url": "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/231",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T20:54:19Z",
+      "title": "console: Warn on Stack Detail when the deployed model is LEGACY",
+      "company": "Amazon/AWS",
+      "id": 5432040226,
+      "merge_commit": "d779b6b678bb673d05c17360134d80d8aad87136"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 669,
+      "url": "https://github.com/awslabs/stickler/pull/669",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T21:46:14Z",
+      "title": "fix(comparators): compare sets by membership in ExactComparator",
+      "company": "Amazon/AWS",
+      "id": 5537389520,
+      "merge_commit": "0f67b96c3546f118ebf32f98b597fec8137694c1"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 670,
+      "url": "https://github.com/awslabs/stickler/pull/670",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T21:47:23Z",
+      "title": "fix: score a tuple in a list as one value, not by its repr",
+      "company": "Amazon/AWS",
+      "id": 5537813413,
+      "merge_commit": "3378fe92b310d2529725c4f241bf3bacf0aea6ff"
     }
   ],
   "selected_case_studies": [
@@ -2805,16 +2847,55 @@
       "title": "Allow CLI startup on platforms without fork hooks",
       "id": 5550167844,
       "merge_commit": "2237d4361ae5f883c558b871efc0a836c8a702dd"
+    },
+    {
+      "repo": "awslabs/social-messaging-agent-runtime-toolkit",
+      "owner": "awslabs",
+      "number": 231,
+      "url": "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/231",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T20:54:19Z",
+      "title": "console: Warn on Stack Detail when the deployed model is LEGACY",
+      "company": "Amazon/AWS",
+      "id": 5432040226,
+      "merge_commit": "d779b6b678bb673d05c17360134d80d8aad87136"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 669,
+      "url": "https://github.com/awslabs/stickler/pull/669",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T21:46:14Z",
+      "title": "fix(comparators): compare sets by membership in ExactComparator",
+      "company": "Amazon/AWS",
+      "id": 5537389520,
+      "merge_commit": "0f67b96c3546f118ebf32f98b597fec8137694c1"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 670,
+      "url": "https://github.com/awslabs/stickler/pull/670",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T21:47:23Z",
+      "title": "fix: score a tuple in a list as one value, not by its repr",
+      "company": "Amazon/AWS",
+      "id": 5537813413,
+      "merge_commit": "3378fe92b310d2529725c4f241bf3bacf0aea6ff"
     }
   ],
-  "organization_owned_merged_total": 117,
+  "organization_owned_merged_total": 120,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
       "owner": "awslabs",
       "type": "Organization",
       "repository": "awslabs/mcp",
-      "count": 39
+      "count": 42
     },
     {
       "owner": "adobe",

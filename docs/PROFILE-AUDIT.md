@@ -199,3 +199,15 @@ The ledger records **119 public external merges**, including **94 company-allowl
 [Lightning AI SDK #262](https://github.com/Lightning-AI/sdk/pull/262) avoids registering a fork callback when the platform does not provide fork hooks, so the CLI can start. It was authored by `mangeshraut712` and merged by `ethanwharris` into `main` at 19:22:42 IST as `2237d4361ae5f883c558b871efc0a836c8a702dd`. The PR reports a fresh-interpreter regression with the fork APIs removed and a real macOS fork check; native Windows execution was not verified. The profile refresh verified canonical merge metadata and a complete authored public merge search within `Lightning-AI`, not an upstream release.
 
 The ledger records **120 public external merges**, including **94 company-allowlist merges**, **26 wider-ecosystem merges**, **117 organization-owned merges** and **1 Lightning AI merge**, across **33 owners / organizations** and **51 repositories**. **30** remain toward 150 (80.0%). Lightning AI moves off the first-merge watchlist and remains outside the established company-goal subtotal.
+
+## December 1, 2026 (IST): Three AWS merges, 123 external merges
+
+| Accepted change | Maintainer | Merged at (IST) | Merge commit |
+| --- | --- | --- | --- |
+| [Social Messaging Toolkit #231](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/231): Warn on Stack Detail when an explicitly configured Bedrock model is legacy | `emolvera` | 02:24:19 | `d779b6b678bb673d05c17360134d80d8aad87136` |
+| [Stickler #669](https://github.com/awslabs/stickler/pull/669): Compare sets by membership in ExactComparator | `sromoam` | 03:16:14 | `0f67b96c3546f118ebf32f98b597fec8137694c1` |
+| [Stickler #670](https://github.com/awslabs/stickler/pull/670): Score a tuple inside a list as one value | `sromoam` | 03:17:23 | `3378fe92b310d2529725c4f241bf3bacf0aea6ff` |
+
+Canonical GitHub PR records verify that all three were authored by `mangeshraut712` and merged into the upstream target branches. This verifies acceptance, not release availability.
+
+The ledger records **123 public external merges**, including **97 company-allowlist merges**, **26 wider-ecosystem merges**, **120 organization-owned merges**, and **42 AWS merges**, across **33 owners / organizations** and **51 repositories**. **27** remain toward 150 (82.0%).
