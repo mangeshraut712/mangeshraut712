@@ -217,3 +217,9 @@ The ledger records **123 public external merges**, including **97 company-allowl
 [Microsoft jbpf #136](https://github.com/microsoft/jbpf/pull/136) standardizes C++ string-length calls on `size()` in the LCM CLI and reverse-proxy example, without changing their behavior. `doctorlai-msrc` approved and merged the PR by `mangeshraut712` into `dev` at 17:18:03 IST as `4b2acc70393720e2d0115601061b52af389f9981`. This verifies upstream acceptance, not a new release.
 
 The ledger records **124 public external merges**, including **98 company-allowlist merges**, **26 wider-ecosystem merges**, **121 organization-owned merges**, and **14 Microsoft merges**, across **33 owners / organizations** and **52 repositories**. **26** remain toward 150 (82.7%).
+
+## December 1, 2026 (IST): AMD GAIA, 125 external merges
+
+[AMD GAIA #9560](https://github.com/amd/gaia/pull/9560) fixes removal of attachments from cached Python agent chats. `kovtcharov-amd` merged the PR by `mangeshraut712` into `main` at 18:51:43 IST as `d85906362c6b3b0d73e1cb033a57d46b106f2dd5`. This verifies upstream acceptance, not a new release.
+
+The ledger records **125 public external merges**, including **99 company-allowlist merges**, **26 wider-ecosystem merges**, **122 organization-owned merges**, and **2 AMD merges**, across **33 owners / organizations** and **52 repositories**. **25** remain toward 150 (83.3%).

@@ -3,9 +3,9 @@
   "source": "November 30, 2026 (IST): 119 prior public external merge records plus canonical Lightning AI SDK #262.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 124,
-  "total": 124,
-  "company_total": 98,
+  "external_merged_total": 125,
+  "total": 125,
+  "company_total": 99,
   "goal": 150,
   "organizations": [
     {
@@ -24,8 +24,9 @@
     {
       "owner": "amd",
       "company": "AMD",
-      "count": 1,
+      "count": 2,
       "prs": [
+        "https://github.com/amd/gaia/pull/9560",
         "https://github.com/amd/gaia/pull/6656"
       ]
     },
@@ -241,6 +242,19 @@
     }
   ],
   "merge_evidence": [
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9560,
+      "url": "https://github.com/amd/gaia/pull/9560",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-01T13:21:43Z",
+      "title": "fix(agent-ui): revoke a removed attachment in cached Python agent chats",
+      "company": "AMD",
+      "id": 5573478333,
+      "merge_commit": "d85906362c6b3b0d73e1cb033a57d46b106f2dd5"
+    },
     {
       "repo": "microsoft/jbpf",
       "owner": "microsoft",
@@ -1563,6 +1577,19 @@
   ],
   "external_scope": "Public authored merged PRs excluding repositories owned by mangeshraut712, dayx61, huggingface, and Roojool",
   "external_merge_evidence": [
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9560,
+      "url": "https://github.com/amd/gaia/pull/9560",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-01T13:21:43Z",
+      "title": "fix(agent-ui): revoke a removed attachment in cached Python agent chats",
+      "company": "AMD",
+      "id": 5573478333,
+      "merge_commit": "d85906362c6b3b0d73e1cb033a57d46b106f2dd5"
+    },
     {
       "repo": "microsoft/jbpf",
       "owner": "microsoft",
@@ -2915,7 +2942,7 @@
       "merge_commit": "3378fe92b310d2529725c4f241bf3bacf0aea6ff"
     }
   ],
-  "organization_owned_merged_total": 121,
+  "organization_owned_merged_total": 122,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -2964,7 +2991,7 @@
       "owner": "amd",
       "type": "Organization",
       "repository": "amd/gaia",
-      "count": 1
+      "count": 2
     },
     {
       "owner": "Netflix",
