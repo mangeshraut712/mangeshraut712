@@ -211,3 +211,9 @@ The ledger records **120 public external merges**, including **94 company-allowl
 Canonical GitHub PR records verify that all three were authored by `mangeshraut712` and merged into the upstream target branches. This verifies acceptance, not release availability.
 
 The ledger records **123 public external merges**, including **97 company-allowlist merges**, **26 wider-ecosystem merges**, **120 organization-owned merges**, and **42 AWS merges**, across **33 owners / organizations** and **51 repositories**. **27** remain toward 150 (82.0%).
+
+## December 1, 2026 (IST): Microsoft jbpf, 124 external merges
+
+[Microsoft jbpf #136](https://github.com/microsoft/jbpf/pull/136) standardizes C++ string-length calls on `size()` in the LCM CLI and reverse-proxy example, without changing their behavior. `doctorlai-msrc` approved and merged the PR by `mangeshraut712` into `dev` at 17:18:03 IST as `4b2acc70393720e2d0115601061b52af389f9981`. This verifies upstream acceptance, not a new release.
+
+The ledger records **124 public external merges**, including **98 company-allowlist merges**, **26 wider-ecosystem merges**, **121 organization-owned merges**, and **14 Microsoft merges**, across **33 owners / organizations** and **52 repositories**. **26** remain toward 150 (82.7%).

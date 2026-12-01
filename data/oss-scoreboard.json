@@ -3,9 +3,9 @@
   "source": "November 30, 2026 (IST): 119 prior public external merge records plus canonical Lightning AI SDK #262.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 123,
-  "total": 123,
-  "company_total": 97,
+  "external_merged_total": 124,
+  "total": 124,
+  "company_total": 98,
   "goal": 150,
   "organizations": [
     {
@@ -131,8 +131,9 @@
     {
       "owner": "microsoft",
       "company": "Microsoft",
-      "count": 13,
+      "count": 14,
       "prs": [
+        "https://github.com/microsoft/jbpf/pull/136",
         "https://github.com/microsoft/physical-ai-toolchain/pull/2071",
         "https://github.com/microsoft/winappCli/pull/1258",
         "https://github.com/microsoft/physical-ai-toolchain/pull/2198",
@@ -240,6 +241,19 @@
     }
   ],
   "merge_evidence": [
+    {
+      "repo": "microsoft/jbpf",
+      "owner": "microsoft",
+      "number": 136,
+      "url": "https://github.com/microsoft/jbpf/pull/136",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-01T11:48:03Z",
+      "title": "Use size() consistently for C++ string lengths",
+      "company": "Microsoft",
+      "id": 5549665415,
+      "merge_commit": "4b2acc70393720e2d0115601061b52af389f9981"
+    },
     {
       "repo": "walmartlabs/lacinia",
       "owner": "walmartlabs",
@@ -1549,6 +1563,19 @@
   ],
   "external_scope": "Public authored merged PRs excluding repositories owned by mangeshraut712, dayx61, huggingface, and Roojool",
   "external_merge_evidence": [
+    {
+      "repo": "microsoft/jbpf",
+      "owner": "microsoft",
+      "number": 136,
+      "url": "https://github.com/microsoft/jbpf/pull/136",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-01T11:48:03Z",
+      "title": "Use size() consistently for C++ string lengths",
+      "company": "Microsoft",
+      "id": 5549665415,
+      "merge_commit": "4b2acc70393720e2d0115601061b52af389f9981"
+    },
     {
       "repo": "walmartlabs/lacinia",
       "owner": "walmartlabs",
@@ -2888,7 +2915,7 @@
       "merge_commit": "3378fe92b310d2529725c4f241bf3bacf0aea6ff"
     }
   ],
-  "organization_owned_merged_total": 120,
+  "organization_owned_merged_total": 121,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -2919,7 +2946,7 @@
       "owner": "microsoft",
       "type": "Organization",
       "repository": "microsoft/winget-pkgs",
-      "count": 13
+      "count": 14
     },
     {
       "owner": "google",
