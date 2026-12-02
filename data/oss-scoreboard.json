@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-02",
-  "source": "December 2, 2026 (IST): 131 prior public external merge records plus canonical Salesforce Zana #1016.",
+  "checked_on": "2026-12-03",
+  "source": "December 3, 2026 (IST): 132 prior public external merge records plus canonical Microsoft SandDance #870.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 132,
-  "total": 132,
-  "company_total": 106,
+  "external_merged_total": 133,
+  "total": 133,
+  "company_total": 107,
   "goal": 150,
   "organizations": [
     {
@@ -138,8 +138,9 @@
     {
       "owner": "microsoft",
       "company": "Microsoft",
-      "count": 14,
+      "count": 15,
       "prs": [
+        "https://github.com/microsoft/SandDance/pull/870",
         "https://github.com/microsoft/jbpf/pull/136",
         "https://github.com/microsoft/physical-ai-toolchain/pull/2071",
         "https://github.com/microsoft/winappCli/pull/1258",
@@ -249,6 +250,19 @@
     }
   ],
   "merge_evidence": [
+    {
+      "repo": "microsoft/SandDance",
+      "owner": "microsoft",
+      "number": 870,
+      "url": "https://github.com/microsoft/SandDance/pull/870",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T18:37:06Z",
+      "title": "Allow embed callers to reset snapshots when loading data",
+      "company": "Microsoft",
+      "id": 5549752276,
+      "merge_commit": "1983161cddaccaa42d98d1412e7f5d14ee438329"
+    },
     {
       "repo": "awslabs/visual-asset-management-system",
       "owner": "awslabs",
@@ -1675,6 +1689,19 @@
   ],
   "external_scope": "Public authored merged PRs excluding repositories owned by mangeshraut712, dayx61, huggingface, and Roojool",
   "external_merge_evidence": [
+    {
+      "repo": "microsoft/SandDance",
+      "owner": "microsoft",
+      "number": 870,
+      "url": "https://github.com/microsoft/SandDance/pull/870",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T18:37:06Z",
+      "title": "Allow embed callers to reset snapshots when loading data",
+      "company": "Microsoft",
+      "id": 5549752276,
+      "merge_commit": "1983161cddaccaa42d98d1412e7f5d14ee438329"
+    },
     {
       "repo": "awslabs/visual-asset-management-system",
       "owner": "awslabs",
@@ -3131,7 +3158,7 @@
       "merge_commit": "7160c0f6b1feae428d57bade8456d06a87e3dc84"
     }
   ],
-  "organization_owned_merged_total": 129,
+  "organization_owned_merged_total": 130,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3162,7 +3189,7 @@
       "owner": "microsoft",
       "type": "Organization",
       "repository": "microsoft/winget-pkgs",
-      "count": 14
+      "count": 15
     },
     {
       "owner": "google",

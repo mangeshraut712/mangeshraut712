@@ -263,3 +263,10 @@ The ledger records **131 public external merges**, including **105 company-allow
 [Salesforce Zana #1016](https://github.com/salesforce/zana/pull/1016) gives CLI agents and Modern ACP agent children the same UTF-8 default when launched without a locale, while preserving explicit locale settings. `geoffrey-baker-sf` merged the PR by `mangeshraut712` into `main` at 19:38:55 IST as `7160c0f6b1feae428d57bade8456d06a87e3dc84`. This verifies upstream acceptance, not release availability.
 
 The ledger records **132 public external merges**, including **106 company-allowlist merges**, **26 wider-ecosystem merges**, **129 organization-owned merges**, and **47 AWS merges**, across **33 owners / organizations** and **52 repositories**. **18** remain toward 150 (88.0%).
+
+
+## December 3, 2026 (IST): Microsoft SandDance, 133 external merges
+
+[Microsoft SandDance #870](https://github.com/microsoft/SandDance/pull/870), authored by `mangeshraut712`, lets embedding callers reset snapshots when loading data. GitHub records the merge into `main` at 00:07:06 IST as `1983161cddaccaa42d98d1412e7f5d14ee438329`. This refresh verified the upstream merge, not a release or a fresh upstream test run.
+
+The ledger now records **133 public external merges**, **107 company-allowlist merges**, **26 wider-ecosystem merges**, and **130 organization-owned merges** across **33 owners / organizations** and **53 repositories**. **17** remain toward 150 (88.7%).
