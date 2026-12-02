@@ -223,3 +223,14 @@ The ledger records **124 public external merges**, including **98 company-allowl
 [AMD GAIA #9560](https://github.com/amd/gaia/pull/9560) fixes removal of attachments from cached Python agent chats. `kovtcharov-amd` merged the PR by `mangeshraut712` into `main` at 18:51:43 IST as `d85906362c6b3b0d73e1cb033a57d46b106f2dd5`. This verifies upstream acceptance, not a new release.
 
 The ledger records **125 public external merges**, including **99 company-allowlist merges**, **26 wider-ecosystem merges**, **122 organization-owned merges**, and **2 AMD merges**, across **33 owners / organizations** and **52 repositories**. **25** remain toward 150 (83.3%).
+
+## December 2, 2026 (IST): Two AWS VAMS merges, 127 external merges
+
+| Pull request | Merged by | Time (IST) | Merge commit |
+| --- | --- | --- | --- |
+| [VAMS #2163](https://github.com/awslabs/visual-asset-management-system/pull/2163): Pass the Zip Archive container’s refusal reason to a workflow run | `scheurik` | 04:58:48 | `5e43604903604a5efb8229d18fef12b4cffc5ab5` |
+| [VAMS #2159](https://github.com/awslabs/visual-asset-management-system/pull/2159): Show create-database validation errors only after an edit | `scheurik` | 05:12:53 | `b2bef7e370cca9423319b4ebd0513ca31d0db246` |
+
+Both PRs were authored by `mangeshraut712` and merged into `development`. This verifies upstream acceptance, not release availability.
+
+The ledger records **127 public external merges**, including **101 company-allowlist merges**, **26 wider-ecosystem merges**, **124 organization-owned merges**, and **44 AWS merges**, across **33 owners / organizations** and **52 repositories**. **23** remain toward 150 (84.7%).
