@@ -257,3 +257,9 @@ The ledger records **130 public external merges**, including **104 company-allow
 [AWS VAMS #2175](https://github.com/awslabs/visual-asset-management-system/pull/2175) suppresses the CLI's download hint when a ZIP job has failed or been cancelled, while retaining it for timeouts and failed transfers of a completed archive. `scheurik` merged the PR by `mangeshraut712` into `development` at 13:16:29 IST as `54a5612b4deffcca273f12c9abc020e0f54331b3`. This verifies upstream acceptance, not release availability.
 
 The ledger records **131 public external merges**, including **105 company-allowlist merges**, **26 wider-ecosystem merges**, **128 organization-owned merges**, and **47 AWS merges**, across **33 owners / organizations** and **52 repositories**. **19** remain toward 150 (87.3%).
+
+## December 2, 2026 (IST): Salesforce Zana, 132 external merges
+
+[Salesforce Zana #1016](https://github.com/salesforce/zana/pull/1016) gives CLI agents and Modern ACP agent children the same UTF-8 default when launched without a locale, while preserving explicit locale settings. `geoffrey-baker-sf` merged the PR by `mangeshraut712` into `main` at 19:38:55 IST as `7160c0f6b1feae428d57bade8456d06a87e3dc84`. This verifies upstream acceptance, not release availability.
+
+The ledger records **132 public external merges**, including **106 company-allowlist merges**, **26 wider-ecosystem merges**, **129 organization-owned merges**, and **47 AWS merges**, across **33 owners / organizations** and **52 repositories**. **18** remain toward 150 (88.0%).

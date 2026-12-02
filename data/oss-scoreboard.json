@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-02",
-  "source": "December 2, 2026 (IST): 130 prior public external merge records plus canonical AWS VAMS #2175.",
+  "source": "December 2, 2026 (IST): 131 prior public external merge records plus canonical Salesforce Zana #1016.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 131,
-  "total": 131,
-  "company_total": 105,
+  "external_merged_total": 132,
+  "total": 132,
+  "company_total": 106,
   "goal": 150,
   "organizations": [
     {
@@ -231,11 +231,12 @@
     {
       "owner": "salesforce",
       "company": "Salesforce",
-      "count": 3,
+      "count": 4,
       "prs": [
         "https://github.com/salesforce/zana/pull/725",
         "https://github.com/salesforce/agentscript/pull/106",
-        "https://github.com/salesforce/evalon/pull/28"
+        "https://github.com/salesforce/evalon/pull/28",
+        "https://github.com/salesforce/zana/pull/1016"
       ]
     },
     {
@@ -1612,6 +1613,19 @@
       "company": "Amazon/AWS",
       "id": 5537813413,
       "merge_commit": "3378fe92b310d2529725c4f241bf3bacf0aea6ff"
+    },
+    {
+      "repo": "salesforce/zana",
+      "owner": "salesforce",
+      "number": 1016,
+      "url": "https://github.com/salesforce/zana/pull/1016",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T14:08:55Z",
+      "title": "fix(host-daemon): default a UTF-8 locale for CLI agents started without one",
+      "company": "Salesforce",
+      "id": 5598985355,
+      "merge_commit": "7160c0f6b1feae428d57bade8456d06a87e3dc84"
     }
   ],
   "selected_case_studies": [
@@ -3102,9 +3116,22 @@
       "company": "Amazon/AWS",
       "id": 5537813413,
       "merge_commit": "3378fe92b310d2529725c4f241bf3bacf0aea6ff"
+    },
+    {
+      "repo": "salesforce/zana",
+      "owner": "salesforce",
+      "number": 1016,
+      "url": "https://github.com/salesforce/zana/pull/1016",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T14:08:55Z",
+      "title": "fix(host-daemon): default a UTF-8 locale for CLI agents started without one",
+      "company": "Salesforce",
+      "id": 5598985355,
+      "merge_commit": "7160c0f6b1feae428d57bade8456d06a87e3dc84"
     }
   ],
-  "organization_owned_merged_total": 128,
+  "organization_owned_merged_total": 129,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3267,7 +3294,7 @@
       "owner": "salesforce",
       "type": "Organization",
       "repository": "salesforce/agentscript",
-      "count": 3
+      "count": 4
     },
     {
       "owner": "github",
