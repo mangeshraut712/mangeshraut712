@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-02",
-  "source": "December 2, 2026 (IST): 129 prior public external merge records plus canonical AWS VAMS #2172.",
+  "source": "December 2, 2026 (IST): 130 prior public external merge records plus canonical AWS VAMS #2175.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 130,
-  "total": 130,
-  "company_total": 104,
+  "external_merged_total": 131,
+  "total": 131,
+  "company_total": 105,
   "goal": 150,
   "organizations": [
     {
@@ -49,8 +49,9 @@
     {
       "owner": "awslabs",
       "company": "Amazon/AWS",
-      "count": 46,
+      "count": 47,
       "prs": [
+        "https://github.com/awslabs/visual-asset-management-system/pull/2175",
         "https://github.com/awslabs/visual-asset-management-system/pull/2172",
         "https://github.com/awslabs/visual-asset-management-system/pull/2162",
         "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207",
@@ -247,6 +248,19 @@
     }
   ],
   "merge_evidence": [
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2175,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2175",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T07:46:29Z",
+      "title": "Fix vamscli zip-download create hint for a job that ended FAILED",
+      "company": "Amazon/AWS",
+      "id": 5595581495,
+      "merge_commit": "54a5612b4deffcca273f12c9abc020e0f54331b3"
+    },
     {
       "repo": "awslabs/visual-asset-management-system",
       "owner": "awslabs",
@@ -1647,6 +1661,19 @@
   ],
   "external_scope": "Public authored merged PRs excluding repositories owned by mangeshraut712, dayx61, huggingface, and Roojool",
   "external_merge_evidence": [
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2175,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2175",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T07:46:29Z",
+      "title": "Fix vamscli zip-download create hint for a job that ended FAILED",
+      "company": "Amazon/AWS",
+      "id": 5595581495,
+      "merge_commit": "54a5612b4deffcca273f12c9abc020e0f54331b3"
+    },
     {
       "repo": "awslabs/visual-asset-management-system",
       "owner": "awslabs",
@@ -3077,14 +3104,14 @@
       "merge_commit": "3378fe92b310d2529725c4f241bf3bacf0aea6ff"
     }
   ],
-  "organization_owned_merged_total": 127,
+  "organization_owned_merged_total": 128,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
       "owner": "awslabs",
       "type": "Organization",
       "repository": "awslabs/mcp",
-      "count": 46
+      "count": 47
     },
     {
       "owner": "adobe",

@@ -251,3 +251,9 @@ The ledger records **129 public external merges**, including **103 company-allow
 [AWS VAMS #2172](https://github.com/awslabs/visual-asset-management-system/pull/2172) removes the extra slash in the CLI’s “Changed From” path and preserves empty path segments. `scheurik` merged the PR by `mangeshraut712` into `development` at 12:38:12 IST as `faf74c407b157d0d00e6ca740f18df430973fa83`. This verifies upstream acceptance, not release availability.
 
 The ledger records **130 public external merges**, including **104 company-allowlist merges**, **26 wider-ecosystem merges**, **127 organization-owned merges**, and **46 AWS merges**, across **33 owners / organizations** and **52 repositories**. **20** remain toward 150 (86.7%).
+
+## December 2, 2026 (IST): AWS VAMS, 131 external merges
+
+[AWS VAMS #2175](https://github.com/awslabs/visual-asset-management-system/pull/2175) suppresses the CLI's download hint when a ZIP job has failed or been cancelled, while retaining it for timeouts and failed transfers of a completed archive. `scheurik` merged the PR by `mangeshraut712` into `development` at 13:16:29 IST as `54a5612b4deffcca273f12c9abc020e0f54331b3`. This verifies upstream acceptance, not release availability.
+
+The ledger records **131 public external merges**, including **105 company-allowlist merges**, **26 wider-ecosystem merges**, **128 organization-owned merges**, and **47 AWS merges**, across **33 owners / organizations** and **52 repositories**. **19** remain toward 150 (87.3%).
