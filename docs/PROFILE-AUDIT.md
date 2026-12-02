@@ -245,3 +245,9 @@ The ledger records **127 public external merges**, including **101 company-allow
 Both PRs were authored by `mangeshraut712` and accepted upstream, into VAMS `development` and GAIA `main`. This verifies upstream acceptance, not release availability.
 
 The ledger records **129 public external merges**, including **103 company-allowlist merges**, **26 wider-ecosystem merges**, **126 organization-owned merges**, **45 AWS merges**, and **3 AMD merges**, across **33 owners / organizations** and **52 repositories**. **21** remain toward 150 (86.0%).
+
+## December 2, 2026 (IST): AWS VAMS, 130 external merges
+
+[AWS VAMS #2172](https://github.com/awslabs/visual-asset-management-system/pull/2172) removes the extra slash in the CLI’s “Changed From” path and preserves empty path segments. `scheurik` merged the PR by `mangeshraut712` into `development` at 12:38:12 IST as `faf74c407b157d0d00e6ca740f18df430973fa83`. This verifies upstream acceptance, not release availability.
+
+The ledger records **130 public external merges**, including **104 company-allowlist merges**, **26 wider-ecosystem merges**, **127 organization-owned merges**, and **46 AWS merges**, across **33 owners / organizations** and **52 repositories**. **20** remain toward 150 (86.7%).
