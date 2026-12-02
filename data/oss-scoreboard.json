@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-02",
-  "source": "December 2, 2026 (IST): 125 prior public external merge records plus canonical AWS VAMS #2163 and #2159.",
+  "source": "December 2, 2026 (IST): 127 prior public external merge records plus canonical AWS VAMS #2162 and AMD GAIA #9669.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 127,
-  "total": 127,
-  "company_total": 101,
+  "external_merged_total": 129,
+  "total": 129,
+  "company_total": 103,
   "goal": 150,
   "organizations": [
     {
@@ -24,8 +24,9 @@
     {
       "owner": "amd",
       "company": "AMD",
-      "count": 2,
+      "count": 3,
       "prs": [
+        "https://github.com/amd/gaia/pull/9669",
         "https://github.com/amd/gaia/pull/9560",
         "https://github.com/amd/gaia/pull/6656"
       ]
@@ -48,8 +49,9 @@
     {
       "owner": "awslabs",
       "company": "Amazon/AWS",
-      "count": 44,
+      "count": 45,
       "prs": [
+        "https://github.com/awslabs/visual-asset-management-system/pull/2162",
         "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207",
         "https://github.com/awslabs/stickler/pull/555",
         "https://github.com/awslabs/visual-asset-management-system/pull/1641",
@@ -244,6 +246,32 @@
     }
   ],
   "merge_evidence": [
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9669,
+      "url": "https://github.com/amd/gaia/pull/9669",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T01:02:13Z",
+      "title": "fix(features): say a failed notice check or save in the UI, not only the log",
+      "company": "AMD",
+      "id": 5596745909,
+      "merge_commit": "1d1e7f23366edc78e5bd94d415039e1cf75d3118"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2162,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2162",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T00:24:03Z",
+      "title": "Warn when in-VPC search Lambdas cannot reach a cross-Region external bucket",
+      "company": "Amazon/AWS",
+      "id": 5583498480,
+      "merge_commit": "342c21492cdcb27e8d7f6ca0eba12928cd8a37d9"
+    },
     {
       "repo": "awslabs/visual-asset-management-system",
       "owner": "awslabs",
@@ -1605,6 +1633,32 @@
   ],
   "external_scope": "Public authored merged PRs excluding repositories owned by mangeshraut712, dayx61, huggingface, and Roojool",
   "external_merge_evidence": [
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9669,
+      "url": "https://github.com/amd/gaia/pull/9669",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T01:02:13Z",
+      "title": "fix(features): say a failed notice check or save in the UI, not only the log",
+      "company": "AMD",
+      "id": 5596745909,
+      "merge_commit": "1d1e7f23366edc78e5bd94d415039e1cf75d3118"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2162,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2162",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T00:24:03Z",
+      "title": "Warn when in-VPC search Lambdas cannot reach a cross-Region external bucket",
+      "company": "Amazon/AWS",
+      "id": 5583498480,
+      "merge_commit": "342c21492cdcb27e8d7f6ca0eba12928cd8a37d9"
+    },
     {
       "repo": "awslabs/visual-asset-management-system",
       "owner": "awslabs",
@@ -2996,14 +3050,14 @@
       "merge_commit": "3378fe92b310d2529725c4f241bf3bacf0aea6ff"
     }
   ],
-  "organization_owned_merged_total": 124,
+  "organization_owned_merged_total": 126,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
       "owner": "awslabs",
       "type": "Organization",
       "repository": "awslabs/mcp",
-      "count": 44
+      "count": 45
     },
     {
       "owner": "adobe",
@@ -3045,7 +3099,7 @@
       "owner": "amd",
       "type": "Organization",
       "repository": "amd/gaia",
-      "count": 2
+      "count": 3
     },
     {
       "owner": "Netflix",

@@ -234,3 +234,14 @@ The ledger records **125 public external merges**, including **99 company-allowl
 Both PRs were authored by `mangeshraut712` and merged into `development`. This verifies upstream acceptance, not release availability.
 
 The ledger records **127 public external merges**, including **101 company-allowlist merges**, **26 wider-ecosystem merges**, **124 organization-owned merges**, and **44 AWS merges**, across **33 owners / organizations** and **52 repositories**. **23** remain toward 150 (84.7%).
+
+## December 2, 2026 (IST): AWS VAMS and AMD GAIA, 129 external merges
+
+| Pull request | Merged by | Time (IST) | Merge commit |
+| --- | --- | --- | --- |
+| [VAMS #2162](https://github.com/awslabs/visual-asset-management-system/pull/2162): Warn when in-VPC search cannot reach a cross-region external bucket | `scheurik` | 05:54:03 | `342c21492cdcb27e8d7f6ca0eba12928cd8a37d9` |
+| [GAIA #9669](https://github.com/amd/gaia/pull/9669): Show failed feature-notice checks and saves in the UI | `kovtcharov-amd` | 06:32:13 | `1d1e7f23366edc78e5bd94d415039e1cf75d3118` |
+
+Both PRs were authored by `mangeshraut712` and accepted upstream, into VAMS `development` and GAIA `main`. This verifies upstream acceptance, not release availability.
+
+The ledger records **129 public external merges**, including **103 company-allowlist merges**, **26 wider-ecosystem merges**, **126 organization-owned merges**, **45 AWS merges**, and **3 AMD merges**, across **33 owners / organizations** and **52 repositories**. **21** remain toward 150 (86.0%).
