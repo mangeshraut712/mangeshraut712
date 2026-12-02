@@ -270,3 +270,9 @@ The ledger records **132 public external merges**, including **106 company-allow
 [Microsoft SandDance #870](https://github.com/microsoft/SandDance/pull/870), authored by `mangeshraut712`, lets embedding callers reset snapshots when loading data. GitHub records the merge into `main` at 00:07:06 IST as `1983161cddaccaa42d98d1412e7f5d14ee438329`. This refresh verified the upstream merge, not a release or a fresh upstream test run.
 
 The ledger now records **133 public external merges**, **107 company-allowlist merges**, **26 wider-ecosystem merges**, and **130 organization-owned merges** across **33 owners / organizations** and **53 repositories**. **17** remain toward 150 (88.7%).
+
+## December 3, 2026 (IST): first verified LG FOSSLight merge, 134 external merges
+
+[LG FOSSLight Util #328](https://github.com/fosslight/fosslight_util/pull/328) preserves wildcard directory exclusions in the scanners’ live `-e` path. `soimkim` merged the PR by `mangeshraut712` into `main` at 03:14:49 IST as `0d870ec2c83a5c1d8cb4be38f3630f0a18995f57`. [LG Electronics identifies FOSSLight as its open-source project](https://opensource.lge.com/project). The authored public merge search under `fosslight` returned this PR only. This verifies upstream acceptance, not a package release.
+
+The ledger records **134 public external merges**, including **108 company-allowlist merges**, **26 wider-ecosystem merges** and **131 organization-owned merges**, across **34 owners / organizations** and **54 repositories**. **16** remain toward 150 (89.3%). LG moves off the first-merge watchlist.

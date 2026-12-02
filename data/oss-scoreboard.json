@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-03",
-  "source": "December 3, 2026 (IST): 132 prior public external merge records plus canonical Microsoft SandDance #870.",
+  "source": "December 3, 2026 (IST): 133 prior public external merge records plus canonical LG FOSSLight Util #328.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 133,
-  "total": 133,
-  "company_total": 107,
+  "external_merged_total": 134,
+  "total": 134,
+  "company_total": 108,
   "goal": 150,
   "organizations": [
     {
@@ -247,9 +247,30 @@
       "prs": [
         "https://github.com/carbon-design-system/carbon/pull/24019"
       ]
+    },
+    {
+      "owner": "fosslight",
+      "company": "LG",
+      "count": 1,
+      "prs": [
+        "https://github.com/fosslight/fosslight_util/pull/328"
+      ]
     }
   ],
   "merge_evidence": [
+    {
+      "repo": "fosslight/fosslight_util",
+      "owner": "fosslight",
+      "number": 328,
+      "url": "https://github.com/fosslight/fosslight_util/pull/328",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T21:44:49Z",
+      "title": "fix(exclude): keep wildcards when stripping a trailing slash",
+      "company": "LG",
+      "id": 5153993047,
+      "merge_commit": "0d870ec2c83a5c1d8cb4be38f3630f0a18995f57"
+    },
     {
       "repo": "microsoft/SandDance",
       "owner": "microsoft",
@@ -1689,6 +1710,19 @@
   ],
   "external_scope": "Public authored merged PRs excluding repositories owned by mangeshraut712, dayx61, huggingface, and Roojool",
   "external_merge_evidence": [
+    {
+      "repo": "fosslight/fosslight_util",
+      "owner": "fosslight",
+      "number": 328,
+      "url": "https://github.com/fosslight/fosslight_util/pull/328",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T21:44:49Z",
+      "title": "fix(exclude): keep wildcards when stripping a trailing slash",
+      "company": "LG",
+      "id": 5153993047,
+      "merge_commit": "0d870ec2c83a5c1d8cb4be38f3630f0a18995f57"
+    },
     {
       "repo": "microsoft/SandDance",
       "owner": "microsoft",
@@ -3158,7 +3192,7 @@
       "merge_commit": "7160c0f6b1feae428d57bade8456d06a87e3dc84"
     }
   ],
-  "organization_owned_merged_total": 130,
+  "organization_owned_merged_total": 131,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3357,6 +3391,12 @@
       "owner": "Lightning-AI",
       "type": "Organization",
       "repository": "Lightning-AI/sdk",
+      "count": 1
+    },
+    {
+      "owner": "fosslight",
+      "type": "Organization",
+      "repository": "fosslight/fosslight_util",
       "count": 1
     }
   ],
