@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-03",
-  "source": "December 3, 2026 (IST): 133 prior public external merge records plus canonical LG FOSSLight Util #328.",
+  "source": "December 3, 2026 (IST): 134 prior public external merge records plus canonical Backlot #1711.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 134,
-  "total": 134,
+  "external_merged_total": 135,
+  "total": 135,
   "company_total": 108,
   "goal": 150,
   "organizations": [
@@ -3190,9 +3190,21 @@
       "company": "Salesforce",
       "id": 5598985355,
       "merge_commit": "7160c0f6b1feae428d57bade8456d06a87e3dc84"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1711,
+      "url": "https://github.com/brekkylab/backlot/pull/1711",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-03T16:04:55Z",
+      "title": "github: a since reads an hour alone, an offset after it and a week date before a time as real reads them",
+      "id": 5624273757,
+      "merge_commit": "26643f175ea33dc64cb6c8d798f05e07df3b10b1"
     }
   ],
-  "organization_owned_merged_total": 131,
+  "organization_owned_merged_total": 132,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3295,7 +3307,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 8
+      "count": 9
     },
     {
       "owner": "eugenioenko",

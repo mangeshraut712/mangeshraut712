@@ -276,3 +276,9 @@ The ledger now records **133 public external merges**, **107 company-allowlist m
 [LG FOSSLight Util #328](https://github.com/fosslight/fosslight_util/pull/328) preserves wildcard directory exclusions in the scanners’ live `-e` path. `soimkim` merged the PR by `mangeshraut712` into `main` at 03:14:49 IST as `0d870ec2c83a5c1d8cb4be38f3630f0a18995f57`. [LG Electronics identifies FOSSLight as its open-source project](https://opensource.lge.com/project). The authored public merge search under `fosslight` returned this PR only. This verifies upstream acceptance, not a package release.
 
 The ledger records **134 public external merges**, including **108 company-allowlist merges**, **26 wider-ecosystem merges** and **131 organization-owned merges**, across **34 owners / organizations** and **54 repositories**. **16** remain toward 150 (89.3%). LG moves off the first-merge watchlist.
+
+## December 3, 2026 (IST): Backlot date filters, 135 external merges
+
+[nuriyoo squash-merged Backlot #1711](https://github.com/brekkylab/backlot/pull/1711) by `mangeshraut712` at 21:34:55 IST ([merge commit](https://github.com/brekkylab/backlot/commit/26643f175ea33dc64cb6c8d798f05e07df3b10b1)). The patch aligns issue and comment date filters with observed GitHub behavior for hour-only times and ISO week dates. The maintainer reported 657 tests passing before updating the branch from main and hosted CI passing on the updated head. This refresh verified the merge and did not rerun the upstream suite.
+
+The ledger now records **135 public external merges**, **108 company-allowlist merges**, **27 wider-ecosystem merges** and **132 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **15** remain toward 150 (90.0%).
