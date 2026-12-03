@@ -104,20 +104,20 @@ VAD figures are from the [Sep 11, 2026 CI run](https://github.com/mangeshraut712
 ### Open-source contributions
 
 ```text
-135 / 150  ██████████████████░░  90.0%
+136 / 150  ██████████████████░░  90.7%
 ```
 
-As of **December 3, 2026 (IST)**, GitHub records **135 public external merges**, including **108 company-allowlist merges**, with **15 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
+As of **December 3, 2026 (IST)**, GitHub records **136 public external merges**, including **108 company-allowlist merges**, with **14 remaining** toward 150. [Evidence and scope](data/oss-scoreboard.json).
 
 [Salesforce Evalon #28](https://github.com/salesforce/evalon/pull/28) records remote-agent responses under the configured participant, preventing mislabelled transcripts and duplicate self-history. [AWS VAMS #2113](https://github.com/awslabs/visual-asset-management-system/pull/2113) prevents double-counting hidden child links in the tree view, and [#2114](https://github.com/awslabs/visual-asset-management-system/pull/2114) preserves the metadata and attributes of files left untouched by a version revert. [Supergateway #398](https://github.com/supercorp-ai/supergateway/pull/398) updates the Node runtime shipped in the project’s Docker images from 20 to 24. Recent AWS VAMS merges preserve empty path segments in [vector indexing (#2095)](https://github.com/awslabs/visual-asset-management-system/pull/2095) and [file-search re-indexing (#2104)](https://github.com/awslabs/visual-asset-management-system/pull/2104), and use the existing [bucket-registration lookup for versioning (#2096)](https://github.com/awslabs/visual-asset-management-system/pull/2096). [AWS VAMS #2090](https://github.com/awslabs/visual-asset-management-system/pull/2090) and [#2093](https://github.com/awslabs/visual-asset-management-system/pull/2093) fix order-dependent vector-indexer tests and defer creating local files until downloads succeed. [AWS VAMS #2078](https://github.com/awslabs/visual-asset-management-system/pull/2078), fixes File Manager tests selecting a folder instead of a same-named file. [IBM Carbon #24019](https://github.com/carbon-design-system/carbon/pull/24019) fixes a date picker that would not reopen after Enter or Escape. [AWS MCP #5079](https://github.com/awslabs/mcp/pull/5079) fixes OpenAPI MCP Server setup examples so they match its stdio behavior, including a Windows JSON example that now parses. [AWS VAMS #1822](https://github.com/awslabs/visual-asset-management-system/pull/1822) fixes false test expiry after a delay between collection and execution. Other recent maintainer merges include [Intel LLVM #23734](https://github.com/intel/llvm/pull/23734) and [AWS Stickler #556](https://github.com/awslabs/stickler/pull/556).
 
-On December 3 (IST), [Backlot #1711](https://github.com/brekkylab/backlot/pull/1711) brought issue and comment date filters closer to GitHub’s behavior for hour-only times and ISO week dates.
+On December 3 (IST), [Backlot #1711](https://github.com/brekkylab/backlot/pull/1711) brought issue and comment date filters closer to GitHub’s behavior for hour-only times and ISO week dates. [Backlot #1712](https://github.com/brekkylab/backlot/pull/1712) makes repository automation error responses match GitHub’s API behavior.
 
 #### By company group and open-source organization (allowlist & ecosystem scoreboard)
 
 On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Salesforce Evalon merge, two Backlot merges, two Vercel Streamdown merges ([#786](https://github.com/vercel/streamdown/pull/786) and [#792](https://github.com/vercel/streamdown/pull/792)), and the first [Lightning AI SDK merge (#262)](https://github.com/Lightning-AI/sdk/pull/262) brought the [verified total to 120](data/oss-scoreboard.json).
 
-On December 1 (IST), [AWS Social Messaging Toolkit #231](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/231) added a Stack Detail warning for explicitly configured legacy Bedrock models. [AWS Stickler #669](https://github.com/awslabs/stickler/pull/669) fixed exact set comparison to use membership, and [#670](https://github.com/awslabs/stickler/pull/670) fixed tuple scoring inside lists. [Microsoft jbpf #136](https://github.com/microsoft/jbpf/pull/136) standardized C++ string-length calls in the LCM CLI and reverse-proxy example without changing their behavior. [AMD GAIA #9560](https://github.com/amd/gaia/pull/9560) fixes removal of attachments from cached Python agent chats. The company allowlist accounts for 108 merges and the wider ecosystem for 27. The 150-merge goal includes both groups.
+On December 1 (IST), [AWS Social Messaging Toolkit #231](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/231) added a Stack Detail warning for explicitly configured legacy Bedrock models. [AWS Stickler #669](https://github.com/awslabs/stickler/pull/669) fixed exact set comparison to use membership, and [#670](https://github.com/awslabs/stickler/pull/670) fixed tuple scoring inside lists. [Microsoft jbpf #136](https://github.com/microsoft/jbpf/pull/136) standardized C++ string-length calls in the LCM CLI and reverse-proxy example without changing their behavior. [AMD GAIA #9560](https://github.com/amd/gaia/pull/9560) fixes removal of attachments from cached Python agent chats. The company allowlist accounts for 108 merges and the wider ecosystem for 28. The 150-merge goal includes both groups.
 
 On December 2 (IST), [AWS VAMS #2163](https://github.com/awslabs/visual-asset-management-system/pull/2163) surfaced the archive container’s refusal reason in workflow runs, and [#2159](https://github.com/awslabs/visual-asset-management-system/pull/2159) deferred create-database validation messages until the form is edited. [AWS VAMS #2162](https://github.com/awslabs/visual-asset-management-system/pull/2162) warns when in-VPC search cannot reach an external bucket in another region, and [AMD GAIA #9669](https://github.com/amd/gaia/pull/9669) makes failed feature-notice checks or saves visible in the UI. [AWS VAMS #2172](https://github.com/awslabs/visual-asset-management-system/pull/2172) removes an extra separator from the CLI version-provenance path without collapsing empty path segments. [AWS VAMS #2175](https://github.com/awslabs/visual-asset-management-system/pull/2175) stops suggesting an archive download after a ZIP job fails or is cancelled.
 
@@ -142,7 +142,7 @@ On December 3 (IST), [Microsoft SandDance #870](https://github.com/microsoft/San
 | [OpenAI](https://github.com/openai/codex-security/pull/754) | `openai` | 1 | Target Company | codex-security CLI error guidance & output clarity |
 | [Samsung](https://github.com/Samsung/CredSweeper/pull/997) | `Samsung` | 1 | Target Company | CredSweeper credential scanner install-guide documentation |
 | [Walmart](https://github.com/walmartlabs/json-to-simple-graphql-schema/pull/50) | `walmartlabs` | 2 | Target Company | JSON-to-GraphQL CLI compatibility on Node.js 22+ & [Lacinia documentation cleanup](https://github.com/walmartlabs/lacinia/pull/478) |
-| [Brekkylab](https://github.com/brekkylab/backlot/pull/788) | `brekkylab` | 9 | External OSS | Backlot: media asset ingest, pipeline automation & test suites |
+| [Brekkylab](https://github.com/brekkylab/backlot/pull/788) | `brekkylab` | 10 | External OSS | Backlot: media asset ingest, pipeline automation & test suites |
 | [Eugenio Enko](https://github.com/eugenioenko/ttt/pull/947) | `eugenioenko` | 3 | External OSS | TTT (Terminal Text Tools): terminal stream processing & utility pipelines |
 | [FINOS](https://github.com/finos/architecture-as-code/pull/3331) | `finos` | 2 | External Org | Architecture-as-Code schema validation & model export |
 | [GitHub](https://github.com/github/gitignore/pull/4942) | `github` | 1 | External Org | GitHub official gitignore template definitions |
@@ -157,14 +157,14 @@ On December 3 (IST), [Microsoft SandDance #870](https://github.com/microsoft/San
 | [Vercel](https://github.com/vercel/streamdown/pull/786) | `vercel` | 2 | External Org | Streamdown table links and Node.js contributor setup |
 | [Lightning AI](https://github.com/Lightning-AI/sdk/pull/262) | `Lightning-AI` | 1 | External Org | CLI startup without platform fork hooks |
 | [LG](https://github.com/fosslight/fosslight_util/pull/328) | `fosslight` | 1 | Target Company | FOSSLight Scanner wildcard directory exclusions |
-| **Total** | **34 Owners / Orgs** | **135** | **108 Goal · 27 Ext** | **54 Repositories across 135 verified merged pull requests** |
+| **Total** | **34 Owners / Orgs** | **136** | **108 Goal · 28 Ext** | **54 Repositories across 136 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 8 company groups</b></summary>
 
 <br>
 
-As of December 3, 2026 (IST), none of the 135 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of December 3, 2026 (IST), none of the 136 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |

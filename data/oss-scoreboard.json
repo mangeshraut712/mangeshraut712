@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-03",
-  "source": "December 3, 2026 (IST): 134 prior public external merge records plus canonical Backlot #1711.",
+  "source": "December 3, 2026 (IST): 135 prior public external merge records plus canonical Backlot #1712.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 135,
-  "total": 135,
+  "external_merged_total": 136,
+  "total": 136,
   "company_total": 108,
   "goal": 150,
   "organizations": [
@@ -3202,9 +3202,21 @@
       "title": "github: a since reads an hour alone, an offset after it and a week date before a time as real reads them",
       "id": 5624273757,
       "merge_commit": "26643f175ea33dc64cb6c8d798f05e07df3b10b1"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1712,
+      "url": "https://github.com/brekkylab/backlot/pull/1712",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-03T16:14:59Z",
+      "title": "github: a repository's automations answer a token as the agents backend does, 403 copilot_plan_required on a write and its own not found on a read, with no charset",
+      "id": 5624946527,
+      "merge_commit": "47cf7aafbc8315a6e47ae7441756087e6131f413"
     }
   ],
-  "organization_owned_merged_total": 132,
+  "organization_owned_merged_total": 133,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3307,7 +3319,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 9
+      "count": 10
     },
     {
       "owner": "eugenioenko",

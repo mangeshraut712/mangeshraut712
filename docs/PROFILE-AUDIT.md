@@ -282,3 +282,9 @@ The ledger records **134 public external merges**, including **108 company-allow
 [nuriyoo squash-merged Backlot #1711](https://github.com/brekkylab/backlot/pull/1711) by `mangeshraut712` at 21:34:55 IST ([merge commit](https://github.com/brekkylab/backlot/commit/26643f175ea33dc64cb6c8d798f05e07df3b10b1)). The patch aligns issue and comment date filters with observed GitHub behavior for hour-only times and ISO week dates. The maintainer reported 657 tests passing before updating the branch from main and hosted CI passing on the updated head. This refresh verified the merge and did not rerun the upstream suite.
 
 The ledger now records **135 public external merges**, **108 company-allowlist merges**, **27 wider-ecosystem merges** and **132 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **15** remain toward 150 (90.0%).
+
+## December 3, 2026 (IST): Backlot automation responses, 136 external merges
+
+[nuriyoo squash-merged Backlot #1712](https://github.com/brekkylab/backlot/pull/1712) by `mangeshraut712` at 21:44:59 IST ([merge commit](https://github.com/brekkylab/backlot/commit/47cf7aafbc8315a6e47ae7441756087e6131f413)). The patch makes repository automation error responses match observed GitHub API behavior without changing the separate rate-limit response. The maintainer reported 644 tests passing before updating from main and hosted CI passing on the updated head. This refresh verified the merge and did not rerun the upstream suite.
+
+The ledger now records **136 public external merges**, **108 company-allowlist merges**, **28 wider-ecosystem merges** and **133 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **14** remain toward 150 (90.7%).
