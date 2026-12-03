@@ -294,3 +294,9 @@ The ledger now records **136 public external merges**, **108 company-allowlist m
 [scheurik merged AWS VAMS #2249](https://github.com/awslabs/visual-asset-management-system/pull/2249) by `mangeshraut712` at 23:13:14 IST ([merge commit](https://github.com/awslabs/visual-asset-management-system/commit/dbb853c7b7f3149535eb2a8f214d05e422c8d179)). The test now checks the URL returned by the mock instead of rebuilding the expected URL from a second clock reading. The PR reports reproducing the original second-boundary failure and passing 7,485 web tests after the fix; this profile refresh did not rerun the upstream suite.
 
 The ledger now records **137 public external merges**, **109 company-allowlist merges**, **28 wider-ecosystem merges** and **134 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **13** remain toward 150 (91.3%).
+
+## December 4, 2026 (IST): AWS VAMS concurrency tests, 138 external merges
+
+[scheurik merged AWS VAMS #2250](https://github.com/awslabs/visual-asset-management-system/pull/2250) by `mangeshraut712` at 23:55:52 IST on December 3 ([merge commit](https://github.com/awslabs/visual-asset-management-system/commit/354eb20d9bf648e18cd208eb5fdb400abdaf3489)). This test-only change verifies overlapping S3 stand-in calls using a synchronization barrier rather than assuming the runner can finish within a fixed latency. The PR reports 14 tests passing in its file; this profile refresh did not rerun the upstream suite.
+
+The ledger now records **138 public external merges**, **110 company-allowlist merges**, **28 wider-ecosystem merges** and **135 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **12** remain toward 150 (92.0%).
