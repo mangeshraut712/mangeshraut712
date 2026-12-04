@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-04",
-  "source": "December 4, 2026 (IST): 142 prior public external merge records plus canonical AWS VAMS #2296.",
+  "source": "December 4, 2026 (IST): reconciled 144 public external merge records; backfilled canonical AMD GAIA #9668 from December 2.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 143,
-  "total": 143,
-  "company_total": 115,
+  "external_merged_total": 144,
+  "total": 144,
+  "company_total": 116,
   "goal": 150,
   "organizations": [
     {
@@ -24,11 +24,12 @@
     {
       "owner": "amd",
       "company": "AMD",
-      "count": 3,
+      "count": 4,
       "prs": [
         "https://github.com/amd/gaia/pull/9669",
         "https://github.com/amd/gaia/pull/9560",
-        "https://github.com/amd/gaia/pull/6656"
+        "https://github.com/amd/gaia/pull/6656",
+        "https://github.com/amd/gaia/pull/9668"
       ]
     },
     {
@@ -1759,6 +1760,19 @@
       "company": "Amazon/AWS",
       "id": 5634597057,
       "merge_commit": "2004c56082fa468824fab484081b3671ab87772f"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9668,
+      "url": "https://github.com/amd/gaia/pull/9668",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T17:20:45Z",
+      "title": "fix(ui): the features notice waits for a drop from an earlier Full",
+      "company": "AMD",
+      "id": 5594330823,
+      "merge_commit": "c67325cb406035fe3595a34e9e0b2aedb10080ea"
     }
   ],
   "selected_case_studies": [
@@ -3403,9 +3417,22 @@
       "company": "Amazon/AWS",
       "id": 5634597057,
       "merge_commit": "2004c56082fa468824fab484081b3671ab87772f"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9668,
+      "url": "https://github.com/amd/gaia/pull/9668",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-02T17:20:45Z",
+      "title": "fix(ui): the features notice waits for a drop from an earlier Full",
+      "company": "AMD",
+      "id": 5594330823,
+      "merge_commit": "c67325cb406035fe3595a34e9e0b2aedb10080ea"
     }
   ],
-  "organization_owned_merged_total": 140,
+  "organization_owned_merged_total": 141,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3454,7 +3481,7 @@
       "owner": "amd",
       "type": "Organization",
       "repository": "amd/gaia",
-      "count": 3
+      "count": 4
     },
     {
       "owner": "Netflix",
