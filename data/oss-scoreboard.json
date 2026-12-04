@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-04",
-  "source": "December 4, 2026 (IST): reconciled 144 public external merge records; backfilled canonical AMD GAIA #9668 from December 2.",
+  "checked_on": "2026-12-05",
+  "source": "December 5, 2026 (IST): reconciled 145 public external merge records, including AWS Stickler #557.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 144,
-  "total": 144,
-  "company_total": 116,
+  "external_merged_total": 145,
+  "total": 145,
+  "company_total": 117,
   "goal": 150,
   "organizations": [
     {
@@ -50,7 +50,7 @@
     {
       "owner": "awslabs",
       "company": "Amazon/AWS",
-      "count": 54,
+      "count": 55,
       "prs": [
         "https://github.com/awslabs/visual-asset-management-system/pull/2175",
         "https://github.com/awslabs/visual-asset-management-system/pull/2172",
@@ -105,7 +105,8 @@
         "https://github.com/awslabs/visual-asset-management-system/pull/2253",
         "https://github.com/awslabs/visual-asset-management-system/pull/2262",
         "https://github.com/awslabs/visual-asset-management-system/pull/2251",
-        "https://github.com/awslabs/visual-asset-management-system/pull/2296"
+        "https://github.com/awslabs/visual-asset-management-system/pull/2296",
+        "https://github.com/awslabs/stickler/pull/557"
       ]
     },
     {
@@ -1773,6 +1774,19 @@
       "company": "AMD",
       "id": 5594330823,
       "merge_commit": "c67325cb406035fe3595a34e9e0b2aedb10080ea"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 557,
+      "url": "https://github.com/awslabs/stickler/pull/557",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-04T22:09:16Z",
+      "title": "test: enforce checkout imports across the suite",
+      "company": "Amazon/AWS",
+      "id": 5236469878,
+      "merge_commit": "8a83a3c89fc52277c7abb5a1fd624d720abc2654"
     }
   ],
   "selected_case_studies": [
@@ -3430,16 +3444,29 @@
       "company": "AMD",
       "id": 5594330823,
       "merge_commit": "c67325cb406035fe3595a34e9e0b2aedb10080ea"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 557,
+      "url": "https://github.com/awslabs/stickler/pull/557",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-04T22:09:16Z",
+      "title": "test: enforce checkout imports across the suite",
+      "company": "Amazon/AWS",
+      "id": 5236469878,
+      "merge_commit": "8a83a3c89fc52277c7abb5a1fd624d720abc2654"
     }
   ],
-  "organization_owned_merged_total": 141,
+  "organization_owned_merged_total": 142,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
       "owner": "awslabs",
       "type": "Organization",
       "repository": "awslabs/mcp",
-      "count": 54
+      "count": 55
     },
     {
       "owner": "adobe",

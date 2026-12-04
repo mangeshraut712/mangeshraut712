@@ -336,3 +336,9 @@ The ledger now records **143 public external merges**, **115 company-allowlist m
 [AMD GAIA #9668](https://github.com/amd/gaia/pull/9668), authored by `mangeshraut712`, was merged by `kovtcharov-amd` on December 2 at 22:50:45 IST ([merge commit](https://github.com/amd/gaia/commit/c67325cb406035fe3595a34e9e0b2aedb10080ea)). It records the previous mode so an automatic lower-feature mode shows a notice after an earlier Full launch, not on a first launch. It is distinct from [#9669](https://github.com/amd/gaia/pull/9669), which reports failed notice checks or saves. The audit verified merge metadata and diff scope, not upstream runtime tests. This is a December 2 backfill, not a December 4 merge.
 
 The ledger records **144 public external merges**, **116 company-allowlist merges**, **28 wider-ecosystem merges** and **141 organization-owned merges**. **6** remain toward 150 (96.0%).
+
+## December 5, 2026 (IST): AWS Stickler checkout import guard, 145 external merges
+
+[sromoam merged AWS Stickler #557](https://github.com/awslabs/stickler/pull/557) by `mangeshraut712` into `dev` at 03:39:16 IST ([merge commit](https://github.com/awslabs/stickler/commit/8a83a3c89fc52277c7abb5a1fd624d720abc2654)). A pytest startup guard stops the suite when imports resolve to a different Stickler checkout. The [maintainer review](https://github.com/awslabs/stickler/pull/557#pullrequestreview-6197325490) reports 21 guard tests passing and a full merged-tree run of 7,498 passing, 3 skipped and 1 xfailed after separately rerunning two load-sensitive checks. This profile refresh verified the merge and did not rerun the upstream suite.
+
+The ledger records **145 public external merges**, **117 company-allowlist merges**, **28 wider-ecosystem merges** and **142 organization-owned merges**. **5** remain toward 150 (96.7%).
