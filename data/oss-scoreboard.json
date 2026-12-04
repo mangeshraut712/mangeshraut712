@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-04",
-  "source": "December 4, 2026 (IST): 140 prior public external merge records plus canonical AWS VAMS #2262.",
+  "source": "December 4, 2026 (IST): 141 prior public external merge records plus canonical AWS VAMS #2251.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 141,
-  "total": 141,
-  "company_total": 113,
+  "external_merged_total": 142,
+  "total": 142,
+  "company_total": 114,
   "goal": 150,
   "organizations": [
     {
@@ -49,7 +49,7 @@
     {
       "owner": "awslabs",
       "company": "Amazon/AWS",
-      "count": 52,
+      "count": 53,
       "prs": [
         "https://github.com/awslabs/visual-asset-management-system/pull/2175",
         "https://github.com/awslabs/visual-asset-management-system/pull/2172",
@@ -102,7 +102,8 @@
         "https://github.com/awslabs/visual-asset-management-system/pull/2250",
         "https://github.com/awslabs/visual-asset-management-system/pull/2260",
         "https://github.com/awslabs/visual-asset-management-system/pull/2253",
-        "https://github.com/awslabs/visual-asset-management-system/pull/2262"
+        "https://github.com/awslabs/visual-asset-management-system/pull/2262",
+        "https://github.com/awslabs/visual-asset-management-system/pull/2251"
       ]
     },
     {
@@ -1731,6 +1732,19 @@
       "company": "Amazon/AWS",
       "id": 5625161396,
       "merge_commit": "aaa1d521a2e166a7b4881a5e940b1aeb746d93f9"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2251,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2251",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-04T07:07:19Z",
+      "title": "Load the execute-workflow modal with retry and an error boundary",
+      "company": "Amazon/AWS",
+      "id": 5623338964,
+      "merge_commit": "ab5edf2dac19c1c3ce5e683e629389b17449f8ee"
     }
   ],
   "selected_case_studies": [
@@ -3349,16 +3363,29 @@
       "company": "Amazon/AWS",
       "id": 5625161396,
       "merge_commit": "aaa1d521a2e166a7b4881a5e940b1aeb746d93f9"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2251,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2251",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-04T07:07:19Z",
+      "title": "Load the execute-workflow modal with retry and an error boundary",
+      "company": "Amazon/AWS",
+      "id": 5623338964,
+      "merge_commit": "ab5edf2dac19c1c3ce5e683e629389b17449f8ee"
     }
   ],
-  "organization_owned_merged_total": 138,
+  "organization_owned_merged_total": 139,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
       "owner": "awslabs",
       "type": "Organization",
       "repository": "awslabs/mcp",
-      "count": 52
+      "count": 53
     },
     {
       "owner": "adobe",
