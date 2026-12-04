@@ -306,3 +306,9 @@ The ledger now records **138 public external merges**, **110 company-allowlist m
 [scheurik merged AWS VAMS #2260](https://github.com/awslabs/visual-asset-management-system/pull/2260) by `mangeshraut712` at 01:27:55 IST ([merge commit](https://github.com/awslabs/visual-asset-management-system/commit/c272942b6e52cdc9b7dbf084393d71bf79783daa)). The change aligns the web client's single-file asset companion paths with the backend's rules, including viewer references and workflow inputs. The re-review reported 43 path tests and 3,346 importing-module tests passing on the reviewed revisions. This profile refresh verified the merge and did not rerun the upstream suites.
 
 The ledger now records **139 public external merges**, **111 company-allowlist merges**, **28 wider-ecosystem merges** and **136 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **11** remain toward 150 (92.7%).
+
+## December 4, 2026 (IST): AWS VAMS multi-file viewer, 140 external merges
+
+[scheurik merged AWS VAMS #2253](https://github.com/awslabs/visual-asset-management-system/pull/2253) by `mangeshraut712` into `development` at 06:11:41 IST ([merge commit](https://github.com/awslabs/visual-asset-management-system/commit/e09b2276384b1ac67d412bc5b383aac10d4fdcd0)). The change hides View Asset Files unless a viewer supports the whole selection. The maintainer reported 42 tests across five suites and a deployment check on an earlier reviewed revision; hosted checks passed on the merged head. This profile refresh verified the merge and did not rerun the upstream suites.
+
+The ledger now records **140 public external merges**, **112 company-allowlist merges**, **28 wider-ecosystem merges** and **137 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **10** remain toward 150 (93.3%).
