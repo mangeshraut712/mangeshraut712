@@ -312,3 +312,9 @@ The ledger now records **139 public external merges**, **111 company-allowlist m
 [scheurik merged AWS VAMS #2253](https://github.com/awslabs/visual-asset-management-system/pull/2253) by `mangeshraut712` into `development` at 06:11:41 IST ([merge commit](https://github.com/awslabs/visual-asset-management-system/commit/e09b2276384b1ac67d412bc5b383aac10d4fdcd0)). The change hides View Asset Files unless a viewer supports the whole selection. The maintainer reported 42 tests across five suites and a deployment check on an earlier reviewed revision; hosted checks passed on the merged head. This profile refresh verified the merge and did not rerun the upstream suites.
 
 The ledger now records **140 public external merges**, **112 company-allowlist merges**, **28 wider-ecosystem merges** and **137 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **10** remain toward 150 (93.3%).
+
+## December 4, 2026 (IST): AWS VAMS cancelled viewer loads, 141 external merges
+
+[scheurik merged AWS VAMS #2262](https://github.com/awslabs/visual-asset-management-system/pull/2262) by `mangeshraut712` into `development` at 08:21:57 IST ([merge commit](https://github.com/awslabs/visual-asset-management-system/commit/aaa1d521a2e166a7b4881a5e940b1aeb746d93f9)). The Three.js viewer no longer logs a missing bundle for a cancelled load, but still reports genuine failures. The maintainer's AI-assisted review record reports 14 cleanup tests passing, 231 viewer tests across 16 suites, and deployment checks on the prior reviewed revision; the maintainer's update did not change the author’s files. This profile refresh verified the merge and did not rerun the upstream suites.
+
+The ledger now records **141 public external merges**, **113 company-allowlist merges**, **28 wider-ecosystem merges** and **138 organization-owned merges** across **34 owners / organizations** and **54 repositories**. **9** remain toward 150 (94.0%).
