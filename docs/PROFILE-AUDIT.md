@@ -348,3 +348,15 @@ The ledger records **145 public external merges**, **117 company-allowlist merge
 [Backlot #1758](https://github.com/brekkylab/backlot/pull/1758), authored by `mangeshraut712`, was merged by `nuriyoo` into `main` at 20:15:02 IST ([merge commit](https://github.com/brekkylab/backlot/commit/f6b8d0f1317f2cf425c54a97baa3ddfbbe7036e0)). The Jira mock now filters label clauses before pagination, including unquoted `EMPTY` and `null` conditions for unlabeled issues. The reviewer applied the compatibility edits and recorded the Jira Cloud observations. GitHub reports five successful Python matrix jobs on the merge commit; upstream tests were not rerun for this profile refresh.
 
 The ledger records **146 public external merges**, **117 company-allowlist merges**, **29 wider-ecosystem merges** and **143 organization-owned merges**. **4** remain toward 150 (97.3%).
+
+## December 7, 2026 (IST): Three Backlot compatibility fixes, 149 external merges
+
+GitHub records three public PRs authored by `mangeshraut712` and merged into `main` by `nuriyoo`:
+
+- [Backlot #1769](https://github.com/brekkylab/backlot/pull/1769), December 6 at 23:48:00 IST: S3 listings resume past the delimiter group that contains `StartAfter`.
+- [Backlot #1770](https://github.com/brekkylab/backlot/pull/1770), December 6 at 23:56:59 IST: Confluence content filtering applies `postingDay` before pagination.
+- [Backlot #1771](https://github.com/brekkylab/backlot/pull/1771), December 7 at 00:15:25 IST: GitHub tree lookups preserve the resolved commit or tree identity.
+
+The maintainer cited measured service behavior in review. GitHub reports eight successful checks on each final PR head, including five Python matrix jobs; the separate `test` job was skipped. Upstream suites were not rerun for this profile refresh.
+
+The ledger records **149 public external merges**, **117 company-allowlist merges**, **32 wider-ecosystem merges** and **146 organization-owned merges**. **1** remains toward 150 (99.3%).

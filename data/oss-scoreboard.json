@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-06",
-  "source": "December 6, 2026 (IST): reconciled 146 public external merge records, including Backlot #1758.",
+  "checked_on": "2026-12-07",
+  "source": "December 7, 2026 (IST): reconciled 149 public external merge records, including Backlot #1769, #1770 and #1771.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 146,
-  "total": 146,
+  "external_merged_total": 149,
+  "total": 149,
   "company_total": 117,
   "goal": 150,
   "organizations": [
@@ -3469,9 +3469,45 @@
       "title": "jira: JQL label clauses filter issues before pagination",
       "id": 5674099596,
       "merge_commit": "f6b8d0f1317f2cf425c54a97baa3ddfbbe7036e0"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1769,
+      "url": "https://github.com/brekkylab/backlot/pull/1769",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T18:18:00Z",
+      "title": "s3: ListObjectsV2 resumes past the delimiter group containing StartAfter",
+      "id": 5678225563,
+      "merge_commit": "87a7a164fbafbc283a38e5784d36be39294d1c58"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1770,
+      "url": "https://github.com/brekkylab/backlot/pull/1770",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T18:26:59Z",
+      "title": "confluence: content listings filter postingDay before pagination",
+      "id": 5678263178,
+      "merge_commit": "e64b897d630a2f04c2cb4025c23c719148b0b476"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1771,
+      "url": "https://github.com/brekkylab/backlot/pull/1771",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T18:45:25Z",
+      "title": "github: git trees preserve the resolved commit or tree identity",
+      "id": 5678288135,
+      "merge_commit": "8248838006847c211cb5b353eff15fd376e97175"
     }
   ],
-  "organization_owned_merged_total": 143,
+  "organization_owned_merged_total": 146,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3574,7 +3610,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 11
+      "count": 14
     },
     {
       "owner": "eugenioenko",
