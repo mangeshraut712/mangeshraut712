@@ -360,3 +360,11 @@ GitHub records three public PRs authored by `mangeshraut712` and merged into `ma
 The maintainer cited measured service behavior in review. GitHub reports eight successful checks on each final PR head, including five Python matrix jobs; the separate `test` job was skipped. Upstream suites were not rerun for this profile refresh.
 
 The ledger records **149 public external merges**, **117 company-allowlist merges**, **32 wider-ecosystem merges** and **146 organization-owned merges**. **1** remains toward 150 (99.3%).
+
+## December 7, 2026 (IST): Side Hustle Hourly and PQC Migration Skill, 152 external merges
+
+- [Side Hustle Hourly #4](https://github.com/scrapertweeter3-prog/side-hustle-hourly/pull/4), merged by `scrapertweeter3-prog` at 03:45:30 IST: keeps comparison reports and exit codes consistent across output formats. This was the 150th verified external merge.
+- [Side Hustle Hourly #5](https://github.com/scrapertweeter3-prog/side-hustle-hourly/pull/5), merged by `scrapertweeter3-prog` at 03:46:31 IST: rejects zero total hours before calculating a rate.
+- [PQC Migration Skill #24](https://github.com/sujalmallick/pqc-migration-skill/pull/24), merged by `sujalmallick` at 04:19:10 IST: recognizes more key formats during migration inventory. The repository owner confirmed the synthetic fixture tests and noted four green checks.
+
+All three were authored by `mangeshraut712`. This profile refresh verified GitHub merge metadata; it did not rerun upstream tests. The ledger records **152 public external merges**, **117 company-allowlist merges**, **35 wider-ecosystem merges** and **146 organization-owned merges**, across **36 owners** and **56 repositories**. The 150-merge goal is complete (101.3%).

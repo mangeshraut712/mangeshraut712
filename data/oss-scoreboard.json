@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 149 public external merge records, including Backlot #1769, #1770 and #1771.",
+  "source": "December 7, 2026 (IST): reconciled 152 public external merge records, including Side Hustle Hourly #4 and #5 and PQC Migration Skill #24.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 149,
-  "total": 149,
+  "external_merged_total": 152,
+  "total": 152,
   "company_total": 117,
   "goal": 150,
   "organizations": [
@@ -3505,6 +3505,42 @@
       "title": "github: git trees preserve the resolved commit or tree identity",
       "id": 5678288135,
       "merge_commit": "8248838006847c211cb5b353eff15fd376e97175"
+    },
+    {
+      "repo": "scrapertweeter3-prog/side-hustle-hourly",
+      "owner": "scrapertweeter3-prog",
+      "number": 4,
+      "url": "https://github.com/scrapertweeter3-prog/side-hustle-hourly/pull/4",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T22:15:30Z",
+      "title": "Keep comparison reports and exit codes consistent across output formats",
+      "id": 5680808049,
+      "merge_commit": "279685d15f81ab85b896c7c4e4e593fa9d021521"
+    },
+    {
+      "repo": "scrapertweeter3-prog/side-hustle-hourly",
+      "owner": "scrapertweeter3-prog",
+      "number": 5,
+      "url": "https://github.com/scrapertweeter3-prog/side-hustle-hourly/pull/5",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T22:16:31Z",
+      "title": "Reject zero total hours before calculating a rate",
+      "id": 5680838958,
+      "merge_commit": "1bd2df75438329596fcd16662e8ed88397e64618"
+    },
+    {
+      "repo": "sujalmallick/pqc-migration-skill",
+      "owner": "sujalmallick",
+      "number": 24,
+      "url": "https://github.com/sujalmallick/pqc-migration-skill/pull/24",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T22:49:10Z",
+      "title": "fix(scanner): detect PKCS8, OpenSSH and Ed25519 key formats",
+      "id": 5681198152,
+      "merge_commit": "9a5f33b6a98b5a325e8d8a3dc2d4ba194cf2b0e5"
     }
   ],
   "organization_owned_merged_total": 146,
@@ -3712,6 +3748,18 @@
       "owner": "fosslight",
       "type": "Organization",
       "repository": "fosslight/fosslight_util",
+      "count": 1
+    },
+    {
+      "owner": "scrapertweeter3-prog",
+      "type": "User",
+      "repository": "scrapertweeter3-prog/side-hustle-hourly",
+      "count": 2
+    },
+    {
+      "owner": "sujalmallick",
+      "type": "User",
+      "repository": "sujalmallick/pqc-migration-skill",
       "count": 1
     }
   ],
