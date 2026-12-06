@@ -342,3 +342,9 @@ The ledger records **144 public external merges**, **116 company-allowlist merge
 [sromoam merged AWS Stickler #557](https://github.com/awslabs/stickler/pull/557) by `mangeshraut712` into `dev` at 03:39:16 IST ([merge commit](https://github.com/awslabs/stickler/commit/8a83a3c89fc52277c7abb5a1fd624d720abc2654)). A pytest startup guard stops the suite when imports resolve to a different Stickler checkout. The [maintainer review](https://github.com/awslabs/stickler/pull/557#pullrequestreview-6197325490) reports 21 guard tests passing and a full merged-tree run of 7,498 passing, 3 skipped and 1 xfailed after separately rerunning two load-sensitive checks. This profile refresh verified the merge and did not rerun the upstream suite.
 
 The ledger records **145 public external merges**, **117 company-allowlist merges**, **28 wider-ecosystem merges** and **142 organization-owned merges**. **5** remain toward 150 (96.7%).
+
+## December 6, 2026 (IST): Backlot Jira label filtering, 146 external merges
+
+[Backlot #1758](https://github.com/brekkylab/backlot/pull/1758), authored by `mangeshraut712`, was merged by `nuriyoo` into `main` at 20:15:02 IST ([merge commit](https://github.com/brekkylab/backlot/commit/f6b8d0f1317f2cf425c54a97baa3ddfbbe7036e0)). The Jira mock now filters label clauses before pagination, including unquoted `EMPTY` and `null` conditions for unlabeled issues. The reviewer applied the compatibility edits and recorded the Jira Cloud observations. GitHub reports five successful Python matrix jobs on the merge commit; upstream tests were not rerun for this profile refresh.
+
+The ledger records **146 public external merges**, **117 company-allowlist merges**, **29 wider-ecosystem merges** and **143 organization-owned merges**. **4** remain toward 150 (97.3%).

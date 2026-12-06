@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-05",
-  "source": "December 5, 2026 (IST): reconciled 145 public external merge records, including AWS Stickler #557.",
+  "checked_on": "2026-12-06",
+  "source": "December 6, 2026 (IST): reconciled 146 public external merge records, including Backlot #1758.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 145,
-  "total": 145,
+  "external_merged_total": 146,
+  "total": 146,
   "company_total": 117,
   "goal": 150,
   "organizations": [
@@ -3457,9 +3457,21 @@
       "company": "Amazon/AWS",
       "id": 5236469878,
       "merge_commit": "8a83a3c89fc52277c7abb5a1fd624d720abc2654"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1758,
+      "url": "https://github.com/brekkylab/backlot/pull/1758",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T14:45:02Z",
+      "title": "jira: JQL label clauses filter issues before pagination",
+      "id": 5674099596,
+      "merge_commit": "f6b8d0f1317f2cf425c54a97baa3ddfbbe7036e0"
     }
   ],
-  "organization_owned_merged_total": 142,
+  "organization_owned_merged_total": 143,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3562,7 +3574,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 10
+      "count": 11
     },
     {
       "owner": "eugenioenko",
