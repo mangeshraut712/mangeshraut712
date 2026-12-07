@@ -13,7 +13,7 @@ I’m Mangesh Raut, a software engineer. I turn bugs people can describe into te
 ### Featured work
 
 - **Mangesh’s Merge Guide:** Check issue assignments, linked PRs, and earlier offers to help before starting an open-source fix. [Install or try a worked example](https://github.com/mangeshraut712/mangeshs-merge-guide#start-here).
-- **Speech detection you can benchmark:** My voice activity detector scored **0.954 F1 on clean audio** and **0.774 F1 on the synthetic noisy set**, with about **19 ms p95 processing per 30 ms frame**. These are benchmark results, not production guarantees. [Run the benchmark and read the limitations](https://github.com/mangeshraut712/ai-ml-portfolio/blob/42347049e9d68ba79e8a052d10b8ebd2e906690a/labs/vad/MODEL_CARD.md#reproduce).
+- **Speech detection you can benchmark:** My voice activity detector scored **0.954 F1 on clean audio** and **0.774 F1 on the synthetic noisy set**, in the recorded model-card benchmark. The pipeline classifies 30 ms frames; the benchmark times whole files, not individual frames. [Run the benchmark and read the limitations](https://github.com/mangeshraut712/ai-ml-portfolio/blob/42347049e9d68ba79e8a052d10b8ebd2e906690a/labs/vad/MODEL_CARD.md#reproduce).
 
 ### Two fixes I shipped upstream
 
@@ -45,7 +45,7 @@ I’m Mangesh Raut, a software engineer. I turn bugs people can describe into te
 | Project | What you can try |
 | --- | --- |
 | [Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) | Generate a private HTML/JSON report from local Codex sessions, without model calls in local-only mode. [Test evidence](https://github.com/mangeshraut712/codex-insights/pull/23). |
-| [Actions Nurse](https://github.com/mangeshraut712/actions-nurse#readme) | Investigate a failed CI run and compare it with earlier failures. [Open Agent Hackathon submission notes](https://github.com/mangeshraut712/actions-nurse/blob/main/docs/OPEN-AGENT-SUBMISSION.md). |
+| [Actions Nurse](https://github.com/mangeshraut712/actions-nurse#readme) | Run a no-key replay of a historical CI annotation and a synthetic TypeScript failure. [Replay instructions](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) · [Open Agent Hackathon submission notes](https://github.com/mangeshraut712/actions-nurse/blob/main/docs/OPEN-AGENT-SUBMISSION.md). |
 | [Document Scanner](https://github.com/mangeshraut712/document-scanner-cv#readme) | Straighten a photographed document in a browser or run the Python scanner locally. |
 | [Forge API Platform](https://github.com/mangeshraut712/forge-api-platform#readme) | Run a self-hosted API with scoped keys, quotas, and idempotent writes. |
 | [Gravekeeper](https://github.com/mangeshraut712/gravekeeper#readme) | Trace what survives of an abandoned repository or website using archived snapshots. |
