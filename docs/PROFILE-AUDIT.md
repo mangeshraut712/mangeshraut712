@@ -452,3 +452,13 @@ GitHub confirms all three merges were authored by `mangeshraut712`. The ledger n
 - [MCP Server Docs Search #43](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43), merged at 21:09:30 IST: summarize index statistics in the CLI and MCP tool. The maintainer applied the related CI workflow adjustment separately.
 
 GitHub records all four as distinct public PRs authored by `mangeshraut712` and merged by upstream owner `metraflaxtech-png`. The ledger now records **185 public external merges**, including **126 company-allowlist merges**, **59 wider-ecosystem merges**, and **163 organization-owned merges**, across **44 owners / organizations** and **67 repositories** (123.3% of the 150-merge goal). This refresh verified the merge records; it did not rerun upstream tests or verify releases.
+
+## December 8, 2026 (IST): Five AgentFlow4J merges bring the total to 190
+
+- [AgentFlow4J #145](https://github.com/datallmhub/agentflow4j/pull/145), merged at 03:24:40 IST: Make strict documentation builds fail on broken section links.
+- [AgentFlow4J #135](https://github.com/datallmhub/agentflow4j/pull/135), merged at 03:40:28 IST: Add a Kotlin interoperability guide with compilable examples.
+- [AgentFlow4J #144](https://github.com/datallmhub/agentflow4j/pull/144), merged at 03:40:34 IST: Remove the duplicate JUnit declaration that blocked Maven 3.10 validation.
+- [AgentFlow4J #147](https://github.com/datallmhub/agentflow4j/pull/147), merged at 03:40:48 IST: Align the governance guide with the four policies that exist today.
+- [AgentFlow4J #148](https://github.com/datallmhub/agentflow4j/pull/148), merged at 03:41:02 IST: Document per-node Resilience4j breakers and the current streaming limitation.
+
+GitHub records all five as public PRs authored by `mangeshraut712` and merged by `ahmed-sekka`. The ledger now records **190 public external merges**, including **126 company-allowlist merges**, **64 wider-ecosystem merges**, and **168 organization-owned merges**, across **44 owners / organizations** and **68 repositories** (126.7% of the 150-merge goal). This refresh verified the merge records; it did not rerun upstream tests or verify releases.

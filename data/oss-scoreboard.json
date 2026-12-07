@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 185 public external merges, including four maintainer merges in Prompttest and MCP Server Docs Search.",
+  "checked_on": "2026-12-08",
+  "source": "December 8, 2026 (IST): reconciled 190 public external merges, including five newly merged AgentFlow4J PRs.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 185,
-  "total": 185,
+  "external_merged_total": 190,
+  "total": 190,
   "company_total": 126,
   "goal": 150,
   "organizations": [
@@ -4064,9 +4064,69 @@
       "title": "feat: summarize index statistics in CLI and MCP",
       "id": 5686021712,
       "merge_commit": "63c04a6ac0e35ef91958af684891dd96bab0ff73"
+    },
+    {
+      "repo": "datallmhub/agentflow4j",
+      "owner": "datallmhub",
+      "number": 145,
+      "url": "https://github.com/datallmhub/agentflow4j/pull/145",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T21:54:40Z",
+      "title": "Fail strict documentation builds on missing anchors",
+      "id": 5683114898,
+      "merge_commit": "01f7fc846ab7ae4e223086af1c6715fd7184ffcf"
+    },
+    {
+      "repo": "datallmhub/agentflow4j",
+      "owner": "datallmhub",
+      "number": 135,
+      "url": "https://github.com/datallmhub/agentflow4j/pull/135",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T22:10:28Z",
+      "title": "Document Kotlin interoperability and streaming examples",
+      "id": 5681665498,
+      "merge_commit": "d519c28b4d279eaf61c233f8100c8191a7275c44"
+    },
+    {
+      "repo": "datallmhub/agentflow4j",
+      "owner": "datallmhub",
+      "number": 144,
+      "url": "https://github.com/datallmhub/agentflow4j/pull/144",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T22:10:34Z",
+      "title": "Deduplicate the test module JUnit dependency",
+      "id": 5682612396,
+      "merge_commit": "99d3f44e321e7dba25414b38a2526b5b59f837d1"
+    },
+    {
+      "repo": "datallmhub/agentflow4j",
+      "owner": "datallmhub",
+      "number": 147,
+      "url": "https://github.com/datallmhub/agentflow4j/pull/147",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T22:10:48Z",
+      "title": "Describe the four existing governance policies",
+      "id": 5683149826,
+      "merge_commit": "19838e232cd166110b4a00be1dc41e67dac285d3"
+    },
+    {
+      "repo": "datallmhub/agentflow4j",
+      "owner": "datallmhub",
+      "number": 148,
+      "url": "https://github.com/datallmhub/agentflow4j/pull/148",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T22:11:02Z",
+      "title": "Document Resilience4j circuit breakers on graph nodes",
+      "id": 5683181145,
+      "merge_commit": "3ac7d4a21b5f02743f702b8b9cbfa83575217353"
     }
   ],
-  "organization_owned_merged_total": 163,
+  "organization_owned_merged_total": 168,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4121,7 +4181,7 @@
       "owner": "datallmhub",
       "type": "Organization",
       "repository": "datallmhub/agentflow4j-cookbook",
-      "count": 1
+      "count": 6
     },
     {
       "owner": "escoffier-labs",
