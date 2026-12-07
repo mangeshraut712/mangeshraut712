@@ -443,3 +443,12 @@ All three were authored by `mangeshraut712`. This refresh verified merge metadat
 - [Salesforce Zana #1029](https://github.com/salesforce/zana/pull/1029), merged 17:28:36 IST: PDFs get a download card when no plugin handles them; a registered viewer retains priority.
 
 GitHub confirms all three merges were authored by `mangeshraut712`. The ledger now records **181 public external merges**, including **126 company-allowlist merges**, **55 wider-ecosystem merges**, and **163 organization-owned merges**, across **44 owners / organizations** and **67 repositories** (120.7% of the 150-merge goal). This refresh verified merge records; it did not rerun upstream tests or verify releases.
+
+## December 7, 2026 (IST): Prompttest and documentation search bring the total to 185
+
+- [Prompttest #28](https://github.com/metraflaxtech-png/prompttest/pull/28), merged at 21:07:27 IST: validate structured outputs with JSON Schema and report unsupported keywords.
+- [MCP Server Docs Search #41](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/41), merged at 21:09:30 IST: exclude fenced code inside Markdown containers from search ranking.
+- [MCP Server Docs Search #42](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/42), merged at 21:09:30 IST: show the total count of matching search sections.
+- [MCP Server Docs Search #43](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43), merged at 21:09:30 IST: summarize index statistics in the CLI and MCP tool. The maintainer applied the related CI workflow adjustment separately.
+
+GitHub records all four as distinct public PRs authored by `mangeshraut712` and merged by upstream owner `metraflaxtech-png`. The ledger now records **185 public external merges**, including **126 company-allowlist merges**, **59 wider-ecosystem merges**, and **163 organization-owned merges**, across **44 owners / organizations** and **67 repositories** (123.3% of the 150-merge goal). This refresh verified the merge records; it did not rerun upstream tests or verify releases.

@@ -89,7 +89,7 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 <br>
 
 ```text
-181 / 150  ████████████████████  120.7%
+185 / 150  ████████████████████  123.3%
 ```
 
 [Evidence and scope](data/oss-scoreboard.json)
@@ -137,17 +137,17 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 | [Snaglet](https://github.com/snaglet-org/snaglet/pull/150) | `snaglet-org` | 1 | External Org | Consistent literal matching in table searches |
 | [Ethan-da-Tech-Wizard](https://github.com/Ethan-da-Tech-Wizard/ethan-cli-kit/pull/5) | `Ethan-da-Tech-Wizard` | 2 | External OSS | Offline telemetry tests and report output |
 | [Money Redux](https://github.com/seud0nym/money-redux/pull/71) | `seud0nym` | 1 | External OSS | Repository-root commands for schema tests |
-| [Prompttest and MCP Server Docs Search](https://github.com/metraflaxtech-png/prompttest/pull/20) | `metraflaxtech-png` | 5 | External OSS | Per-case timeouts, quiet reports, and [documentation search improvements](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/35) |
+| [Prompttest and MCP Server Docs Search](https://github.com/metraflaxtech-png/prompttest/pull/20) | `metraflaxtech-png` | 9 | External OSS | [Structured-output validation](https://github.com/metraflaxtech-png/prompttest/pull/28), search ranking and [index statistics](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43) |
 | [MemWhale](https://github.com/wuisabel-gif/MemWhale/pull/655) | `wuisabel-gif` | 2 | External OSS | Version consistency and integration-guide checks |
 | [Harflow and Jsondrift](https://github.com/ProstoAndriuha/harflow/pull/12) | `ProstoAndriuha` | 2 | External OSS | Header-redaction coverage and [cross-language stdin tests](https://github.com/ProstoAndriuha/jsondrift/pull/12) |
-| **Total** | **44 Owners / Orgs** | **181** | **126 Goal · 55 Ext** | **67 Repositories across 181 verified merged pull requests** |
+| **Total** | **44 Owners / Orgs** | **185** | **126 Goal · 59 Ext** | **67 Repositories across 185 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 8 company groups</b></summary>
 
 <br>
 
-As of December 7, 2026 (IST), none of the 181 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of December 7, 2026 (IST), none of the 185 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |

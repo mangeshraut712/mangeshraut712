@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 181 public external merges, including Harflow, Jsondrift and Salesforce Zana.",
+  "source": "December 7, 2026 (IST): reconciled 185 public external merges, including four maintainer merges in Prompttest and MCP Server Docs Search.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 181,
-  "total": 181,
+  "external_merged_total": 185,
+  "total": 185,
   "company_total": 126,
   "goal": 150,
   "organizations": [
@@ -4016,6 +4016,54 @@
       "company": "Salesforce",
       "id": 6762821705,
       "merge_commit": "df923be3246dc2c9bbc37ca4f76301ad3d2fa36e"
+    },
+    {
+      "repo": "metraflaxtech-png/prompttest",
+      "owner": "metraflaxtech-png",
+      "number": 28,
+      "url": "https://github.com/metraflaxtech-png/prompttest/pull/28",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T15:37:27Z",
+      "title": "feat: validate structured output with json_schema",
+      "id": 5686303795,
+      "merge_commit": "570f98897ac4b68b1ce901614f9c7993e52cb82f"
+    },
+    {
+      "repo": "metraflaxtech-png/mcp-server-docs-search",
+      "owner": "metraflaxtech-png",
+      "number": 41,
+      "url": "https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/41",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T15:39:30Z",
+      "title": "fix: exclude blockquoted fences from search ranking",
+      "id": 5685890711,
+      "merge_commit": "1c968b91708a036f6ec9e83a05f110fd0b73fc73"
+    },
+    {
+      "repo": "metraflaxtech-png/mcp-server-docs-search",
+      "owner": "metraflaxtech-png",
+      "number": 42,
+      "url": "https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/42",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T15:39:30Z",
+      "title": "feat: report total matching search sections",
+      "id": 5685945440,
+      "merge_commit": "1c968b91708a036f6ec9e83a05f110fd0b73fc73"
+    },
+    {
+      "repo": "metraflaxtech-png/mcp-server-docs-search",
+      "owner": "metraflaxtech-png",
+      "number": 43,
+      "url": "https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T15:39:30Z",
+      "title": "feat: summarize index statistics in CLI and MCP",
+      "id": 5686021712,
+      "merge_commit": "63c04a6ac0e35ef91958af684891dd96bab0ff73"
     }
   ],
   "organization_owned_merged_total": 163,
@@ -4169,7 +4217,7 @@
       "owner": "metraflaxtech-png",
       "type": "User",
       "repository": "metraflaxtech-png/mcp-server-docs-search",
-      "count": 5
+      "count": 9
     },
     {
       "owner": "microsoft",
