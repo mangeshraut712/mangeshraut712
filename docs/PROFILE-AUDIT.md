@@ -392,3 +392,15 @@ All eight PRs were authored by `mangeshraut712`. This refresh verified canonical
 | [BrigadeStack #3386](https://github.com/escoffier-labs/brigadestack/pull/3386): reject negative activity and review limits before reading state | `solomonneas` | 07:33:41 |
 
 Both PRs were authored by `mangeshraut712`. The refresh verified GitHub merge metadata; it did not rerun upstream tests. The ledger records **162 public external merges**, **125 company-allowlist merges**, **37 wider-ecosystem merges** and **156 organization-owned merges**, across **38 owners** and **58 repositories**.
+
+## December 7, 2026 (IST): BrigadeStack follow-ups, Snaglet and two testing/output changes, 167 external merges
+
+| Verified upstream merge | Merged by | Time (IST) |
+| --- | --- | --- |
+| [linux-privilege-audit-engine #5](https://github.com/Ethan-da-Tech-Wizard/linux-privilege-audit-engine/pull/5) | `Ethan-da-Tech-Wizard` | 08:16:25 |
+| [ethan-cli-kit #5](https://github.com/Ethan-da-Tech-Wizard/ethan-cli-kit/pull/5) | `Ethan-da-Tech-Wizard` | 08:31:00 |
+| [snaglet #150](https://github.com/snaglet-org/snaglet/pull/150) | `graciegould` | 08:32:03 |
+| [brigadestack #3394](https://github.com/escoffier-labs/brigadestack/pull/3394) | `solomonneas` | 08:47:41 |
+| [brigadestack #3395](https://github.com/escoffier-labs/brigadestack/pull/3395) | `solomonneas` | 08:47:41 |
+
+All five PRs were authored by `mangeshraut712` and remain outside the company allowlist. This refresh verified GitHub merge metadata; it did not rerun upstream tests. The ledger records **167 public external merges**, **125 company-allowlist merges**, **42 wider-ecosystem merges** and **159 organization-owned merges**, across **40 owners** and **61 repositories**.
