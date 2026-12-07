@@ -40,16 +40,15 @@ I’m Mangesh Raut, a software engineer. I turn bugs people can describe into te
 
 ---
 
-### Open-source tools you can use
+### Practical tools
 
-| What you want to do | Project |
+| Project | What you can try |
 | --- | --- |
-| Check whether an upstream issue is claimed before starting a contribution. | [mangeshs-merge-guide](https://github.com/mangeshraut712/mangeshs-merge-guide#readme) |
-| Straighten a photographed document in a browser, or run the Python scanner locally. | [document-scanner-cv](https://github.com/mangeshraut712/document-scanner-cv#readme) |
-| Build a private workflow report from local Codex sessions. | [codex-insights](https://github.com/mangeshraut712/codex-insights#readme) |
-| Start a self-hosted API with scoped keys, quotas and idempotent writes. | [forge-api-platform](https://github.com/mangeshraut712/forge-api-platform#readme) |
-| Investigate a failed GitHub Actions run and compare it with earlier failures. | [actions-nurse](https://github.com/mangeshraut712/actions-nurse#readme) |
-| Trace what survives of an abandoned repository or website using archived snapshots. | [gravekeeper](https://github.com/mangeshraut712/gravekeeper#readme) |
+| [Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) | Generate a private HTML/JSON report from local Codex sessions, without model calls in local-only mode. [Test evidence](https://github.com/mangeshraut712/codex-insights/pull/23). |
+| [Actions Nurse](https://github.com/mangeshraut712/actions-nurse#readme) | Investigate a failed CI run and compare it with earlier failures. [Open Agent Hackathon submission notes](https://github.com/mangeshraut712/actions-nurse/blob/main/docs/OPEN-AGENT-SUBMISSION.md). |
+| [Document Scanner](https://github.com/mangeshraut712/document-scanner-cv#readme) | Straighten a photographed document in a browser or run the Python scanner locally. |
+| [Forge API Platform](https://github.com/mangeshraut712/forge-api-platform#readme) | Run a self-hosted API with scoped keys, quotas, and idempotent writes. |
+| [Gravekeeper](https://github.com/mangeshraut712/gravekeeper#readme) | Trace what survives of an abandoned repository or website using archived snapshots. |
 
 ### Selected engineering impact
 
@@ -85,25 +84,9 @@ The compiler silently dropped a bare topic transition after a tool action. I add
 
 ---
 
-### Engineering metrics — measured, with baselines and a failure case
+### Offline retrieval evaluation
 
-VAD figures are from the [Sep 11, 2026 CI run](https://github.com/mangeshraut712/ai-ml-portfolio/actions/runs/34574401205) (batch whole-file processing, excluding warmup). RAG figures are offline stubs. [Source audit and verification limits](docs/PROFILE-AUDIT.md).
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-dark.svg?v=20261102-readability" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-light.svg?v=20261102-readability" />
-    <img alt="Verified engineering metrics" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-dark.svg?v=20261102-readability" />
-  </picture>
-</p>
-
-| Metric | Measured | Gate / baseline | Source |
-| --- | ---: | ---: | --- |
-| VAD exact F1, noisy — **known failure mode** | **0.7768** | ≥ 0.75 (clean ≥ 0.92) | [challenge_pass.py](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/vad/challenge_pass.py) · [MODEL_CARD](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/vad/MODEL_CARD.md) |
-| VAD soft F1 | **0.8135** | ≥ 0.78 | same |
-| RAG retrieval **(offline stub)** — TF-IDF Recall@5 · MRR · nDCG@5 | **1.000 · 0.981 · 0.986** | 40 gold QA + 15 adversarial on 10 FAQ docs. BM25-fusion stub Recall@3 **0.975**. Hallucination 0.000 = stub abstaining | [RESULTS.md](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/llm-eval/RESULTS.md) (STUB, 2026-07-24) · [DATA_CARD](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/llm-eval/DATA_CARD.md) |
-| Stub cost / latency matrix | Stub p95 ms and estimated $/1k queries from configured prices/token estimates | live path is `EVAL_LIVE=1`; CI forces `EVAL_LIVE=0` (stub) | same RESULTS.md |
-| CI labs + VAD acceptance gate | green | — | [Sep 11, 2026](https://github.com/mangeshraut712/ai-ml-portfolio/actions/runs/34574401205) |
+In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/llm-eval/RESULTS.md), Recall@5 was **1.000**, MRR **0.981**, and nDCG@5 **0.986** on 40 gold questions and 15 adversarial items over 10 FAQ documents. These are retrieval results from a fixed offline dataset, not live model or hallucination rates. [Dataset](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/llm-eval/DATA_CARD.md) · [Source audit and measurement limits](docs/PROFILE-AUDIT.md).
 
 ---
 
@@ -199,17 +182,6 @@ As of December 7, 2026 (IST), none of the 178 verified merges was under the GitH
 </details>
 
 
-### Developer tools — install and use
-
-| Project | What it does | Install / try | Validation |
-| --- | --- | --- | --- |
-| [**Codex Insights**](https://github.com/mangeshraut712/codex-insights) | Private HTML/JSON workflow reports from Codex sessions; optional shareable aggregate profile. Local-only mode makes zero model calls. | `npx @mangeshraut712/codex-insights@0.7.2 --local-only` | [115 tests and 20 synthetic CLI/browser journeys](https://github.com/mangeshraut712/codex-insights/pull/23) |
-| [**Mangesh’s Merge Guide**](https://github.com/mangeshraut712/mangeshs-merge-guide) | Contribution workflow from issue selection and reproduction through testing, PR review and follow-through. | `npx @mangeshraut712/merge-guide@0.1.4 install --target codex` | [Installer, helper and upgrade-safety checks](https://github.com/mangeshraut712/mangeshs-merge-guide/pull/1) |
-
-Both packages publish npm provenance. On **November 23, 2026**, I ran Insights from a fresh npm cache and installed Merge Guide into a clean Codex project. Use the [Insights plugin installation guide](https://github.com/mangeshraut712/codex-insights#install-insights) to invoke `$insights` inside Codex. Invoke Merge Guide as `$oss-contribution-insights`. [Insights on npm](https://www.npmjs.com/package/@mangeshraut712/codex-insights/v/0.7.2) · [Merge Guide on npm](https://www.npmjs.com/package/@mangeshraut712/merge-guide/v/0.1.4).
-
----
-
 ### More projects
 
 <p align="center">
@@ -220,7 +192,6 @@ Both packages publish npm provenance. On **November 23, 2026**, I ran Insights f
   </picture>
 </p>
 
-- [**Actions Nurse**](https://github.com/mangeshraut712/actions-nurse) — Open Agent Hackathon 2026 Wildcard track (author-recorded submission: 28 Oct 2026 4:30 AM IST, [hub](https://hackathon.genai.works/submissions?hackathon_id=019fd164-82b9-7382-a536-d9093c576ed2)). CI triage agent: Rules + optional Gemma, Meterless H-MEM, labelled Zetaris fixtures with optional live read-only evidence. [submission stamp](https://github.com/mangeshraut712/actions-nurse/blob/main/docs/OPEN-AGENT-SUBMISSION.md).
 
 - [**Asset Intelligence Copilot**](https://github.com/mangeshraut712/asset-intelligence-copilot) — FlytBase challenge entry (AI Hackers Collective × Hacktoberfest 2026 Hack Day). Chat copilot for oil-field operators: deterministic tools compute numbers, answers cite record IDs and SOP passages, Gemma 4 for planning/phrasing. Local; MIT.
 
@@ -300,30 +271,11 @@ The card lists tools I use or explore. **The manifests below verify declared dep
 </details>
 
 <details>
-<summary><b>Now</b> — what I'm building in Q4 2026</summary>
+<summary><b>Now</b> — current engineering focus</summary>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/focus-dark.svg?v=20261102-audit" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/focus-light.svg?v=20261102-audit" />
-    <img alt="Currently building" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/focus-dark.svg?v=20261102-audit" />
-  </picture>
-</p>
-
-| Track | Where | Latest verified status / evidence |
-| --- | --- | --- |
-| Speech AI / VAD | [ai-ml-portfolio · labs/vad](https://github.com/mangeshraut712/ai-ml-portfolio/tree/main/labs/vad) | CI + VAD FULL_PASS gate green · [Nov 3 run](https://github.com/mangeshraut712/ai-ml-portfolio/actions/runs/41631353871) |
-| RAG eval | [ai-ml-portfolio · labs/llm-eval](https://github.com/mangeshraut712/ai-ml-portfolio/tree/main/labs/llm-eval) | Offline stub report; live mode off in CI |
-| Agent tooling | [agent-console](https://github.com/mangeshraut712/agent-console) · [actions-nurse](https://github.com/mangeshraut712/actions-nurse) | Incident Desk seeded replay shipped; live Nebius path not executed |
-| MCP apps | [Gravity-SaaS-Agent](https://github.com/mangeshraut712/Gravity-SaaS-Agent) · upstream [awslabs/mcp](https://github.com/awslabs/mcp/pull/4846) | Registry simulated · 4 awslabs/mcp merges |
-| Developer tools | [Codex Insights](https://github.com/mangeshraut712/codex-insights) · [Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide) | Published npm packages with provenance and verified CLI commands |
-| OSS frameworks | [scoreboard](data/oss-scoreboard.json) | 117 of 125 allowlist merges landed in Q4 |
-
-```text
-Q4 2026 allowlist merges   Oct  19  ███████████████████░░░░░░░░░
-                           Nov  67  ███████████████████████████████████████████████████████████████████  (through Nov 30, IST)
-                           Dec  20  ████████████████████  (through Dec 4, IST)
-```
+- Test model behavior against small, reproducible benchmarks, including noisy speech.
+- Make CI failures and agent decisions easier to explain with local replays and trace evidence.
+- Finish focused upstream fixes with maintainers. The [OSS scoreboard](data/oss-scoreboard.json) carries the current merge counts.
 
 </details>
 
