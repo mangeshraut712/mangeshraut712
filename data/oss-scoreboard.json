@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 152 public external merge records, including Side Hustle Hourly #4 and #5 and PQC Migration Skill #24.",
+  "source": "December 7, 2026 (IST): reconciled 160 public external merges, including seven AMD GAIA changes and AgentFlow4J Cookbook #16.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 152,
-  "total": 152,
-  "company_total": 117,
+  "external_merged_total": 160,
+  "total": 160,
+  "company_total": 124,
   "goal": 150,
   "organizations": [
     {
@@ -24,12 +24,19 @@
     {
       "owner": "amd",
       "company": "AMD",
-      "count": 4,
+      "count": 11,
       "prs": [
         "https://github.com/amd/gaia/pull/9669",
         "https://github.com/amd/gaia/pull/9560",
         "https://github.com/amd/gaia/pull/6656",
-        "https://github.com/amd/gaia/pull/9668"
+        "https://github.com/amd/gaia/pull/9668",
+        "https://github.com/amd/gaia/pull/9978",
+        "https://github.com/amd/gaia/pull/9977",
+        "https://github.com/amd/gaia/pull/9970",
+        "https://github.com/amd/gaia/pull/9967",
+        "https://github.com/amd/gaia/pull/9968",
+        "https://github.com/amd/gaia/pull/9976",
+        "https://github.com/amd/gaia/pull/9980"
       ]
     },
     {
@@ -1787,6 +1794,97 @@
       "company": "Amazon/AWS",
       "id": 5236469878,
       "merge_commit": "8a83a3c89fc52277c7abb5a1fd624d720abc2654"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9978,
+      "url": "https://github.com/amd/gaia/pull/9978",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:32:53Z",
+      "title": "test: cover flagship readiness probes over HTTP",
+      "id": 5680720309,
+      "merge_commit": "48df6bc97a33546e70fd36eb3bd1fe936c5ea73a",
+      "company": "AMD"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9977,
+      "url": "https://github.com/amd/gaia/pull/9977",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:32:59Z",
+      "title": "test: cover daemon work after the last app closes",
+      "id": 5680595535,
+      "merge_commit": "c406b3e2aeaf94b6291d0b23f2f68cb4466daf21",
+      "company": "AMD"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9970,
+      "url": "https://github.com/amd/gaia/pull/9970",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:33:04Z",
+      "title": "test: cover GAIA-home and foreign-link scratch guards",
+      "id": 5679870977,
+      "merge_commit": "61e288587c6040b7ec9d0b64d5f74bc0a38510db",
+      "company": "AMD"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9967,
+      "url": "https://github.com/amd/gaia/pull/9967",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:33:10Z",
+      "title": "test: isolate Python lookup in unattended refusal coverage",
+      "id": 5679817587,
+      "merge_commit": "9ffeca9c31ba3de47fb913819a29b6341dfa0892",
+      "company": "AMD"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9968,
+      "url": "https://github.com/amd/gaia/pull/9968",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:33:16Z",
+      "title": "docs: clarify the state relocated by GAIA_CONFIG_DIR",
+      "id": 5679846484,
+      "merge_commit": "97d08a432411c7315863d3aaaf3432bb64851ac5",
+      "company": "AMD"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9976,
+      "url": "https://github.com/amd/gaia/pull/9976",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:54:07Z",
+      "title": "docs: describe when the Features notice appears",
+      "id": 5680524397,
+      "merge_commit": "eb2bd97b74e510d0734ebf550d4480c1d04bb7dc",
+      "company": "AMD"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9980,
+      "url": "https://github.com/amd/gaia/pull/9980",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:58:18Z",
+      "title": "ci: give CLI smoke commands a bounded reasoning budget",
+      "id": 5681048874,
+      "merge_commit": "eff856b14773d9dcfba1a890445ba186e5cf6a4b",
+      "company": "AMD"
     }
   ],
   "selected_case_studies": [
@@ -3541,9 +3639,105 @@
       "title": "fix(scanner): detect PKCS8, OpenSSH and Ed25519 key formats",
       "id": 5681198152,
       "merge_commit": "9a5f33b6a98b5a325e8d8a3dc2d4ba194cf2b0e5"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9978,
+      "url": "https://github.com/amd/gaia/pull/9978",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:32:53Z",
+      "title": "test: cover flagship readiness probes over HTTP",
+      "id": 5680720309,
+      "merge_commit": "48df6bc97a33546e70fd36eb3bd1fe936c5ea73a"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9977,
+      "url": "https://github.com/amd/gaia/pull/9977",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:32:59Z",
+      "title": "test: cover daemon work after the last app closes",
+      "id": 5680595535,
+      "merge_commit": "c406b3e2aeaf94b6291d0b23f2f68cb4466daf21"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9970,
+      "url": "https://github.com/amd/gaia/pull/9970",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:33:04Z",
+      "title": "test: cover GAIA-home and foreign-link scratch guards",
+      "id": 5679870977,
+      "merge_commit": "61e288587c6040b7ec9d0b64d5f74bc0a38510db"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9967,
+      "url": "https://github.com/amd/gaia/pull/9967",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:33:10Z",
+      "title": "test: isolate Python lookup in unattended refusal coverage",
+      "id": 5679817587,
+      "merge_commit": "9ffeca9c31ba3de47fb913819a29b6341dfa0892"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9968,
+      "url": "https://github.com/amd/gaia/pull/9968",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:33:16Z",
+      "title": "docs: clarify the state relocated by GAIA_CONFIG_DIR",
+      "id": 5679846484,
+      "merge_commit": "97d08a432411c7315863d3aaaf3432bb64851ac5"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9976,
+      "url": "https://github.com/amd/gaia/pull/9976",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:54:07Z",
+      "title": "docs: describe when the Features notice appears",
+      "id": 5680524397,
+      "merge_commit": "eb2bd97b74e510d0734ebf550d4480c1d04bb7dc"
+    },
+    {
+      "repo": "amd/gaia",
+      "owner": "amd",
+      "number": 9980,
+      "url": "https://github.com/amd/gaia/pull/9980",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-06T23:58:18Z",
+      "title": "ci: give CLI smoke commands a bounded reasoning budget",
+      "id": 5681048874,
+      "merge_commit": "eff856b14773d9dcfba1a890445ba186e5cf6a4b"
+    },
+    {
+      "repo": "datallmhub/agentflow4j-cookbook",
+      "owner": "datallmhub",
+      "number": 16,
+      "url": "https://github.com/datallmhub/agentflow4j-cookbook/pull/16",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T00:24:43Z",
+      "title": "Add Java 17/21 CI for cookbook recipes",
+      "id": 5681789722,
+      "merge_commit": "010249626f48f00c683d7ed19ae25a262a1bd0cc"
     }
   ],
-  "organization_owned_merged_total": 146,
+  "organization_owned_merged_total": 154,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3592,7 +3786,7 @@
       "owner": "amd",
       "type": "Organization",
       "repository": "amd/gaia",
-      "count": 4
+      "count": 11
     },
     {
       "owner": "Netflix",
@@ -3760,6 +3954,12 @@
       "owner": "sujalmallick",
       "type": "User",
       "repository": "sujalmallick/pqc-migration-skill",
+      "count": 1
+    },
+    {
+      "owner": "datallmhub",
+      "type": "Organization",
+      "repository": "datallmhub/agentflow4j-cookbook",
       "count": 1
     }
   ],

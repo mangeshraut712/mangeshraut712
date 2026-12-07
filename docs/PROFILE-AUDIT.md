@@ -368,3 +368,18 @@ The ledger records **149 public external merges**, **117 company-allowlist merge
 - [PQC Migration Skill #24](https://github.com/sujalmallick/pqc-migration-skill/pull/24), merged by `sujalmallick` at 04:19:10 IST: recognizes more key formats during migration inventory. The repository owner confirmed the synthetic fixture tests and noted four green checks.
 
 All three were authored by `mangeshraut712`. This profile refresh verified GitHub merge metadata; it did not rerun upstream tests. The ledger records **152 public external merges**, **117 company-allowlist merges**, **35 wider-ecosystem merges** and **146 organization-owned merges**, across **36 owners** and **56 repositories**. The 150-merge goal is complete (101.3%).
+
+## December 7, 2026 (IST): Seven AMD GAIA merges and AgentFlow4J Cookbook CI, 160 external merges
+
+| Accepted contribution | Merged by | Time (IST) |
+| --- | --- | --- |
+| [AMD GAIA #9978](https://github.com/amd/gaia/pull/9978): tests flagship readiness responses over HTTP | `kovtcharov-amd` | 05:02:53 |
+| [AMD GAIA #9977](https://github.com/amd/gaia/pull/9977): tests ongoing daemon work after the last app closes | `kovtcharov-amd` | 05:02:59 |
+| [AMD GAIA #9970](https://github.com/amd/gaia/pull/9970): adds regression coverage for GAIA home and scratch ownership checks | `kovtcharov-amd` | 05:03:04 |
+| [AMD GAIA #9967](https://github.com/amd/gaia/pull/9967): isolates interpreter discovery in unattended refusal tests | `kovtcharov-amd` | 05:03:10 |
+| [AMD GAIA #9968](https://github.com/amd/gaia/pull/9968): documents which GAIA state the config directory relocates | `kovtcharov-amd` | 05:03:16 |
+| [AMD GAIA #9976](https://github.com/amd/gaia/pull/9976): documents when the Features notice appears | `kovtcharov-amd` | 05:24:07 |
+| [AMD GAIA #9980](https://github.com/amd/gaia/pull/9980): gives CLI smoke commands a bounded reasoning budget | `kovtcharov-amd` | 05:28:18 |
+| [AgentFlow4J Cookbook #16](https://github.com/datallmhub/agentflow4j-cookbook/pull/16): builds cookbook recipes in CI on Java 17 and 21 | `ahmed-sekka` | 05:54:43 |
+
+All eight PRs were authored by `mangeshraut712`. This refresh verified canonical GitHub merge metadata; it did not rerun upstream tests. The ledger records **160 public external merges**, **124 company-allowlist merges**, **36 wider-ecosystem merges** and **154 organization-owned merges**, across **37 owners** and **57 repositories**.
