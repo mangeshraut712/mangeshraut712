@@ -90,7 +90,7 @@ class OssScoreboardTests(unittest.TestCase):
 
     def test_five_cases_are_backed_by_merged_prs_and_tests(self):
         sections = re.findall(
-            r"^### +Selected engineering impact[ \t]*\n(.*?)(?=^#{1,3} |\Z)",
+            r"^<summary><b>Selected engineering impact</b></summary>[ \t]*\n(.*?)(?=^</details>)",
             self.readme,
             re.MULTILINE | re.DOTALL,
         )

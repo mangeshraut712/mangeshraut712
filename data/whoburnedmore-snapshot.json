@@ -14,10 +14,10 @@
   "longest_streak_days": 62,
   "today_tokens": 1123842164.0,
   "today_cost_usd": 252.0413611,
-  "week_tokens": 1123842164.0,
-  "week_cost_usd": 252.0413611,
-  "week_start": "2026-12-07",
+  "week_tokens": 1780783325.0,
+  "week_cost_usd": 458.80464547500003,
+  "week_start": "2026-12-01",
   "as_of": "2026-12-07",
-  "synced_at": "2026-12-07T08:14:16Z",
+  "synced_at": "2026-12-07T08:27:09Z",
   "source": "WhoBurnedMore public profile HTML (Next.js payload)"
 }

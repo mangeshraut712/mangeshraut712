@@ -250,7 +250,8 @@ def fetch_whoburnedmore(handle: str = WBM_HANDLE) -> dict:
         total_users = _parse_total_users("".join(_iter_next_payloads(html)), rank)
 
     today = datetime.now(timezone.utc).date()
-    week_start = today - timedelta(days=today.weekday())
+    # WBM displays the trailing seven UTC dates, including today.
+    week_start = today - timedelta(days=6)
     today_tokens, today_cost = _sum_period(daily, today, today)
     week_tokens, week_cost = _sum_period(daily, week_start, today)
 

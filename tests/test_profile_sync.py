@@ -1,4 +1,5 @@
 """Accuracy regressions for public inventory and cached usage display."""
+from datetime import datetime, timezone
 import importlib.util
 import json
 from pathlib import Path
@@ -25,6 +26,26 @@ class ProfileSyncTests(unittest.TestCase):
         self.assertIn('cached day 2026-10-01', burn['burn_today_data'])
         self.assertIn('cached week 2026-09-28', burn['burn_week_data'])
         self.assertIn('est.', burn['burn_lifetime_data'])
+
+    def test_wbm_week_is_trailing_seven_utc_days_even_on_monday(self):
+        daily = [
+            {'date': '2026-11-30', 'tokens': 99, 'costUSD': 99},
+            {'date': '2026-12-01', 'tokens': 10, 'costUSD': 1},
+            {'date': '2026-12-06', 'tokens': 20, 'costUSD': 2},
+            {'date': '2026-12-07', 'tokens': 100, 'costUSD': 10},
+            {'date': '2026-12-08', 'tokens': 99, 'costUSD': 99},
+        ]
+        profile = {'handle': sync.WBM_HANDLE, 'rank': 52, 'dailyRank': 1,
+                   'weeklyRank': 36, 'allTimeRank': 52, 'totals': {'tokens': 130}, 'daily': daily}
+        html = json.dumps(profile, separators=(',', ':')) + ' #52 of 375'
+        with patch.object(sync.requests, 'get') as get, patch.object(sync, 'datetime') as clock:
+            get.return_value.text = html
+            clock.now.return_value = datetime(2026, 12, 7, 8, 15, tzinfo=timezone.utc)
+            snapshot = sync.fetch_whoburnedmore()
+        self.assertEqual(snapshot['week_start'], '2026-12-01')
+        self.assertEqual(snapshot['today_tokens'], 100)
+        self.assertEqual(snapshot['week_tokens'], 130)
+        self.assertEqual(snapshot['week_cost_usd'], 13)
 
     def test_private_repositories_excluded_across_pages(self):
         pages = [{'user': {'repositories': {'nodes': [{'name': 'public', 'isPrivate': False},

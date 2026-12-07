@@ -2,25 +2,13 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026120708" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-light.svg?v=2026120708" />
-    <img alt="Mangesh Raut — Software Engineer" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026120708" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=202612070827" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-light.svg?v=202612070827" />
+    <img alt="Mangesh Raut — Software Engineer" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=202612070827" />
   </picture>
 </p>
 
 I’m Mangesh Raut, a software engineer. I turn bugs people can describe into tests maintainers can run, and I build tools that help the next contributor do the same.
-
-### Featured work
-
-- **Mangesh’s Merge Guide:** Check issue assignments, linked PRs, and earlier offers to help before starting an open-source fix. [Install or try a worked example](https://github.com/mangeshraut712/mangeshs-merge-guide#start-here).
-- **Speech detection you can benchmark:** My voice activity detector scored **0.954 F1 on clean audio** and **0.774 F1 on the synthetic noisy set**, in the recorded model-card benchmark. The pipeline classifies 30 ms frames; the benchmark times whole files, not individual frames. [Run the benchmark and read the limitations](https://github.com/mangeshraut712/ai-ml-portfolio/blob/42347049e9d68ba79e8a052d10b8ebd2e906690a/labs/vad/MODEL_CARD.md#reproduce).
-
-### Two fixes I shipped upstream
-
-- **A keyboard bug in IBM Carbon.** Pressing Enter or Escape could leave a date picker unable to reopen. I fixed the calendar state and tested that clicking the input reopened it after either key. [Read the case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/carbon-datepicker.html) · [Merged fix](https://github.com/carbon-design-system/carbon/pull/24019)
-- **A timing bug in an AWS Labs test.** A slow test run could make a valid audit slot look expired. I moved timestamp creation from test collection to execution and verified all 119 audit-handler tests. [Read the case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/aws-audit-clock.html) · [Merged fix](https://github.com/awslabs/visual-asset-management-system/pull/1822)
-
-**Open to software engineering roles in Pune, Philadelphia, or remote.** [Email me](mailto:mbr63drexel@gmail.com)
 
 <p align="center">
   <a href="https://mangeshraut712.github.io/mangeshrautarchive/"><img src="https://img.shields.io/badge/Portfolio-0071E3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
@@ -50,7 +38,10 @@ I’m Mangesh Raut, a software engineer. I turn bugs people can describe into te
 | [Forge API Platform](https://github.com/mangeshraut712/forge-api-platform#readme) | Run a self-hosted API with scoped keys, quotas, and idempotent writes. |
 | [Gravekeeper](https://github.com/mangeshraut712/gravekeeper#readme) | Trace what survives of an abandoned repository or website using archived snapshots. |
 
-### Selected engineering impact
+<details>
+<summary><b>Selected engineering impact</b></summary>
+
+<br>
 
 #### Google · ADK-Go — Replay code and output across model providers
 
@@ -74,6 +65,8 @@ The compiler silently dropped a bare topic transition after a tool action. I add
 
 ---
 
+</details>
+
 ### Engineering portfolio
 
 | Project | What it proves | Guardrails | Proof |
@@ -90,29 +83,18 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 
 ---
 
-### Open-source contributions
+<details>
+<summary><b>Open-source contributions</b></summary>
+
+<br>
 
 ```text
 178 / 150  ████████████████████  118.7%
 ```
 
-As of **December 7, 2026 (IST)**, GitHub records **178 public external merges**, including **125 company-allowlist merges**, surpassing the **150-merge goal**. [Evidence and scope](data/oss-scoreboard.json).
-
-[Salesforce Evalon #28](https://github.com/salesforce/evalon/pull/28) records remote-agent responses under the configured participant, preventing mislabelled transcripts and duplicate self-history. [AWS VAMS #2113](https://github.com/awslabs/visual-asset-management-system/pull/2113) prevents double-counting hidden child links in the tree view, and [#2114](https://github.com/awslabs/visual-asset-management-system/pull/2114) preserves the metadata and attributes of files left untouched by a version revert. [Supergateway #398](https://github.com/supercorp-ai/supergateway/pull/398) updates the Node runtime shipped in the project’s Docker images from 20 to 24. Recent AWS VAMS merges preserve empty path segments in [vector indexing (#2095)](https://github.com/awslabs/visual-asset-management-system/pull/2095) and [file-search re-indexing (#2104)](https://github.com/awslabs/visual-asset-management-system/pull/2104), and use the existing [bucket-registration lookup for versioning (#2096)](https://github.com/awslabs/visual-asset-management-system/pull/2096). [AWS VAMS #2090](https://github.com/awslabs/visual-asset-management-system/pull/2090) and [#2093](https://github.com/awslabs/visual-asset-management-system/pull/2093) fix order-dependent vector-indexer tests and defer creating local files until downloads succeed. [AWS VAMS #2078](https://github.com/awslabs/visual-asset-management-system/pull/2078), fixes File Manager tests selecting a folder instead of a same-named file. [IBM Carbon #24019](https://github.com/carbon-design-system/carbon/pull/24019) fixes a date picker that would not reopen after Enter or Escape. [AWS MCP #5079](https://github.com/awslabs/mcp/pull/5079) fixes OpenAPI MCP Server setup examples so they match its stdio behavior, including a Windows JSON example that now parses. [AWS VAMS #1822](https://github.com/awslabs/visual-asset-management-system/pull/1822) fixes false test expiry after a delay between collection and execution. Other recent maintainer merges include [Intel LLVM #23734](https://github.com/intel/llvm/pull/23734) and [AWS Stickler #556](https://github.com/awslabs/stickler/pull/556).
-
-On December 3 (IST), [Backlot #1711](https://github.com/brekkylab/backlot/pull/1711) brought issue and comment date filters closer to GitHub’s behavior for hour-only times and ISO week dates. [Backlot #1712](https://github.com/brekkylab/backlot/pull/1712) makes repository automation error responses match GitHub’s API behavior.
+[Evidence and scope](data/oss-scoreboard.json)
 
 #### By company group and open-source organization (allowlist & ecosystem scoreboard)
-
-On November 30, 2026 (IST), five AWS VAMS merges, one Supergateway merge, one Salesforce Evalon merge, two Backlot merges, two Vercel Streamdown merges ([#786](https://github.com/vercel/streamdown/pull/786) and [#792](https://github.com/vercel/streamdown/pull/792)), and the first [Lightning AI SDK merge (#262)](https://github.com/Lightning-AI/sdk/pull/262) brought the [verified total to 120](data/oss-scoreboard.json).
-
-On December 1 (IST), [AWS Social Messaging Toolkit #231](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/231) added a Stack Detail warning for explicitly configured legacy Bedrock models. [AWS Stickler #669](https://github.com/awslabs/stickler/pull/669) fixed exact set comparison to use membership, and [#670](https://github.com/awslabs/stickler/pull/670) fixed tuple scoring inside lists. [Microsoft jbpf #136](https://github.com/microsoft/jbpf/pull/136) standardized C++ string-length calls in the LCM CLI and reverse-proxy example without changing their behavior. [AMD GAIA #9560](https://github.com/amd/gaia/pull/9560) fixes removal of attachments from cached Python agent chats. On December 5 (IST), [AWS Stickler #557](https://github.com/awslabs/stickler/pull/557) added a test-suite guard against importing Stickler from the wrong checkout. On December 6 (IST), [Backlot #1758](https://github.com/brekkylab/backlot/pull/1758) made the Jira mock apply label filters before pagination, including conditions for unlabeled issues. The company allowlist accounts for 125 merges and the wider ecosystem for 53. The 150-merge goal includes both groups.
-
-On December 2 (IST), [AWS VAMS #2163](https://github.com/awslabs/visual-asset-management-system/pull/2163) surfaced the archive container’s refusal reason in workflow runs, and [#2159](https://github.com/awslabs/visual-asset-management-system/pull/2159) deferred create-database validation messages until the form is edited. [AWS VAMS #2162](https://github.com/awslabs/visual-asset-management-system/pull/2162) warns when in-VPC search cannot reach an external bucket in another region, and [AMD GAIA #9669](https://github.com/amd/gaia/pull/9669) makes failed feature-notice checks or saves visible in the UI. [AWS VAMS #2172](https://github.com/awslabs/visual-asset-management-system/pull/2172) removes an extra separator from the CLI version-provenance path without collapsing empty path segments. [AWS VAMS #2175](https://github.com/awslabs/visual-asset-management-system/pull/2175) stops suggesting an archive download after a ZIP job fails or is cancelled.
-
-On December 4 (IST), [AWS VAMS #2260](https://github.com/awslabs/visual-asset-management-system/pull/2260) aligned single-file asset companion paths with the backend so viewers can find referenced files. [AWS VAMS #2253](https://github.com/awslabs/visual-asset-management-system/pull/2253) hides the multi-file viewer button when no viewer supports the full selection. [AWS VAMS #2262](https://github.com/awslabs/visual-asset-management-system/pull/2262) stops the Three.js viewer from logging cancelled loads as errors while preserving genuine load errors. [AWS VAMS #2251](https://github.com/awslabs/visual-asset-management-system/pull/2251) retries the Execute Workflow dialog download once and keeps a persistent error inside the Automation panel rather than replacing the file manager. [AWS VAMS #2296](https://github.com/awslabs/visual-asset-management-system/pull/2296) starts the resource-name read budget after building the SSM client, so a slow cold start no longer consumes the budget before the first read.
-
-On December 3 (IST), [Microsoft SandDance #870](https://github.com/microsoft/SandDance/pull/870) let embedded callers reset saved snapshots when loading new data. [LG’s FOSSLight Util #328](https://github.com/fosslight/fosslight_util/pull/328) preserves wildcards in scanner directory exclusions without skipping similarly named files. [AWS VAMS #2249](https://github.com/awslabs/visual-asset-management-system/pull/2249) fixed a flaky Cesium image test by asserting against the presigned URL the mock actually returned. [AWS VAMS #2250](https://github.com/awslabs/visual-asset-management-system/pull/2250) replaced a timing threshold with a synchronization barrier in two S3 concurrency tests.
 
 | Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
 | :--- | :--- | ---: | :---: | :--- |
@@ -181,6 +163,7 @@ As of December 7, 2026 (IST), none of the 178 verified merges was under the GitH
 
 </details>
 
+</details>
 
 ### More projects
 
@@ -341,9 +324,9 @@ Details: [INTERVIEW_NOTES.md](https://github.com/mangeshraut712/ai-ml-portfolio/
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026120708" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-light.svg?v=2026120708" />
-    <img alt="Contribution trajectory by year" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026120708" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=202612070827" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-light.svg?v=202612070827" />
+    <img alt="Contribution trajectory by year" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=202612070827" />
   </picture>
 </p>
 
