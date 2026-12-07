@@ -434,3 +434,12 @@ All seven PRs were authored by `mangeshraut712` and merged by the respective ups
 | [Backlot #1778](https://github.com/brekkylab/backlot/pull/1778) | `nuriyoo` | 12:37:41 |
 
 All three were authored by `mangeshraut712`. This refresh verified merge metadata and did not rerun upstream tests. The ledger records **178 public external merges**, **125 company-allowlist merges**, **53 wider-ecosystem merges** and **162 organization-owned merges**, across **43 owners** and **65 repositories**.
+
+
+## December 7, 2026 (IST): Harflow, Jsondrift and Zana bring the total to 181
+
+- [Harflow #12](https://github.com/ProstoAndriuha/harflow/pull/12), merged 16:48:04 IST: header-redaction regression coverage across both import paths.
+- [Jsondrift #12](https://github.com/ProstoAndriuha/jsondrift/pull/12), merged 16:48:25 IST: shared stdin cases for the Python and TypeScript CLIs.
+- [Salesforce Zana #1029](https://github.com/salesforce/zana/pull/1029), merged 17:28:36 IST: PDFs get a download card when no plugin handles them; a registered viewer retains priority.
+
+GitHub confirms all three merges were authored by `mangeshraut712`. The ledger now records **181 public external merges**, including **126 company-allowlist merges**, **55 wider-ecosystem merges**, and **163 organization-owned merges**, across **44 owners / organizations** and **67 repositories** (120.7% of the 150-merge goal). This refresh verified merge records; it did not rerun upstream tests or verify releases.

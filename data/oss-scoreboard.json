@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 178 public external merges, including three more Backlot PRs.",
+  "source": "December 7, 2026 (IST): reconciled 181 public external merges, including Harflow, Jsondrift and Salesforce Zana.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 178,
-  "total": 178,
-  "company_total": 125,
+  "external_merged_total": 181,
+  "total": 181,
+  "company_total": 126,
   "goal": 150,
   "organizations": [
     {
@@ -249,12 +249,13 @@
     {
       "owner": "salesforce",
       "company": "Salesforce",
-      "count": 4,
+      "count": 5,
       "prs": [
         "https://github.com/salesforce/zana/pull/725",
         "https://github.com/salesforce/agentscript/pull/106",
         "https://github.com/salesforce/evalon/pull/28",
-        "https://github.com/salesforce/zana/pull/1016"
+        "https://github.com/salesforce/zana/pull/1016",
+        "https://github.com/salesforce/zana/pull/1029"
       ]
     },
     {
@@ -1899,6 +1900,19 @@
       "id": 5678458453,
       "merge_commit": "06113505d2e59264c21bc026ae4dfe96728be8fd",
       "company": "Amazon/AWS"
+    },
+    {
+      "repo": "salesforce/zana",
+      "owner": "salesforce",
+      "number": 1029,
+      "url": "https://github.com/salesforce/zana/pull/1029",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T11:58:36Z",
+      "title": "fix(app): route a PDF to the download card instead of a text preview",
+      "company": "Salesforce",
+      "id": 6762821705,
+      "merge_commit": "df923be3246dc2c9bbc37ca4f76301ad3d2fa36e"
     }
   ],
   "selected_case_studies": [
@@ -3965,9 +3979,46 @@
       "title": "confluence: a content read carries eight _links and serves history.lastUpdated only when expand names it",
       "id": 5679679278,
       "merge_commit": "258bf2a348a527d7693aa775f36d43b5b02c1b3a"
+    },
+    {
+      "repo": "ProstoAndriuha/harflow",
+      "owner": "ProstoAndriuha",
+      "number": 12,
+      "url": "https://github.com/ProstoAndriuha/harflow/pull/12",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T11:18:04Z",
+      "title": "test(normalizer): verify sensitive header redaction across import paths",
+      "id": 6833812507,
+      "merge_commit": "eaa08c875f9d134f237f319ae2b2a59804403fa3"
+    },
+    {
+      "repo": "ProstoAndriuha/jsondrift",
+      "owner": "ProstoAndriuha",
+      "number": 12,
+      "url": "https://github.com/ProstoAndriuha/jsondrift/pull/12",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T11:18:25Z",
+      "title": "test(cli): cover stdin input parity in Python and TypeScript",
+      "id": 6833991179,
+      "merge_commit": "086bb78875f7ff7ec4838cd36194b7daaee0b12a"
+    },
+    {
+      "repo": "salesforce/zana",
+      "owner": "salesforce",
+      "number": 1029,
+      "url": "https://github.com/salesforce/zana/pull/1029",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T11:58:36Z",
+      "title": "fix(app): route a PDF to the download card instead of a text preview",
+      "company": "Salesforce",
+      "id": 6762821705,
+      "merge_commit": "df923be3246dc2c9bbc37ca4f76301ad3d2fa36e"
     }
   ],
-  "organization_owned_merged_total": 162,
+  "organization_owned_merged_total": 163,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4157,6 +4208,12 @@
       "count": 1
     },
     {
+      "owner": "ProstoAndriuha",
+      "type": "User",
+      "repository": "ProstoAndriuha/harflow",
+      "count": 2
+    },
+    {
       "owner": "RailtownAI",
       "type": "Organization",
       "repository": "RailtownAI/railtracks",
@@ -4166,7 +4223,7 @@
       "owner": "salesforce",
       "type": "Organization",
       "repository": "salesforce/agentscript",
-      "count": 4
+      "count": 5
     },
     {
       "owner": "Samsung",
