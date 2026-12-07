@@ -424,3 +424,13 @@ The ledger records **168 public external merges**, **125 company-allowlist merge
 | [MemWhale #656](https://github.com/wuisabel-gif/MemWhale/pull/656) | `wuisabel-gif` | 11:53:49 |
 
 All seven PRs were authored by `mangeshraut712` and merged by the respective upstream owners. This refresh verified merge metadata and did not rerun upstream tests. The ledger records **175 public external merges**, **125 company-allowlist merges**, **50 wider-ecosystem merges** and **159 organization-owned merges**, across **43 owners** and **65 repositories**.
+
+## December 7, 2026 (IST): Three Backlot follow-ups, 178 external merges
+
+| Verified upstream merge | Merged by | Time (IST) |
+| --- | --- | --- |
+| [Backlot #1776](https://github.com/brekkylab/backlot/pull/1776) | `nuriyoo` | 12:22:15 |
+| [Backlot #1777](https://github.com/brekkylab/backlot/pull/1777) | `nuriyoo` | 12:30:06 |
+| [Backlot #1778](https://github.com/brekkylab/backlot/pull/1778) | `nuriyoo` | 12:37:41 |
+
+All three were authored by `mangeshraut712`. This refresh verified merge metadata and did not rerun upstream tests. The ledger records **178 public external merges**, **125 company-allowlist merges**, **53 wider-ecosystem merges** and **162 organization-owned merges**, across **43 owners** and **65 repositories**.

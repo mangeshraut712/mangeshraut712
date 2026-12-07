@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 175 public external merges, including Prompttest, MCP Server Docs Search and MemWhale.",
+  "source": "December 7, 2026 (IST): reconciled 178 public external merges, including three more Backlot PRs.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 175,
-  "total": 175,
+  "external_merged_total": 178,
+  "total": 178,
   "company_total": 125,
   "goal": 150,
   "organizations": [
@@ -3929,9 +3929,45 @@
       "title": "test(ci): validate every integration guide structure",
       "id": 5684070957,
       "merge_commit": "8ffa814a5789bcbb08813df6fb24cd5bcce7ca39"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1776,
+      "url": "https://github.com/brekkylab/backlot/pull/1776",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T06:52:15Z",
+      "title": "confluence: search refuses malformed cqlcontext values",
+      "id": 5679428446,
+      "merge_commit": "c501e872d07131c96351b466288278c34a2cf4a3"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1777,
+      "url": "https://github.com/brekkylab/backlot/pull/1777",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T07:00:06Z",
+      "title": "s3: bucket paths refuse names outside the measured length bounds",
+      "id": 5679551551,
+      "merge_commit": "4760a08b502693e2cb27477b18c2a1c454966742"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1778,
+      "url": "https://github.com/brekkylab/backlot/pull/1778",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T07:07:41Z",
+      "title": "confluence: a content read carries eight _links and serves history.lastUpdated only when expand names it",
+      "id": 5679679278,
+      "merge_commit": "258bf2a348a527d7693aa775f36d43b5b02c1b3a"
     }
   ],
-  "organization_owned_merged_total": 159,
+  "organization_owned_merged_total": 162,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -3962,7 +3998,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 14
+      "count": 17
     },
     {
       "owner": "CapSoftware",
