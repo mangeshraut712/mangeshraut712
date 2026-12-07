@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 167 public external merges, including BrigadeStack #3394 and #3395, Snaglet #150 and two Ethan-da-Tech-Wizard PRs.",
+  "source": "December 7, 2026 (IST): reconciled 168 public external merges, including Money Redux #71.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 167,
-  "total": 167,
+  "external_merged_total": 168,
+  "total": 168,
   "company_total": 125,
   "goal": 150,
   "organizations": [
@@ -3833,52 +3833,28 @@
       "title": "fix(cli): keep unknown-profile errors out of JSON stdout",
       "id": 5683447906,
       "merge_commit": "25942c96abf86bd105e2514cc3a7138a646efd4f"
+    },
+    {
+      "repo": "seud0nym/money-redux",
+      "owner": "seud0nym",
+      "number": 71,
+      "url": "https://github.com/seud0nym/money-redux/pull/71",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T03:44:38Z",
+      "title": "docs: correct schema test commands from repository root",
+      "id": 5684246910,
+      "merge_commit": "7887a24d7dbe944c8c29fc118d3bfae00e9796ac"
     }
   ],
   "organization_owned_merged_total": 159,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
-      "owner": "awslabs",
-      "type": "Organization",
-      "repository": "awslabs/mcp",
-      "count": 56
-    },
-    {
       "owner": "adobe",
       "type": "Organization",
       "repository": "adobe/react-spectrum",
       "count": 6
-    },
-    {
-      "owner": "walmartlabs",
-      "type": "Organization",
-      "repository": "walmartlabs/json-to-simple-graphql-schema",
-      "count": 2
-    },
-    {
-      "owner": "IBM",
-      "type": "Organization",
-      "repository": "IBM/alchemy-logging",
-      "count": 2
-    },
-    {
-      "owner": "microsoft",
-      "type": "Organization",
-      "repository": "microsoft/winget-pkgs",
-      "count": 15
-    },
-    {
-      "owner": "google",
-      "type": "Organization",
-      "repository": "google/sbsim",
-      "count": 3
-    },
-    {
-      "owner": "NVIDIA",
-      "type": "Organization",
-      "repository": "NVIDIA/TensorRT-Model-Connect",
-      "count": 5
     },
     {
       "owner": "amd",
@@ -3887,52 +3863,16 @@
       "count": 11
     },
     {
-      "owner": "Netflix",
-      "type": "Organization",
-      "repository": "Netflix/dgs-codegen",
-      "count": 2
-    },
-    {
-      "owner": "google-gemini",
-      "type": "Organization",
-      "repository": "google-gemini/cookbook",
-      "count": 1
-    },
-    {
-      "owner": "meta",
-      "type": "Organization",
-      "repository": "meta/lexical",
-      "count": 1
-    },
-    {
-      "owner": "Samsung",
-      "type": "Organization",
-      "repository": "Samsung/CredSweeper",
-      "count": 1
-    },
-    {
       "owner": "apple",
       "type": "Organization",
       "repository": "apple/password-manager-resources",
       "count": 8
     },
     {
-      "owner": "finos",
+      "owner": "awslabs",
       "type": "Organization",
-      "repository": "finos/architecture-as-code",
-      "count": 2
-    },
-    {
-      "owner": "existence-master",
-      "type": "Organization",
-      "repository": "existence-master/Sentient",
-      "count": 1
-    },
-    {
-      "owner": "espnet",
-      "type": "Organization",
-      "repository": "espnet/espnet",
-      "count": 1
+      "repository": "awslabs/mcp",
+      "count": 56
     },
     {
       "owner": "brekkylab",
@@ -3941,51 +3881,15 @@
       "count": 14
     },
     {
-      "owner": "eugenioenko",
-      "type": "User",
-      "repository": "eugenioenko/ttt",
-      "count": 3
-    },
-    {
-      "owner": "maester365",
-      "type": "Organization",
-      "repository": "maester365/maester",
-      "count": 1
-    },
-    {
-      "owner": "oceanbase",
-      "type": "Organization",
-      "repository": "oceanbase/powercontext",
-      "count": 1
-    },
-    {
       "owner": "CapSoftware",
       "type": "Organization",
       "repository": "CapSoftware/Cap",
       "count": 1
     },
     {
-      "owner": "RailtownAI",
+      "owner": "carbon-design-system",
       "type": "Organization",
-      "repository": "RailtownAI/railtracks",
-      "count": 1
-    },
-    {
-      "owner": "sarvamai",
-      "type": "Organization",
-      "repository": "sarvamai/sarvam-ai-cookbook",
-      "count": 2
-    },
-    {
-      "owner": "openai",
-      "type": "Organization",
-      "repository": "openai/codex-security",
-      "count": 1
-    },
-    {
-      "owner": "MoonshotAI",
-      "type": "Organization",
-      "repository": "MoonshotAI/kimi-code",
+      "repository": "carbon-design-system/carbon",
       "count": 1
     },
     {
@@ -3995,10 +3899,52 @@
       "count": 2
     },
     {
-      "owner": "salesforce",
+      "owner": "datallmhub",
       "type": "Organization",
-      "repository": "salesforce/agentscript",
-      "count": 4
+      "repository": "datallmhub/agentflow4j-cookbook",
+      "count": 1
+    },
+    {
+      "owner": "escoffier-labs",
+      "type": "Organization",
+      "repository": "escoffier-labs/brigadestack",
+      "count": 3
+    },
+    {
+      "owner": "espnet",
+      "type": "Organization",
+      "repository": "espnet/espnet",
+      "count": 1
+    },
+    {
+      "owner": "Ethan-da-Tech-Wizard",
+      "type": "User",
+      "repository": "Ethan-da-Tech-Wizard/linux-privilege-audit-engine",
+      "count": 2
+    },
+    {
+      "owner": "eugenioenko",
+      "type": "User",
+      "repository": "eugenioenko/ttt",
+      "count": 3
+    },
+    {
+      "owner": "existence-master",
+      "type": "Organization",
+      "repository": "existence-master/Sentient",
+      "count": 1
+    },
+    {
+      "owner": "finos",
+      "type": "Organization",
+      "repository": "finos/architecture-as-code",
+      "count": 2
+    },
+    {
+      "owner": "fosslight",
+      "type": "Organization",
+      "repository": "fosslight/fosslight_util",
+      "count": 1
     },
     {
       "owner": "github",
@@ -4007,15 +3953,129 @@
       "count": 1
     },
     {
+      "owner": "google",
+      "type": "Organization",
+      "repository": "google/sbsim",
+      "count": 3
+    },
+    {
+      "owner": "google-gemini",
+      "type": "Organization",
+      "repository": "google-gemini/cookbook",
+      "count": 1
+    },
+    {
+      "owner": "IBM",
+      "type": "Organization",
+      "repository": "IBM/alchemy-logging",
+      "count": 2
+    },
+    {
       "owner": "intel",
       "type": "Organization",
       "repository": "intel/dokimi",
       "count": 2
     },
     {
-      "owner": "carbon-design-system",
+      "owner": "Lightning-AI",
       "type": "Organization",
-      "repository": "carbon-design-system/carbon",
+      "repository": "Lightning-AI/sdk",
+      "count": 1
+    },
+    {
+      "owner": "maester365",
+      "type": "Organization",
+      "repository": "maester365/maester",
+      "count": 1
+    },
+    {
+      "owner": "meta",
+      "type": "Organization",
+      "repository": "meta/lexical",
+      "count": 1
+    },
+    {
+      "owner": "microsoft",
+      "type": "Organization",
+      "repository": "microsoft/winget-pkgs",
+      "count": 15
+    },
+    {
+      "owner": "MoonshotAI",
+      "type": "Organization",
+      "repository": "MoonshotAI/kimi-code",
+      "count": 1
+    },
+    {
+      "owner": "Netflix",
+      "type": "Organization",
+      "repository": "Netflix/dgs-codegen",
+      "count": 2
+    },
+    {
+      "owner": "NVIDIA",
+      "type": "Organization",
+      "repository": "NVIDIA/TensorRT-Model-Connect",
+      "count": 5
+    },
+    {
+      "owner": "oceanbase",
+      "type": "Organization",
+      "repository": "oceanbase/powercontext",
+      "count": 1
+    },
+    {
+      "owner": "openai",
+      "type": "Organization",
+      "repository": "openai/codex-security",
+      "count": 1
+    },
+    {
+      "owner": "RailtownAI",
+      "type": "Organization",
+      "repository": "RailtownAI/railtracks",
+      "count": 1
+    },
+    {
+      "owner": "salesforce",
+      "type": "Organization",
+      "repository": "salesforce/agentscript",
+      "count": 4
+    },
+    {
+      "owner": "Samsung",
+      "type": "Organization",
+      "repository": "Samsung/CredSweeper",
+      "count": 1
+    },
+    {
+      "owner": "sarvamai",
+      "type": "Organization",
+      "repository": "sarvamai/sarvam-ai-cookbook",
+      "count": 2
+    },
+    {
+      "owner": "scrapertweeter3-prog",
+      "type": "User",
+      "repository": "scrapertweeter3-prog/side-hustle-hourly",
+      "count": 2
+    },
+    {
+      "owner": "seud0nym",
+      "type": "User",
+      "repository": "seud0nym/money-redux",
+      "count": 1
+    },
+    {
+      "owner": "snaglet-org",
+      "type": "Organization",
+      "repository": "snaglet-org/snaglet",
+      "count": 1
+    },
+    {
+      "owner": "sujalmallick",
+      "type": "User",
+      "repository": "sujalmallick/pqc-migration-skill",
       "count": 1
     },
     {
@@ -4031,52 +4091,10 @@
       "count": 2
     },
     {
-      "owner": "Lightning-AI",
+      "owner": "walmartlabs",
       "type": "Organization",
-      "repository": "Lightning-AI/sdk",
-      "count": 1
-    },
-    {
-      "owner": "fosslight",
-      "type": "Organization",
-      "repository": "fosslight/fosslight_util",
-      "count": 1
-    },
-    {
-      "owner": "scrapertweeter3-prog",
-      "type": "User",
-      "repository": "scrapertweeter3-prog/side-hustle-hourly",
+      "repository": "walmartlabs/json-to-simple-graphql-schema",
       "count": 2
-    },
-    {
-      "owner": "sujalmallick",
-      "type": "User",
-      "repository": "sujalmallick/pqc-migration-skill",
-      "count": 1
-    },
-    {
-      "owner": "datallmhub",
-      "type": "Organization",
-      "repository": "datallmhub/agentflow4j-cookbook",
-      "count": 1
-    },
-    {
-      "owner": "escoffier-labs",
-      "type": "Organization",
-      "repository": "escoffier-labs/brigadestack",
-      "count": 3
-    },
-    {
-      "owner": "Ethan-da-Tech-Wizard",
-      "type": "User",
-      "repository": "Ethan-da-Tech-Wizard/linux-privilege-audit-engine",
-      "count": 2
-    },
-    {
-      "owner": "snaglet-org",
-      "type": "Organization",
-      "repository": "snaglet-org/snaglet",
-      "count": 1
     }
   ],
   "search_merged_total_before_dayx61_exclusion": 100,

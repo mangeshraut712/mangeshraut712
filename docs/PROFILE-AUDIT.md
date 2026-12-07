@@ -404,3 +404,9 @@ Both PRs were authored by `mangeshraut712`. The refresh verified GitHub merge me
 | [brigadestack #3395](https://github.com/escoffier-labs/brigadestack/pull/3395) | `solomonneas` | 08:47:41 |
 
 All five PRs were authored by `mangeshraut712` and remain outside the company allowlist. This refresh verified GitHub merge metadata; it did not rerun upstream tests. The ledger records **167 public external merges**, **125 company-allowlist merges**, **42 wider-ecosystem merges** and **159 organization-owned merges**, across **40 owners** and **61 repositories**.
+
+## December 7, 2026 (IST): Money Redux, 168 external merges
+
+[Money Redux #71](https://github.com/seud0nym/money-redux/pull/71), authored by `mangeshraut712`, was merged by `seud0nym` at 09:14:38 IST ([merge commit](https://github.com/seud0nym/money-redux/commit/7887a24d7dbe944c8c29fc118d3bfae00e9796ac)). It corrects commands in five schema test docstrings so they run from the repository root. The PR reports 30 checks passing; this profile refresh verified merge metadata and did not rerun upstream tests.
+
+The ledger records **168 public external merges**, **125 company-allowlist merges**, **43 wider-ecosystem merges** and **159 organization-owned merges**, across **41 owners** and **62 repositories**.
