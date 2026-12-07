@@ -10,9 +10,15 @@
 
 I’m Mangesh Raut, a software engineer. I turn bugs people can describe into tests maintainers can run, and I build tools that help the next contributor do the same.
 
+### Featured work
+
+- **Mangesh’s Merge Guide:** Check issue assignments, linked PRs, and earlier offers to help before starting an open-source fix. [Install or try a worked example](https://github.com/mangeshraut712/mangeshs-merge-guide#start-here).
+- **Speech detection you can benchmark:** My voice activity detector scored **0.954 F1 on clean audio** and **0.774 F1 on the synthetic noisy set**, with about **19 ms p95 processing per 30 ms frame**. These are benchmark results, not production guarantees. [Run the benchmark and read the limitations](https://github.com/mangeshraut712/ai-ml-portfolio/blob/42347049e9d68ba79e8a052d10b8ebd2e906690a/labs/vad/MODEL_CARD.md#reproduce).
+
+### Two fixes I shipped upstream
+
 - **A keyboard bug in IBM Carbon.** Pressing Enter or Escape could leave a date picker unable to reopen. I fixed the calendar state and tested that clicking the input reopened it after either key. [Read the case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/carbon-datepicker.html) · [Merged fix](https://github.com/carbon-design-system/carbon/pull/24019)
 - **A timing bug in an AWS Labs test.** A slow test run could make a valid audit slot look expired. I moved timestamp creation from test collection to execution and verified all 119 audit-handler tests. [Read the case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/aws-audit-clock.html) · [Merged fix](https://github.com/awslabs/visual-asset-management-system/pull/1822)
-- **A tool for the next contributor.** My Merge Guide checks issue assignments, linked PRs and earlier offers to help, so contributors can spot overlapping work before writing code. [Try the guide](https://github.com/mangeshraut712/mangeshs-merge-guide#readme)
 
 **Open to software engineering roles in Pune, Philadelphia, or remote.** [Email me](mailto:mbr63drexel@gmail.com)
 
