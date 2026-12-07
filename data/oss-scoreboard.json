@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 168 public external merges, including Money Redux #71.",
+  "source": "December 7, 2026 (IST): reconciled 175 public external merges, including Prompttest, MCP Server Docs Search and MemWhale.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 168,
-  "total": 168,
+  "external_merged_total": 175,
+  "total": 175,
   "company_total": 125,
   "goal": 150,
   "organizations": [
@@ -3845,6 +3845,90 @@
       "title": "docs: correct schema test commands from repository root",
       "id": 5684246910,
       "merge_commit": "7887a24d7dbe944c8c29fc118d3bfae00e9796ac"
+    },
+    {
+      "repo": "metraflaxtech-png/prompttest",
+      "owner": "metraflaxtech-png",
+      "number": 20,
+      "url": "https://github.com/metraflaxtech-png/prompttest/pull/20",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T06:00:38Z",
+      "title": "feat(runner): support per-case YAML timeouts",
+      "id": 5684542150,
+      "merge_commit": "820390356bf0f76e15d3e86ab5527ac058c835b3"
+    },
+    {
+      "repo": "metraflaxtech-png/mcp-server-docs-search",
+      "owner": "metraflaxtech-png",
+      "number": 35,
+      "url": "https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/35",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T06:00:44Z",
+      "title": "fix(search): exclude fenced code from ranking",
+      "id": 5684497006,
+      "merge_commit": "d590f95c43cfa5ba7d1c030d477496ae215a7d5b"
+    },
+    {
+      "repo": "metraflaxtech-png/mcp-server-docs-search",
+      "owner": "metraflaxtech-png",
+      "number": 36,
+      "url": "https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/36",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T06:01:14Z",
+      "title": "feat(index): support single-file documentation roots",
+      "id": 5684726672,
+      "merge_commit": "adbd981fc36ceb525a49aaca9079f0bbeb023055"
+    },
+    {
+      "repo": "metraflaxtech-png/prompttest",
+      "owner": "metraflaxtech-png",
+      "number": 21,
+      "url": "https://github.com/metraflaxtech-png/prompttest/pull/21",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T06:02:37Z",
+      "title": "feat(cli): add quiet pretty reports",
+      "id": 5684628741,
+      "merge_commit": "9cdd9a8132abce0b143933622f1b37f6a079f72a"
+    },
+    {
+      "repo": "metraflaxtech-png/mcp-server-docs-search",
+      "owner": "metraflaxtech-png",
+      "number": 37,
+      "url": "https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/37",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T06:03:37Z",
+      "title": "feat(search): support minimum-score filtering",
+      "id": 5684854399,
+      "merge_commit": "d9d67b5a116eb9fc950ba1fbe323a20b63f2c10b"
+    },
+    {
+      "repo": "wuisabel-gif/MemWhale",
+      "owner": "wuisabel-gif",
+      "number": 655,
+      "url": "https://github.com/wuisabel-gif/MemWhale/pull/655",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T06:23:16Z",
+      "title": "test(ci): cover Tauri lockstep version guard",
+      "id": 5684052116,
+      "merge_commit": "b28d6e738d8f13a046f95bcb4da07384ab756823"
+    },
+    {
+      "repo": "wuisabel-gif/MemWhale",
+      "owner": "wuisabel-gif",
+      "number": 656,
+      "url": "https://github.com/wuisabel-gif/MemWhale/pull/656",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T06:23:49Z",
+      "title": "test(ci): validate every integration guide structure",
+      "id": 5684070957,
+      "merge_commit": "8ffa814a5789bcbb08813df6fb24cd5bcce7ca39"
     }
   ],
   "organization_owned_merged_total": 159,
@@ -3995,6 +4079,12 @@
       "count": 1
     },
     {
+      "owner": "metraflaxtech-png",
+      "type": "User",
+      "repository": "metraflaxtech-png/mcp-server-docs-search",
+      "count": 5
+    },
+    {
       "owner": "microsoft",
       "type": "Organization",
       "repository": "microsoft/winget-pkgs",
@@ -4094,6 +4184,12 @@
       "owner": "walmartlabs",
       "type": "Organization",
       "repository": "walmartlabs/json-to-simple-graphql-schema",
+      "count": 2
+    },
+    {
+      "owner": "wuisabel-gif",
+      "type": "User",
+      "repository": "wuisabel-gif/MemWhale",
       "count": 2
     }
   ],

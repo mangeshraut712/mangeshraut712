@@ -410,3 +410,17 @@ All five PRs were authored by `mangeshraut712` and remain outside the company al
 [Money Redux #71](https://github.com/seud0nym/money-redux/pull/71), authored by `mangeshraut712`, was merged by `seud0nym` at 09:14:38 IST ([merge commit](https://github.com/seud0nym/money-redux/commit/7887a24d7dbe944c8c29fc118d3bfae00e9796ac)). It corrects commands in five schema test docstrings so they run from the repository root. The PR reports 30 checks passing; this profile refresh verified merge metadata and did not rerun upstream tests.
 
 The ledger records **168 public external merges**, **125 company-allowlist merges**, **43 wider-ecosystem merges** and **159 organization-owned merges**, across **41 owners** and **62 repositories**.
+
+## December 7, 2026 (IST): Prompttest, documentation search and MemWhale, 175 external merges
+
+| Verified upstream merge | Merged by | Time (IST) |
+| --- | --- | --- |
+| [Prompttest #20](https://github.com/metraflaxtech-png/prompttest/pull/20) | `metraflaxtech-png` | 11:30:38 |
+| [MCP Server Docs Search #35](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/35) | `metraflaxtech-png` | 11:30:44 |
+| [MCP Server Docs Search #36](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/36) | `metraflaxtech-png` | 11:31:14 |
+| [Prompttest #21](https://github.com/metraflaxtech-png/prompttest/pull/21) | `metraflaxtech-png` | 11:32:37 |
+| [MCP Server Docs Search #37](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/37) | `metraflaxtech-png` | 11:33:37 |
+| [MemWhale #655](https://github.com/wuisabel-gif/MemWhale/pull/655) | `wuisabel-gif` | 11:53:16 |
+| [MemWhale #656](https://github.com/wuisabel-gif/MemWhale/pull/656) | `wuisabel-gif` | 11:53:49 |
+
+All seven PRs were authored by `mangeshraut712` and merged by the respective upstream owners. This refresh verified merge metadata and did not rerun upstream tests. The ledger records **175 public external merges**, **125 company-allowlist merges**, **50 wider-ecosystem merges** and **159 organization-owned merges**, across **43 owners** and **65 repositories**.
