@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-07",
-  "source": "December 7, 2026 (IST): reconciled 160 public external merges, including seven AMD GAIA changes and AgentFlow4J Cookbook #16.",
+  "source": "December 7, 2026 (IST): reconciled 162 public external merges, including BrigadeStack #3386 and AWS VAMS #2441.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 160,
-  "total": 160,
-  "company_total": 124,
+  "external_merged_total": 162,
+  "total": 162,
+  "company_total": 125,
   "goal": 150,
   "organizations": [
     {
@@ -57,7 +57,7 @@
     {
       "owner": "awslabs",
       "company": "Amazon/AWS",
-      "count": 55,
+      "count": 56,
       "prs": [
         "https://github.com/awslabs/visual-asset-management-system/pull/2175",
         "https://github.com/awslabs/visual-asset-management-system/pull/2172",
@@ -113,7 +113,8 @@
         "https://github.com/awslabs/visual-asset-management-system/pull/2262",
         "https://github.com/awslabs/visual-asset-management-system/pull/2251",
         "https://github.com/awslabs/visual-asset-management-system/pull/2296",
-        "https://github.com/awslabs/stickler/pull/557"
+        "https://github.com/awslabs/stickler/pull/557",
+        "https://github.com/awslabs/visual-asset-management-system/pull/2441"
       ]
     },
     {
@@ -1885,6 +1886,19 @@
       "id": 5681048874,
       "merge_commit": "eff856b14773d9dcfba1a890445ba186e5cf6a4b",
       "company": "AMD"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2441,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2441",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T01:54:42Z",
+      "title": "test(assets): state the asset path rule once for the backend and the web (#2375)",
+      "id": 5678458453,
+      "merge_commit": "06113505d2e59264c21bc026ae4dfe96728be8fd",
+      "company": "Amazon/AWS"
     }
   ],
   "selected_case_studies": [
@@ -3735,16 +3749,40 @@
       "title": "Add Java 17/21 CI for cookbook recipes",
       "id": 5681789722,
       "merge_commit": "010249626f48f00c683d7ed19ae25a262a1bd0cc"
+    },
+    {
+      "repo": "awslabs/visual-asset-management-system",
+      "owner": "awslabs",
+      "number": 2441,
+      "url": "https://github.com/awslabs/visual-asset-management-system/pull/2441",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T01:54:42Z",
+      "title": "test(assets): state the asset path rule once for the backend and the web (#2375)",
+      "id": 5678458453,
+      "merge_commit": "06113505d2e59264c21bc026ae4dfe96728be8fd"
+    },
+    {
+      "repo": "escoffier-labs/brigadestack",
+      "owner": "escoffier-labs",
+      "number": 3386,
+      "url": "https://github.com/escoffier-labs/brigadestack/pull/3386",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-07T02:03:41Z",
+      "title": "fix(center): reject negative activity and review limits",
+      "id": 5681242076,
+      "merge_commit": "1415a120b557d32d019e21c5b90962beb326e6ea"
     }
   ],
-  "organization_owned_merged_total": 154,
+  "organization_owned_merged_total": 156,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
       "owner": "awslabs",
       "type": "Organization",
       "repository": "awslabs/mcp",
-      "count": 55
+      "count": 56
     },
     {
       "owner": "adobe",
@@ -3960,6 +3998,12 @@
       "owner": "datallmhub",
       "type": "Organization",
       "repository": "datallmhub/agentflow4j-cookbook",
+      "count": 1
+    },
+    {
+      "owner": "escoffier-labs",
+      "type": "Organization",
+      "repository": "escoffier-labs/brigadestack",
       "count": 1
     }
   ],

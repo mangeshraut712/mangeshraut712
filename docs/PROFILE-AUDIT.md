@@ -383,3 +383,12 @@ All three were authored by `mangeshraut712`. This profile refresh verified GitHu
 | [AgentFlow4J Cookbook #16](https://github.com/datallmhub/agentflow4j-cookbook/pull/16): builds cookbook recipes in CI on Java 17 and 21 | `ahmed-sekka` | 05:54:43 |
 
 All eight PRs were authored by `mangeshraut712`. This refresh verified canonical GitHub merge metadata; it did not rerun upstream tests. The ledger records **160 public external merges**, **124 company-allowlist merges**, **36 wider-ecosystem merges** and **154 organization-owned merges**, across **37 owners** and **57 repositories**.
+
+## December 7, 2026 (IST): BrigadeStack and AWS VAMS, 162 external merges
+
+| Verified upstream merge | Merged by | Time (IST) |
+| --- | --- | --- |
+| [AWS VAMS #2441](https://github.com/awslabs/visual-asset-management-system/pull/2441): share regression cases across backend and web asset-path tests | `scheurik` | 07:24:42 |
+| [BrigadeStack #3386](https://github.com/escoffier-labs/brigadestack/pull/3386): reject negative activity and review limits before reading state | `solomonneas` | 07:33:41 |
+
+Both PRs were authored by `mangeshraut712`. The refresh verified GitHub merge metadata; it did not rerun upstream tests. The ledger records **162 public external merges**, **125 company-allowlist merges**, **37 wider-ecosystem merges** and **156 organization-owned merges**, across **38 owners** and **58 repositories**.
