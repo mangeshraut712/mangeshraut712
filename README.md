@@ -86,7 +86,7 @@ The compiler silently dropped a bare topic transition after a tool action. I add
 
 ### Offline retrieval evaluation
 
-In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/llm-eval/RESULTS.md), Recall@5 was **1.000**, MRR **0.981**, and nDCG@5 **0.986** on 40 gold questions and 15 adversarial items over 10 FAQ documents. These are retrieval results from a fixed offline dataset, not live model or hallucination rates. [Dataset](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/llm-eval/DATA_CARD.md) · [Source audit and measurement limits](docs/PROFILE-AUDIT.md).
+In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/llm-eval/RESULTS.md), Recall@5 was **1.000**, MRR **0.981**, and nDCG@5 **0.986** on 40 gold questions over 10 FAQ documents. The 15 adversarial items are a separate abstention check, not part of the retrieval scores. No live provider was called. [Dataset](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/labs/llm-eval/DATA_CARD.md) · [Source audit and measurement limits](docs/PROFILE-AUDIT.md).
 
 ---
 
