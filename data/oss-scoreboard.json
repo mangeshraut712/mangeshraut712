@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-08",
-  "source": "December 8, 2026 (IST): reconciled 197 public external merges, including PQC Migration Skill #23.",
+  "source": "December 8, 2026 (IST): reconciled 198 public external merges, including PQC Migration Skill #43.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 197,
-  "total": 197,
+  "external_merged_total": 198,
+  "total": 198,
   "company_total": 127,
   "goal": 250,
   "organizations": [
@@ -4223,6 +4223,18 @@
       "title": "fix(tls): give a clear bracket hint for bare IPv6 targets",
       "id": 5681181081,
       "merge_commit": "7397e5cbdae6c6a851ca4f802e9c00edd126f702"
+    },
+    {
+      "repo": "sujalmallick/pqc-migration-skill",
+      "owner": "sujalmallick",
+      "number": 43,
+      "url": "https://github.com/sujalmallick/pqc-migration-skill/pull/43",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T10:13:13Z",
+      "title": "fix(tls): distinguish probe errors from protocol rejection",
+      "id": 5682967455,
+      "merge_commit": "276f104aef38e8d84267b866dcb40ec0fc0ffc0e"
     }
   ],
   "organization_owned_merged_total": 170,
@@ -4484,7 +4496,7 @@
       "owner": "sujalmallick",
       "type": "User",
       "repository": "sujalmallick/pqc-migration-skill",
-      "count": 2
+      "count": 3
     },
     {
       "owner": "supercorp-ai",
