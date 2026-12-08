@@ -488,3 +488,9 @@ The ledger now records **195 public external merges**, including **126 company-a
 [LG FOSSLight Util #334](https://github.com/fosslight/fosslight_util/pull/334) preserves wildcards in directory-only exclusions used by FOSSLight Prechecker while leaving unslashed patterns able to match files. GitHub records `mangeshraut712` as the author and `soimkim` as the merger at 11:12:19 IST, commit `da1a235b69d0e39a86d3c8f80f3be8c43ea8a6c2`. This verifies the merge, not a release or an independent rerun of the upstream suite.
 
 The [scoreboard](../data/oss-scoreboard.json) now records **196 public external merges**, including **127 company-allowlist merges**, **69 wider-ecosystem merges**, and **170 organization-owned merges**, across **47 owners / organizations** and **71 repositories**. **54** remain toward the current 250-merge goal (78.4%).
+
+## December 8, 2026 (IST): PQC Migration Skill #23
+
+[PQC Migration Skill #23](https://github.com/sujalmallick/pqc-migration-skill/pull/23) gives a clear bracket hint for bare IPv6 input instead of an invalid-port error. GitHub records `mangeshraut712` as the author and repository owner `sujalmallick` as the merger at 13:19:18 IST, in commit `7397e5cbdae6c6a851ca4f802e9c00edd126f702`. This verifies the merge, not a release or an independent rerun of upstream tests.
+
+The [scoreboard](../data/oss-scoreboard.json) now records **197 public external merges**, including **127 company-allowlist merges**, **70 wider-ecosystem merges**, and **170 organization-owned merges**, across **47 owners / organizations** and **71 repositories**. **53** remain toward the current 250-merge goal (78.8%).

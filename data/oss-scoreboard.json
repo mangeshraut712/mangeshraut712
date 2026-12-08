@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-08",
-  "source": "December 8, 2026 (IST): reconciled 196 public external merges, including FOSSLight Util #334.",
+  "source": "December 8, 2026 (IST): reconciled 197 public external merges, including PQC Migration Skill #23.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 196,
-  "total": 196,
+  "external_merged_total": 197,
+  "total": 197,
   "company_total": 127,
   "goal": 250,
   "organizations": [
@@ -4211,6 +4211,18 @@
       "company": "LG",
       "id": 5490069075,
       "merge_commit": "da1a235b69d0e39a86d3c8f80f3be8c43ea8a6c2"
+    },
+    {
+      "repo": "sujalmallick/pqc-migration-skill",
+      "owner": "sujalmallick",
+      "number": 23,
+      "url": "https://github.com/sujalmallick/pqc-migration-skill/pull/23",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T07:49:18Z",
+      "title": "fix(tls): give a clear bracket hint for bare IPv6 targets",
+      "id": 5681181081,
+      "merge_commit": "7397e5cbdae6c6a851ca4f802e9c00edd126f702"
     }
   ],
   "organization_owned_merged_total": 170,
@@ -4472,7 +4484,7 @@
       "owner": "sujalmallick",
       "type": "User",
       "repository": "sujalmallick/pqc-migration-skill",
-      "count": 1
+      "count": 2
     },
     {
       "owner": "supercorp-ai",
