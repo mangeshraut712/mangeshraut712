@@ -89,7 +89,7 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 <br>
 
 ```text
-194 / 150  ████████████████████  129.3%
+195 / 150  ████████████████████  130.0%
 ```
 
 [Evidence and scope](data/oss-scoreboard.json)
@@ -142,14 +142,15 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 | [Harflow and Jsondrift](https://github.com/ProstoAndriuha/harflow/pull/12) | `ProstoAndriuha` | 2 | External OSS | Header-redaction coverage and [cross-language stdin tests](https://github.com/ProstoAndriuha/jsondrift/pull/12) |
 | [Postmortem AI](https://github.com/LMerikov/postmortem-ai/pull/72) | `LMerikov` | 3 | External OSS | Pytest discovery cleanup, frontend release-version consistency, and browser export tests across time zones |
 | [Knockfirst](https://github.com/Dio77799/knockfirst/pull/10) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
-| **Total** | **46 Owners / Orgs** | **194** | **126 Goal · 68 Ext** | **70 Repositories across 194 verified merged pull requests** |
+| [repowise](https://github.com/repowise-dev/repowise/pull/7061) | `repowise-dev` | 1 | External OSS | Bind Django function routes through their own URLconf imports |
+| **Total** | **47 Owners / Orgs** | **195** | **126 Goal · 69 Ext** | **71 Repositories across 195 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 8 company groups</b></summary>
 
 <br>
 
-As of December 8, 2026 (IST), none of the 194 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of December 8, 2026 (IST), none of the 195 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |

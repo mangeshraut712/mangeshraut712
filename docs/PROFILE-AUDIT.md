@@ -476,3 +476,9 @@ GitHub records all three as public PRs authored by `mangeshraut712` and merged b
 - [Knockfirst #10](https://github.com/Dio77799/knockfirst/pull/10), merged by repository owner `Dio77799` at 07:35:23 IST: Discover translated policy filenames while preserving priority for primary policy files under the existing cap. The maintainer [reported 66 passing tests on current main](https://github.com/Dio77799/knockfirst/pull/10#issuecomment-7502834787).
 
 The ledger now records **194 public external merges**, including **126 company-allowlist merges**, **68 wider-ecosystem merges**, and **168 organization-owned merges**, across **46 owners / organizations** and **70 repositories** (129.3% of the 150-merge goal). This refresh verified the GitHub merge record; it did not rerun upstream tests.
+
+## December 8, 2026 (IST): repowise brings the total to 195
+
+- [repowise #7061](https://github.com/repowise-dev/repowise/pull/7061), merged by `RaghavChamadiya` at 09:43:52 IST: resolve Django function-view handlers through URLconf imports rather than binding unrelated same-named functions. The [approving review](https://github.com/repowise-dev/repowise/pull/7061#pullrequestreview-6234208147) recognized the route-binding gap and the representative regression cases.
+
+The ledger now records **195 public external merges**, including **126 company-allowlist merges**, **69 wider-ecosystem merges**, and **169 organization-owned merges**, across **47 owners / organizations** and **71 repositories** (130.0% of the 150-merge goal). This refresh verified the GitHub merge and review; it did not rerun upstream tests.

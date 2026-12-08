@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-08",
-  "source": "December 8, 2026 (IST): reconciled 194 public external merges, including Knockfirst #10.",
+  "source": "December 8, 2026 (IST): reconciled 195 public external merges, including repowise #7061.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 194,
-  "total": 194,
+  "external_merged_total": 195,
+  "total": 195,
   "company_total": 126,
   "goal": 150,
   "organizations": [
@@ -4172,9 +4172,21 @@
       "title": "Read translated policy files in the existing discovery order",
       "id": 5683487064,
       "merge_commit": "98c1ba9cfebd6cfd9d87607c603ba969d666fd78"
+    },
+    {
+      "repo": "repowise-dev/repowise",
+      "owner": "repowise-dev",
+      "number": 7061,
+      "url": "https://github.com/repowise-dev/repowise/pull/7061",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T04:13:52Z",
+      "title": "fix(django): bind function routes through URLconf imports",
+      "id": 5685545948,
+      "merge_commit": "83a030bc630abd022eb25f6cc54a4445d7c5d93d"
     }
   ],
-  "organization_owned_merged_total": 168,
+  "organization_owned_merged_total": 169,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4385,6 +4397,12 @@
       "owner": "RailtownAI",
       "type": "Organization",
       "repository": "RailtownAI/railtracks",
+      "count": 1
+    },
+    {
+      "owner": "repowise-dev",
+      "type": "Organization",
+      "repository": "repowise-dev/repowise",
       "count": 1
     },
     {
