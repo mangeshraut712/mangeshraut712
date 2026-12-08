@@ -89,10 +89,12 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 <br>
 
 ```text
-195 / 150  ████████████████████  130.0%
+195 / 250  ████████████████░░░░  78.0%
 ```
 
 [Evidence and scope](data/oss-scoreboard.json)
+
+Target: 250 verified public upstream merges. Current contribution work is focused on Anthropic, Tesla, SpaceX/xAI, Cisco, Perplexity, Firecrawl, and Supabase. JPMorgan Chase remains on the first-merge watchlist for status checks only.
 
 #### By company group and open-source organization (allowlist & ecosystem scoreboard)
 
