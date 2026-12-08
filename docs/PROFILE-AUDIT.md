@@ -482,3 +482,9 @@ The ledger now records **194 public external merges**, including **126 company-a
 - [repowise #7061](https://github.com/repowise-dev/repowise/pull/7061), merged by `RaghavChamadiya` at 09:43:52 IST: resolve Django function-view handlers through URLconf imports rather than binding unrelated same-named functions. The [approving review](https://github.com/repowise-dev/repowise/pull/7061#pullrequestreview-6234208147) recognized the route-binding gap and the representative regression cases.
 
 The ledger now records **195 public external merges**, including **126 company-allowlist merges**, **69 wider-ecosystem merges**, and **169 organization-owned merges**, across **47 owners / organizations** and **71 repositories** (130.0% of the 150-merge goal). This refresh verified the GitHub merge and review; it did not rerun upstream tests.
+
+## December 8, 2026 (IST): FOSSLight Util #334
+
+[LG FOSSLight Util #334](https://github.com/fosslight/fosslight_util/pull/334) preserves wildcards in directory-only exclusions used by FOSSLight Prechecker while leaving unslashed patterns able to match files. GitHub records `mangeshraut712` as the author and `soimkim` as the merger at 11:12:19 IST, commit `da1a235b69d0e39a86d3c8f80f3be8c43ea8a6c2`. This verifies the merge, not a release or an independent rerun of the upstream suite.
+
+The [scoreboard](../data/oss-scoreboard.json) now records **196 public external merges**, including **127 company-allowlist merges**, **69 wider-ecosystem merges**, and **170 organization-owned merges**, across **47 owners / organizations** and **71 repositories**. **54** remain toward the current 250-merge goal (78.4%).

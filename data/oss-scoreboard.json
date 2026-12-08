@@ -1,11 +1,11 @@
 {
   "checked_on": "2026-12-08",
-  "source": "December 8, 2026 (IST): reconciled 195 public external merges, including repowise #7061.",
+  "source": "December 8, 2026 (IST): reconciled 196 public external merges, including FOSSLight Util #334.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 195,
-  "total": 195,
-  "company_total": 126,
+  "external_merged_total": 196,
+  "total": 196,
+  "company_total": 127,
   "goal": 250,
   "organizations": [
     {
@@ -269,9 +269,10 @@
     {
       "owner": "fosslight",
       "company": "LG",
-      "count": 1,
+      "count": 2,
       "prs": [
-        "https://github.com/fosslight/fosslight_util/pull/328"
+        "https://github.com/fosslight/fosslight_util/pull/328",
+        "https://github.com/fosslight/fosslight_util/pull/334"
       ]
     }
   ],
@@ -1913,6 +1914,19 @@
       "company": "Salesforce",
       "id": 6762821705,
       "merge_commit": "df923be3246dc2c9bbc37ca4f76301ad3d2fa36e"
+    },
+    {
+      "repo": "fosslight/fosslight_util",
+      "owner": "fosslight",
+      "number": 334,
+      "url": "https://github.com/fosslight/fosslight_util/pull/334",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T05:42:19Z",
+      "title": "fix(exclude): keep wildcards when stripping excluding_files slashes",
+      "company": "LG",
+      "id": 5490069075,
+      "merge_commit": "da1a235b69d0e39a86d3c8f80f3be8c43ea8a6c2"
     }
   ],
   "selected_case_studies": [
@@ -4184,9 +4198,22 @@
       "title": "fix(django): bind function routes through URLconf imports",
       "id": 5685545948,
       "merge_commit": "83a030bc630abd022eb25f6cc54a4445d7c5d93d"
+    },
+    {
+      "repo": "fosslight/fosslight_util",
+      "owner": "fosslight",
+      "number": 334,
+      "url": "https://github.com/fosslight/fosslight_util/pull/334",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T05:42:19Z",
+      "title": "fix(exclude): keep wildcards when stripping excluding_files slashes",
+      "company": "LG",
+      "id": 5490069075,
+      "merge_commit": "da1a235b69d0e39a86d3c8f80f3be8c43ea8a6c2"
     }
   ],
-  "organization_owned_merged_total": 169,
+  "organization_owned_merged_total": 170,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4289,7 +4316,7 @@
       "owner": "fosslight",
       "type": "Organization",
       "repository": "fosslight/fosslight_util",
-      "count": 1
+      "count": 2
     },
     {
       "owner": "github",
