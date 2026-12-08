@@ -470,3 +470,9 @@ GitHub records all five as public PRs authored by `mangeshraut712` and merged by
 - [Postmortem AI #72](https://github.com/LMerikov/postmortem-ai/pull/72), merged at 05:50:19 IST: Test actual Markdown and PDF browser downloads across time zones.
 
 GitHub records all three as public PRs authored by `mangeshraut712` and merged by repository owner `LMerikov`. The ledger now records **193 public external merges**, including **126 company-allowlist merges**, **67 wider-ecosystem merges**, and **168 organization-owned merges**, across **45 owners / organizations** and **69 repositories** (128.7% of the 150-merge goal). This refresh verified merge records; it did not rerun upstream tests or verify releases.
+
+## December 8, 2026 (IST): Knockfirst brings the total to 194
+
+- [Knockfirst #10](https://github.com/Dio77799/knockfirst/pull/10), merged by repository owner `Dio77799` at 07:35:23 IST: Discover translated policy filenames while preserving priority for primary policy files under the existing cap. The maintainer [reported 66 passing tests on current main](https://github.com/Dio77799/knockfirst/pull/10#issuecomment-7502834787).
+
+The ledger now records **194 public external merges**, including **126 company-allowlist merges**, **68 wider-ecosystem merges**, and **168 organization-owned merges**, across **46 owners / organizations** and **70 repositories** (129.3% of the 150-merge goal). This refresh verified the GitHub merge record; it did not rerun upstream tests.

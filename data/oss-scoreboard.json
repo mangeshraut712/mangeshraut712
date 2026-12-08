@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-08",
-  "source": "December 8, 2026 (IST): reconciled 193 public external merges, including three newly merged Postmortem AI PRs.",
+  "source": "December 8, 2026 (IST): reconciled 194 public external merges, including Knockfirst #10.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 193,
-  "total": 193,
+  "external_merged_total": 194,
+  "total": 194,
   "company_total": 126,
   "goal": 150,
   "organizations": [
@@ -4160,6 +4160,18 @@
       "title": "test(export): verify browser downloads across time zones",
       "id": 5684124993,
       "merge_commit": "166af3b01cc4752bc864b0396e268a396e6077bd"
+    },
+    {
+      "repo": "Dio77799/knockfirst",
+      "owner": "Dio77799",
+      "number": 10,
+      "url": "https://github.com/Dio77799/knockfirst/pull/10",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T02:05:23Z",
+      "title": "Read translated policy files in the existing discovery order",
+      "id": 5683487064,
+      "merge_commit": "98c1ba9cfebd6cfd9d87607c603ba969d666fd78"
     }
   ],
   "organization_owned_merged_total": 168,
@@ -4218,6 +4230,12 @@
       "type": "Organization",
       "repository": "datallmhub/agentflow4j-cookbook",
       "count": 6
+    },
+    {
+      "owner": "Dio77799",
+      "type": "User",
+      "repository": "Dio77799/knockfirst",
+      "count": 1
     },
     {
       "owner": "escoffier-labs",
