@@ -89,7 +89,7 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 <br>
 
 ```text
-190 / 150  ████████████████████  126.7%
+193 / 150  ████████████████████  128.7%
 ```
 
 [Evidence and scope](data/oss-scoreboard.json)
@@ -140,14 +140,15 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 | [Prompttest and MCP Server Docs Search](https://github.com/metraflaxtech-png/prompttest/pull/20) | `metraflaxtech-png` | 9 | External OSS | [Structured-output validation](https://github.com/metraflaxtech-png/prompttest/pull/28), search ranking and [index statistics](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43) |
 | [MemWhale](https://github.com/wuisabel-gif/MemWhale/pull/655) | `wuisabel-gif` | 2 | External OSS | Version consistency and integration-guide checks |
 | [Harflow and Jsondrift](https://github.com/ProstoAndriuha/harflow/pull/12) | `ProstoAndriuha` | 2 | External OSS | Header-redaction coverage and [cross-language stdin tests](https://github.com/ProstoAndriuha/jsondrift/pull/12) |
-| **Total** | **44 Owners / Orgs** | **190** | **126 Goal · 64 Ext** | **68 Repositories across 190 verified merged pull requests** |
+| [Postmortem AI](https://github.com/LMerikov/postmortem-ai/pull/72) | `LMerikov` | 3 | External OSS | Pytest discovery cleanup, frontend release-version consistency, and browser export tests across time zones |
+| **Total** | **45 Owners / Orgs** | **193** | **126 Goal · 67 Ext** | **69 Repositories across 193 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 8 company groups</b></summary>
 
 <br>
 
-As of December 8, 2026 (IST), none of the 190 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of December 8, 2026 (IST), none of the 193 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |

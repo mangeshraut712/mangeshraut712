@@ -462,3 +462,11 @@ GitHub records all four as distinct public PRs authored by `mangeshraut712` and 
 - [AgentFlow4J #148](https://github.com/datallmhub/agentflow4j/pull/148), merged at 03:41:02 IST: Document per-node Resilience4j breakers and the current streaming limitation.
 
 GitHub records all five as public PRs authored by `mangeshraut712` and merged by `ahmed-sekka`. The ledger now records **190 public external merges**, including **126 company-allowlist merges**, **64 wider-ecosystem merges**, and **168 organization-owned merges**, across **44 owners / organizations** and **68 repositories** (126.7% of the 150-merge goal). This refresh verified the merge records; it did not rerun upstream tests or verify releases.
+
+## December 8, 2026 (IST): Three Postmortem AI merges bring the total to 193
+
+- [Postmortem AI #70](https://github.com/LMerikov/postmortem-ai/pull/70), merged at 05:46:52 IST: Remove obsolete manual scripts from pytest discovery without removing maintained tests.
+- [Postmortem AI #71](https://github.com/LMerikov/postmortem-ai/pull/71), merged at 05:47:01 IST: Align the frontend package and lockfile root version with release 1.1.0 and document the release check.
+- [Postmortem AI #72](https://github.com/LMerikov/postmortem-ai/pull/72), merged at 05:50:19 IST: Test actual Markdown and PDF browser downloads across time zones.
+
+GitHub records all three as public PRs authored by `mangeshraut712` and merged by repository owner `LMerikov`. The ledger now records **193 public external merges**, including **126 company-allowlist merges**, **67 wider-ecosystem merges**, and **168 organization-owned merges**, across **45 owners / organizations** and **69 repositories** (128.7% of the 150-merge goal). This refresh verified merge records; it did not rerun upstream tests or verify releases.

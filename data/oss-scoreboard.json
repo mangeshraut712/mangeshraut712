@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-08",
-  "source": "December 8, 2026 (IST): reconciled 190 public external merges, including five newly merged AgentFlow4J PRs.",
+  "source": "December 8, 2026 (IST): reconciled 193 public external merges, including three newly merged Postmortem AI PRs.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 190,
-  "total": 190,
+  "external_merged_total": 193,
+  "total": 193,
   "company_total": 126,
   "goal": 150,
   "organizations": [
@@ -4124,6 +4124,42 @@
       "title": "Document Resilience4j circuit breakers on graph nodes",
       "id": 5683181145,
       "merge_commit": "3ac7d4a21b5f02743f702b8b9cbfa83575217353"
+    },
+    {
+      "repo": "LMerikov/postmortem-ai",
+      "owner": "LMerikov",
+      "number": 70,
+      "url": "https://github.com/LMerikov/postmortem-ai/pull/70",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T00:16:52Z",
+      "title": "Remove obsolete manual scripts from pytest discovery",
+      "id": 5683910804,
+      "merge_commit": "c9f5697f01a4c41ac23e8103d3a2991007756673"
+    },
+    {
+      "repo": "LMerikov/postmortem-ai",
+      "owner": "LMerikov",
+      "number": 71,
+      "url": "https://github.com/LMerikov/postmortem-ai/pull/71",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T00:17:01Z",
+      "title": "Align the frontend package version with release 1.1.0",
+      "id": 5683958789,
+      "merge_commit": "9168191722d71229211bca7fa523d438daae0a7e"
+    },
+    {
+      "repo": "LMerikov/postmortem-ai",
+      "owner": "LMerikov",
+      "number": 72,
+      "url": "https://github.com/LMerikov/postmortem-ai/pull/72",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-08T00:20:19Z",
+      "title": "test(export): verify browser downloads across time zones",
+      "id": 5684124993,
+      "merge_commit": "166af3b01cc4752bc864b0396e268a396e6077bd"
     }
   ],
   "organization_owned_merged_total": 168,
@@ -4260,6 +4296,12 @@
       "type": "Organization",
       "repository": "Lightning-AI/sdk",
       "count": 1
+    },
+    {
+      "owner": "LMerikov",
+      "type": "User",
+      "repository": "LMerikov/postmortem-ai",
+      "count": 3
     },
     {
       "owner": "maester365",
