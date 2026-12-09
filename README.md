@@ -89,7 +89,7 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 <br>
 
 ```text
-199 / 250  ████████████████░░░░  79.6%
+200 / 250  ████████████████░░░░  80.0%
 ```
 
 [Evidence and scope](data/oss-scoreboard.json)
@@ -145,14 +145,15 @@ Target: 250 verified public upstream merges. Current contribution work is focuse
 | [Postmortem AI](https://github.com/LMerikov/postmortem-ai/pull/72) | `LMerikov` | 3 | External OSS | Pytest discovery cleanup, frontend release-version consistency, and browser export tests across time zones |
 | [Knockfirst](https://github.com/Dio77799/knockfirst/pull/10) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
 | [repowise](https://github.com/repowise-dev/repowise/pull/7061) | `repowise-dev` | 1 | External OSS | Bind Django function routes through their own URLconf imports |
-| **Total** | **47 Owners / Orgs** | **199** | **127 Goal · 72 Ext** | **71 Repositories across 199 verified merged pull requests** |
+| [Loophalt](https://github.com/loophalt/loophalt/pull/733) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
+| **Total** | **48 Owners / Orgs** | **200** | **127 Goal · 73 Ext** | **72 Repositories across 200 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 8 company groups</b></summary>
 
 <br>
 
-As of December 9, 2026 (IST), none of the 199 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of December 9, 2026 (IST), none of the 200 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |

@@ -506,3 +506,9 @@ The [scoreboard](../data/oss-scoreboard.json) now records **198 public external 
 [AgentFlow4J Cookbook #24](https://github.com/datallmhub/agentflow4j-cookbook/pull/24) adds an offline mode with clearly labeled example stories so the web research recipe can run in CI without Hacker News. GitHub records `mangeshraut712` as the author and `ahmed-sekka` as the maintainer who merged it at 10:00:47 IST, in commit `bec61f2e08df859560e9acd1d852e1a1590d6ae7`. The [upstream Java 17 and 21 checks](https://github.com/datallmhub/agentflow4j-cookbook/actions/runs/47727750321) passed on the PR head. This refresh verified the merge and hosted checks; it did not rerun upstream tests.
 
 The [scoreboard](../data/oss-scoreboard.json) now records **199 public external merges**, including **127 company-allowlist merges**, **72 wider-ecosystem merges**, and **171 organization-owned merges**, across **47 owners / organizations** and **71 repositories**. **51** remain toward the current 250-merge goal (79.6%).
+
+## December 9, 2026 (IST): Loophalt #733
+
+[Loophalt #733](https://github.com/loophalt/loophalt/pull/733) improves static-analysis detection accuracy. GitHub records `mangeshraut712` as the author and a merge at 15:52:43 IST in commit `3d0c5f3a340cc561b24b6086767069258649496c`. This audit verified the merge, not a release or a fresh upstream test run.
+
+The [scoreboard](../data/oss-scoreboard.json) now records **200 public external merges**, including **127 company-allowlist merges**, **73 wider-ecosystem merges**, and **172 organization-owned merges**, across **48 owners / organizations** and **72 repositories**. **50** remain toward the current 250-merge goal (80.0%).

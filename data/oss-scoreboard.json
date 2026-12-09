@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-09",
-  "source": "December 9, 2026 (IST): reconciled 199 public external merges, including AgentFlow4J Cookbook #24.",
+  "source": "December 9, 2026 (IST): reconciled 200 public external merges, including Loophalt #733.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 199,
-  "total": 199,
+  "external_merged_total": 200,
+  "total": 200,
   "company_total": 127,
   "goal": 250,
   "organizations": [
@@ -4247,9 +4247,21 @@
       "title": "Make web research work offline and run it in CI",
       "id": 5682798712,
       "merge_commit": "bec61f2e08df859560e9acd1d852e1a1590d6ae7"
+    },
+    {
+      "repo": "loophalt/loophalt",
+      "owner": "loophalt",
+      "number": 733,
+      "url": "https://github.com/loophalt/loophalt/pull/733",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-09T10:22:43Z",
+      "title": "Fix concatenated sink detection and quoted-variable commands",
+      "id": 6835275935,
+      "merge_commit": "3d0c5f3a340cc561b24b6086767069258649496c"
     }
   ],
-  "organization_owned_merged_total": 171,
+  "organization_owned_merged_total": 172,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4395,6 +4407,12 @@
       "type": "User",
       "repository": "LMerikov/postmortem-ai",
       "count": 3
+    },
+    {
+      "owner": "loophalt",
+      "type": "Organization",
+      "repository": "loophalt/loophalt",
+      "count": 1
     },
     {
       "owner": "maester365",
