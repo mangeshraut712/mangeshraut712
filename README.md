@@ -89,7 +89,7 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 <br>
 
 ```text
-200 / 250  ████████████████░░░░  80.0%
+201 / 250  ████████████████░░░░  80.4%
 ```
 
 [Evidence and scope](data/oss-scoreboard.json)
@@ -108,7 +108,7 @@ Target: 250 verified public upstream merges. Current contribution work is focuse
 | [Google](https://github.com/google/sbsim/pull/187) | `google` · `google-gemini` | 4 | Target Company | [ADK Go](https://github.com/google/adk-go/pull/1956), sbsim BUILD cleanup & [Gemini cookbook](https://github.com/google-gemini/cookbook/pull/1449) |
 | [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/185) | `sarvamai` | 2 | Target Company | Sarvam AI Cookbook CI workflows & example execution |
 | [Salesforce](https://github.com/salesforce/zana/pull/725) | `salesforce` | 5 | Target Company | [AgentScript](https://github.com/salesforce/agentscript/pull/106) post-action transition compiler handoff, Zana Windows npm Claude provider, [Evalon sender identity](https://github.com/salesforce/evalon/pull/28) & [Zana UTF-8 locale parity](https://github.com/salesforce/zana/pull/1016); [Zana PDF download fallback](https://github.com/salesforce/zana/pull/1029) |
-| [AMD](https://github.com/amd/gaia/pull/6656) | `amd` | 11 | Target Company | GAIA memory bootstrap confidence parsing and [cached chat attachment removal](https://github.com/amd/gaia/pull/9560) and [feature downgrade notices](https://github.com/amd/gaia/pull/9668) |
+| [AMD](https://github.com/amd/gaia/pull/6656) | `amd` | 12 | Target Company | GAIA memory bootstrap confidence parsing and [cached chat attachment removal](https://github.com/amd/gaia/pull/9560) and [feature downgrade notices](https://github.com/amd/gaia/pull/9668) |
 | [Comcast](https://github.com/Comcast/xCOMPASS/pull/34) | `Comcast` | 2 | Target Company | xCOMPASS contributor-guide links · [Fishymetrics credential profiles from file](https://github.com/Comcast/fishymetrics/pull/192) |
 | [IBM](https://github.com/IBM/javacore-analyser/pull/622) | `IBM` · `carbon-design-system` | 3 | Target Company | Alchemy Logging (Go goroutine-ID formatting), Javacore Analyser (thread link routing) & [Carbon DatePicker keyboard close](https://github.com/carbon-design-system/carbon/pull/24019) |
 | [Meta](https://github.com/meta/lexical/pull/9707) | `meta` | 1 | Target Company | Lexical rich-text editor framework |
@@ -146,14 +146,14 @@ Target: 250 verified public upstream merges. Current contribution work is focuse
 | [Knockfirst](https://github.com/Dio77799/knockfirst/pull/10) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
 | [repowise](https://github.com/repowise-dev/repowise/pull/7061) | `repowise-dev` | 1 | External OSS | Bind Django function routes through their own URLconf imports |
 | [Loophalt](https://github.com/loophalt/loophalt/pull/733) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
-| **Total** | **48 Owners / Orgs** | **200** | **127 Goal · 73 Ext** | **72 Repositories across 200 verified merged pull requests** |
+| **Total** | **48 Owners / Orgs** | **201** | **128 Goal · 73 Ext** | **72 Repositories across 201 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 8 company groups</b></summary>
 
 <br>
 
-As of December 9, 2026 (IST), none of the 200 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of December 9, 2026 (IST), none of the 201 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |

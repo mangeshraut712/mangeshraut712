@@ -512,3 +512,9 @@ The [scoreboard](../data/oss-scoreboard.json) now records **199 public external 
 [Loophalt #733](https://github.com/loophalt/loophalt/pull/733) improves static-analysis detection accuracy. GitHub records `mangeshraut712` as the author and a merge at 15:52:43 IST in commit `3d0c5f3a340cc561b24b6086767069258649496c`. This audit verified the merge, not a release or a fresh upstream test run.
 
 The [scoreboard](../data/oss-scoreboard.json) now records **200 public external merges**, including **127 company-allowlist merges**, **73 wider-ecosystem merges**, and **172 organization-owned merges**, across **48 owners / organizations** and **72 repositories**. **50** remain toward the current 250-merge goal (80.0%).
+
+## December 9, 2026 (IST): AMD GAIA #9882
+
+[AMD GAIA #9882](https://github.com/amd/gaia/pull/9882) makes GAIA ask for explicit, one-time permission before repeating an action the user previously declined. GitHub records `mangeshraut712` as the author and a merge at 19:15:39 IST in commit `e3e0b15e5dc12157aebdb64370ac363bdf7b008f`. This audit verifies the merge, not a release or a fresh upstream test run.
+
+The [scoreboard](../data/oss-scoreboard.json) now records **201 public external merges**, including **128 company-allowlist merges**, **73 wider-ecosystem merges**, and **173 organization-owned merges**, across **48 owners / organizations** and **72 repositories**. **49** remain toward the current 250-merge goal (80.4%).
