@@ -518,3 +518,9 @@ The [scoreboard](../data/oss-scoreboard.json) now records **200 public external 
 [AMD GAIA #9882](https://github.com/amd/gaia/pull/9882) makes GAIA ask for explicit, one-time permission before repeating an action the user previously declined. GitHub records `mangeshraut712` as the author and a merge at 19:15:39 IST in commit `e3e0b15e5dc12157aebdb64370ac363bdf7b008f`. This audit verifies the merge, not a release or a fresh upstream test run.
 
 The [scoreboard](../data/oss-scoreboard.json) now records **201 public external merges**, including **128 company-allowlist merges**, **73 wider-ecosystem merges**, and **173 organization-owned merges**, across **48 owners / organizations** and **72 repositories**. **49** remain toward the current 250-merge goal (80.4%).
+
+## December 9, 2026 (IST): Lightning AI SDK #270
+
+[Lightning AI SDK #270](https://github.com/Lightning-AI/sdk/pull/270) removes the PyPI upgrade check from SDK imports and CLI help/version output. Successful commands still perform the best-effort check. GitHub records `mangeshraut712` as the author and a merge at 23:04:54 IST in commit `4aeb98da7b7f46b2dd379bb9e73977cbca746a8a`. This is Lightning AI's second verified merge in this ledger. This audit verifies the merge, not a release or a fresh upstream test run.
+
+The [scoreboard](../data/oss-scoreboard.json) now records **202 public external merges**, including **128 company-allowlist merges**, **74 wider-ecosystem merges**, and **174 organization-owned merges**, across **48 owners / organizations** and **72 repositories**. **48** remain toward the current 250-merge goal (80.8%).

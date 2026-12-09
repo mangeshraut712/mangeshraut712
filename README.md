@@ -89,7 +89,7 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
 <br>
 
 ```text
-201 / 250  ████████████████░░░░  80.4%
+202 / 250  ████████████████░░░░  80.8%
 ```
 
 [Evidence and scope](data/oss-scoreboard.json)
@@ -130,7 +130,7 @@ Target: 250 verified public upstream merges. Current contribution work is focuse
 | [Intel](https://github.com/intel/dokimi/pull/705) | `intel` | 2 | External Org | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
 | [Supercorp AI](https://github.com/supercorp-ai/supergateway/pull/398) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
 | [Vercel](https://github.com/vercel/streamdown/pull/786) | `vercel` | 2 | External Org | Streamdown table links and Node.js contributor setup |
-| [Lightning AI](https://github.com/Lightning-AI/sdk/pull/262) | `Lightning-AI` | 1 | External Org | CLI startup without platform fork hooks |
+| [Lightning AI](https://github.com/Lightning-AI/sdk/pull/262) | `Lightning-AI` | 2 | External Org | CLI startup portability and [offline imports and help](https://github.com/Lightning-AI/sdk/pull/270) |
 | [LG](https://github.com/fosslight/fosslight_util/pull/328) | `fosslight` | 2 | Target Company | FOSSLight wildcard exclusions in [Scanner #328](https://github.com/fosslight/fosslight_util/pull/328) and [Prechecker #334](https://github.com/fosslight/fosslight_util/pull/334) |
 | [Side Hustle Hourly](https://github.com/scrapertweeter3-prog/side-hustle-hourly/pull/4) | `scrapertweeter3-prog` | 2 | External OSS | Consistent comparison reports and exit codes; reject zero total hours |
 | [PQC Migration Skill](https://github.com/sujalmallick/pqc-migration-skill/pull/24) | `sujalmallick` | 3 | External OSS | Recognize more key formats, [clarify IPv6 input errors](https://github.com/sujalmallick/pqc-migration-skill/pull/23), and [distinguish probe failures from unsupported TLS](https://github.com/sujalmallick/pqc-migration-skill/pull/43) |
@@ -146,14 +146,14 @@ Target: 250 verified public upstream merges. Current contribution work is focuse
 | [Knockfirst](https://github.com/Dio77799/knockfirst/pull/10) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
 | [repowise](https://github.com/repowise-dev/repowise/pull/7061) | `repowise-dev` | 1 | External OSS | Bind Django function routes through their own URLconf imports |
 | [Loophalt](https://github.com/loophalt/loophalt/pull/733) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
-| **Total** | **48 Owners / Orgs** | **201** | **128 Goal · 73 Ext** | **72 Repositories across 201 verified merged pull requests** |
+| **Total** | **48 Owners / Orgs** | **202** | **128 Goal · 74 Ext** | **72 Repositories across 202 verified merged pull requests** |
 
 <details>
 <summary><b>A. First-merge watchlist: 8 company groups</b></summary>
 
 <br>
 
-As of December 9, 2026 (IST), none of the 201 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
+As of December 9, 2026 (IST), none of the 202 verified merges was under the GitHub owners represented below. A first merge counts when an upstream repository merges a public PR authored by `mangeshraut712`. The links below track review and CI separately.
 
 | Target company group | Representative PR and next gate |
 | :--- | :--- |

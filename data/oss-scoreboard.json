@@ -1,10 +1,10 @@
 {
   "checked_on": "2026-12-09",
-  "source": "December 9, 2026 (IST): reconciled 201 public external merges, including AMD GAIA #9882.",
+  "source": "December 9, 2026 (IST): reconciled 202 public external merges, including Lightning AI SDK #270.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 201,
-  "total": 201,
+  "external_merged_total": 202,
+  "total": 202,
   "company_total": 128,
   "goal": 250,
   "organizations": [
@@ -4286,9 +4286,21 @@
       "company": "AMD",
       "id": 6795796580,
       "merge_commit": "e3e0b15e5dc12157aebdb64370ac363bdf7b008f"
+    },
+    {
+      "repo": "Lightning-AI/sdk",
+      "owner": "Lightning-AI",
+      "number": 270,
+      "url": "https://github.com/Lightning-AI/sdk/pull/270",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-09T17:34:54Z",
+      "title": "Keep SDK imports and CLI help offline during version checks",
+      "id": 6766506387,
+      "merge_commit": "4aeb98da7b7f46b2dd379bb9e73977cbca746a8a"
     }
   ],
-  "organization_owned_merged_total": 173,
+  "organization_owned_merged_total": 174,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4427,7 +4439,7 @@
       "owner": "Lightning-AI",
       "type": "Organization",
       "repository": "Lightning-AI/sdk",
-      "count": 1
+      "count": 2
     },
     {
       "owner": "LMerikov",
