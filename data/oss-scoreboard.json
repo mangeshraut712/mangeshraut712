@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-08",
-  "source": "December 8, 2026 (IST): reconciled 198 public external merges, including PQC Migration Skill #43.",
+  "checked_on": "2026-12-09",
+  "source": "December 9, 2026 (IST): reconciled 199 public external merges, including AgentFlow4J Cookbook #24.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 198,
-  "total": 198,
+  "external_merged_total": 199,
+  "total": 199,
   "company_total": 127,
   "goal": 250,
   "organizations": [
@@ -4235,9 +4235,21 @@
       "title": "fix(tls): distinguish probe errors from protocol rejection",
       "id": 5682967455,
       "merge_commit": "276f104aef38e8d84267b866dcb40ec0fc0ffc0e"
+    },
+    {
+      "repo": "datallmhub/agentflow4j-cookbook",
+      "owner": "datallmhub",
+      "number": 24,
+      "url": "https://github.com/datallmhub/agentflow4j-cookbook/pull/24",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-09T04:30:47Z",
+      "title": "Make web research work offline and run it in CI",
+      "id": 5682798712,
+      "merge_commit": "bec61f2e08df859560e9acd1d852e1a1590d6ae7"
     }
   ],
-  "organization_owned_merged_total": 170,
+  "organization_owned_merged_total": 171,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4292,7 +4304,7 @@
       "owner": "datallmhub",
       "type": "Organization",
       "repository": "datallmhub/agentflow4j-cookbook",
-      "count": 6
+      "count": 7
     },
     {
       "owner": "Dio77799",

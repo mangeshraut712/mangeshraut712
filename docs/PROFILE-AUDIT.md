@@ -500,3 +500,9 @@ The [scoreboard](../data/oss-scoreboard.json) now records **197 public external 
 [PQC Migration Skill #43](https://github.com/sujalmallick/pqc-migration-skill/pull/43) distinguishes an inconclusive TLS probe, such as a refused connection or timeout, from a server explicitly rejecting the protocol. GitHub records `mangeshraut712` as the author and repository owner `sujalmallick` as the merger at 15:43:13 IST, in commit `276f104aef38e8d84267b866dcb40ec0fc0ffc0e`. This verifies the merge, not a release or an independent rerun of upstream tests.
 
 The [scoreboard](../data/oss-scoreboard.json) now records **198 public external merges**, including **127 company-allowlist merges**, **71 wider-ecosystem merges**, and **170 organization-owned merges**, across **47 owners / organizations** and **71 repositories**. **52** remain toward the current 250-merge goal (79.2%).
+
+## December 9, 2026 (IST): AgentFlow4J Cookbook #24
+
+[AgentFlow4J Cookbook #24](https://github.com/datallmhub/agentflow4j-cookbook/pull/24) adds an offline mode with clearly labeled example stories so the web research recipe can run in CI without Hacker News. GitHub records `mangeshraut712` as the author and `ahmed-sekka` as the maintainer who merged it at 10:00:47 IST, in commit `bec61f2e08df859560e9acd1d852e1a1590d6ae7`. The [upstream Java 17 and 21 checks](https://github.com/datallmhub/agentflow4j-cookbook/actions/runs/47727750321) passed on the PR head. This refresh verified the merge and hosted checks; it did not rerun upstream tests.
+
+The [scoreboard](../data/oss-scoreboard.json) now records **199 public external merges**, including **127 company-allowlist merges**, **72 wider-ecosystem merges**, and **171 organization-owned merges**, across **47 owners / organizations** and **71 repositories**. **51** remain toward the current 250-merge goal (79.6%).
