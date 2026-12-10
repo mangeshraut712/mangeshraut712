@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-09",
-  "source": "December 9, 2026 (IST): reconciled 202 public external merges, including Lightning AI SDK #270.",
+  "checked_on": "2026-12-10",
+  "source": "December 10, 2026 (IST): reconciled 203 public external merges, including Walmart Concord #1428.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 202,
-  "total": 202,
-  "company_total": 128,
+  "external_merged_total": 203,
+  "total": 203,
+  "company_total": 129,
   "goal": 250,
   "organizations": [
     {
@@ -232,10 +232,11 @@
     {
       "owner": "walmartlabs",
       "company": "Walmart",
-      "count": 2,
+      "count": 3,
       "prs": [
         "https://github.com/walmartlabs/lacinia/pull/478",
-        "https://github.com/walmartlabs/json-to-simple-graphql-schema/pull/50"
+        "https://github.com/walmartlabs/json-to-simple-graphql-schema/pull/50",
+        "https://github.com/walmartlabs/concord/pull/1428"
       ]
     },
     {
@@ -1941,6 +1942,19 @@
       "company": "AMD",
       "id": 6795796580,
       "merge_commit": "e3e0b15e5dc12157aebdb64370ac363bdf7b008f"
+    },
+    {
+      "repo": "walmartlabs/concord",
+      "owner": "walmartlabs",
+      "number": 1428,
+      "url": "https://github.com/walmartlabs/concord/pull/1428",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-10T18:28:31Z",
+      "title": "runtime-v2: initialize out variables to empty list on empty loop",
+      "company": "Walmart",
+      "id": 6177725727,
+      "merge_commit": "28cbeeab1946f134806133f6badcba9d1214796b"
     }
   ],
   "selected_case_studies": [
@@ -4298,9 +4312,22 @@
       "title": "Keep SDK imports and CLI help offline during version checks",
       "id": 6766506387,
       "merge_commit": "4aeb98da7b7f46b2dd379bb9e73977cbca746a8a"
+    },
+    {
+      "repo": "walmartlabs/concord",
+      "owner": "walmartlabs",
+      "number": 1428,
+      "url": "https://github.com/walmartlabs/concord/pull/1428",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-10T18:28:31Z",
+      "title": "runtime-v2: initialize out variables to empty list on empty loop",
+      "company": "Walmart",
+      "id": 6177725727,
+      "merge_commit": "28cbeeab1946f134806133f6badcba9d1214796b"
     }
   ],
-  "organization_owned_merged_total": 174,
+  "organization_owned_merged_total": 175,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4583,7 +4610,7 @@
       "owner": "walmartlabs",
       "type": "Organization",
       "repository": "walmartlabs/json-to-simple-graphql-schema",
-      "count": 2
+      "count": 3
     },
     {
       "owner": "wuisabel-gif",

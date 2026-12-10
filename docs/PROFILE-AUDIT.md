@@ -524,3 +524,9 @@ The [scoreboard](../data/oss-scoreboard.json) now records **201 public external 
 [Lightning AI SDK #270](https://github.com/Lightning-AI/sdk/pull/270) removes the PyPI upgrade check from SDK imports and CLI help/version output. Successful commands still perform the best-effort check. GitHub records `mangeshraut712` as the author and a merge at 23:04:54 IST in commit `4aeb98da7b7f46b2dd379bb9e73977cbca746a8a`. This is Lightning AI's second verified merge in this ledger. This audit verifies the merge, not a release or a fresh upstream test run.
 
 The [scoreboard](../data/oss-scoreboard.json) now records **202 public external merges**, including **128 company-allowlist merges**, **74 wider-ecosystem merges**, and **174 organization-owned merges**, across **48 owners / organizations** and **72 repositories**. **48** remain toward the current 250-merge goal (80.8%).
+
+## December 10, 2026 (IST): Walmart Concord #1428
+
+[Walmart Concord #1428](https://github.com/walmartlabs/concord/pull/1428) initializes declared outputs to empty lists when a runtime-v2 loop has no items. The merged diff adds coverage for empty loops and nested loops with reused output names. GitHub records `mangeshraut712` as the author and a merge at 23:58:31 IST in commit `28cbeeab1946f134806133f6badcba9d1214796b`. This audit verifies the merge, not a release or a fresh upstream test run.
+
+The [scoreboard](../data/oss-scoreboard.json) now records **203 public external merges**, including **129 company-allowlist merges**, **74 wider-ecosystem merges**, and **175 organization-owned merges**, across **48 owners / organizations** and **73 repositories**. **47** remain toward the current 250-merge goal (81.2%).
