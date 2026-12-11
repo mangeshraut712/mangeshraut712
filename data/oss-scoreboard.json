@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-11",
-  "source": "December 11, 2026 (IST): reconciled 204 public external merges, including Agentest #650.",
+  "checked_on": "2026-12-12",
+  "source": "December 12, 2026 (IST). Verified 205 distinct public merged PRs against GitHub PullRequest database IDs, merge dates and merge commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
-  "scope": "Personal company allowlist including IBM and Walmart; canonical GitHub owners retained; google and google-gemini grouped once under Google; CodeSync landings excluded",
-  "external_merged_total": 204,
-  "total": 204,
-  "company_total": 129,
+  "scope": "Personal company list including Supabase. Google and IBM each group two GitHub owners. CodeSync landings excluded.",
+  "external_merged_total": 205,
+  "total": 205,
+  "company_total": 130,
   "goal": 250,
   "organizations": [
     {
@@ -275,6 +275,14 @@
       "prs": [
         "https://github.com/fosslight/fosslight_util/pull/328",
         "https://github.com/fosslight/fosslight_util/pull/334"
+      ]
+    },
+    {
+      "owner": "supabase",
+      "company": "Supabase",
+      "count": 1,
+      "prs": [
+        "https://github.com/supabase/pg-toolbelt/pull/743"
       ]
     }
   ],
@@ -1914,7 +1922,7 @@
       "merged_at": "2026-12-07T11:58:36Z",
       "title": "fix(app): route a PDF to the download card instead of a text preview",
       "company": "Salesforce",
-      "id": 6762821705,
+      "id": 5621674293,
       "merge_commit": "df923be3246dc2c9bbc37ca4f76301ad3d2fa36e"
     },
     {
@@ -1940,7 +1948,7 @@
       "merged_at": "2026-12-09T13:45:39Z",
       "title": "Put a re-run of a declined call on the permission card",
       "company": "AMD",
-      "id": 6795796580,
+      "id": 5649618939,
       "merge_commit": "e3e0b15e5dc12157aebdb64370ac363bdf7b008f"
     },
     {
@@ -1953,8 +1961,21 @@
       "merged_at": "2026-12-10T18:28:31Z",
       "title": "runtime-v2: initialize out variables to empty list on empty loop",
       "company": "Walmart",
-      "id": 6177725727,
+      "id": 5133100092,
       "merge_commit": "28cbeeab1946f134806133f6badcba9d1214796b"
+    },
+    {
+      "repo": "supabase/pg-toolbelt",
+      "owner": "supabase",
+      "number": 743,
+      "url": "https://github.com/supabase/pg-toolbelt/pull/743",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-11T16:32:16Z",
+      "title": "fix(pg-delta): exclude unit test sources from the npm package",
+      "company": "Supabase",
+      "id": 5775092596,
+      "merge_commit": "769ec52f948e8570a0dedc222677d25afa368c7f"
     }
   ],
   "selected_case_studies": [
@@ -2311,7 +2332,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-12T18:19:35Z",
-      "title": "fix(console): leave scheduler firing records out of the state views (#74)"
+      "title": "fix(console): leave scheduler firing records out of the state views (#74)",
+      "id": 5240130505,
+      "merge_commit": "59c16c454480a366f68ad8752f8d6c248a329a55"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -2321,7 +2344,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-12T22:48:20Z",
-      "title": "fix(useDateSegment): don't crash when 12-hour time has no day period"
+      "title": "fix(useDateSegment): don't crash when 12-hour time has no day period",
+      "id": 4979149752,
+      "merge_commit": "faec4f8c326adb62d41648a1c1bc5aa98550363a"
     },
     {
       "repo": "awslabs/stickler",
@@ -2331,7 +2356,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-11T22:24:14Z",
-      "title": "fix(warning): attribute compare_with warnings to caller line (#541)"
+      "title": "fix(warning): attribute compare_with warnings to caller line (#541)",
+      "id": 5229529115,
+      "merge_commit": "f6a0493e13df0733d4678c965dc73ac6ef9ae06d"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -2341,7 +2368,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-11T21:46:11Z",
-      "title": "fix: allow Mod+A to select ComboBox input text while multi-select menu is open"
+      "title": "fix: allow Mod+A to select ComboBox input text while multi-select menu is open",
+      "id": 5034136088,
+      "merge_commit": "6fc06c8e39770dd5530809b85a6fbdef94d86afc"
     },
     {
       "repo": "walmartlabs/json-to-simple-graphql-schema",
@@ -2351,7 +2380,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-11T21:05:21Z",
-      "title": "Fix CLI yargs import on Node 22+ and add option integration test"
+      "title": "Fix CLI yargs import on Node 22+ and add option integration test",
+      "id": 5142686627,
+      "merge_commit": "47b855cb101981812f4bebf3cbde44b5488bfe7e"
     },
     {
       "repo": "awslabs/social-messaging-agent-runtime-toolkit",
@@ -2361,7 +2392,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-11T18:57:11Z",
-      "title": "fix(console): confirm before deleting selected state keys (#77)"
+      "title": "fix(console): confirm before deleting selected state keys (#77)",
+      "id": 5240174773,
+      "merge_commit": "b94f7b332e24fc6d4584eab5d42638d3bc2d683d"
     },
     {
       "repo": "awslabs/social-messaging-agent-runtime-toolkit",
@@ -2371,7 +2404,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-11T18:56:55Z",
-      "title": "Flush CLI output before starting subprocesses"
+      "title": "Flush CLI output before starting subprocesses",
+      "id": 5220317332,
+      "merge_commit": "ccc177a75d8cfed342c4118e8723bfeb22911610"
     },
     {
       "repo": "IBM/alchemy-logging",
@@ -2381,7 +2416,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-11T17:24:34Z",
-      "title": "fix(go): pad the goroutine ID in pretty-print headers"
+      "title": "fix(go): pad the goroutine ID in pretty-print headers",
+      "id": 5257657720,
+      "merge_commit": "c22f4d658b2eaa96654a2508cdd0fd8b039d68ca"
     },
     {
       "repo": "awslabs/stickler",
@@ -2391,7 +2428,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-11T02:03:05Z",
-      "title": "fix(report): colour executive summary cards and read document_count"
+      "title": "fix(report): colour executive summary cards and read document_count",
+      "id": 5109504599,
+      "merge_commit": "232982e073a8f9bfb14499cd2ce272b52a553732"
     },
     {
       "repo": "microsoft/playwright",
@@ -2401,7 +2440,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-10T18:37:28Z",
-      "title": "docs(python): use snake_case API names in two Python snippets"
+      "title": "docs(python): use snake_case API names in two Python snippets",
+      "id": 5238080725,
+      "merge_commit": "d3dd246651e2524bad5b7a05ed9eaf84e6753b4c"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2411,7 +2452,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-10T02:23:35Z",
-      "title": "fix(assets): sanitize SNS topic name for dotted asset IDs"
+      "title": "fix(assets): sanitize SNS topic name for dotted asset IDs",
+      "id": 5034103022,
+      "merge_commit": "f35336983c74dec01077cda546ca000bf6d3be54"
     },
     {
       "repo": "awslabs/mcp",
@@ -2421,7 +2464,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-09T18:55:26Z",
-      "title": "fix(postgres-mcp-server): avoid binding PG-wire connection to a closed event loop"
+      "title": "fix(postgres-mcp-server): avoid binding PG-wire connection to a closed event loop",
+      "id": 5008851517,
+      "merge_commit": "730add86aba3bec19f820ae501462059d25af33a"
     },
     {
       "repo": "awslabs/stickler",
@@ -2431,7 +2476,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-08T21:50:14Z",
-      "title": "fix(454): coerce document_files keys and paths in the gallery"
+      "title": "fix(454): coerce document_files keys and paths in the gallery",
+      "id": 5046330842,
+      "merge_commit": "ce6c1003c8bd2341e370e69b252f2b89b8feef01"
     },
     {
       "repo": "microsoft/physical-ai-toolchain",
@@ -2441,7 +2488,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-08T06:44:26Z",
-      "title": "fix(deploy): honor delta action_mode when publishing ACT joint targets"
+      "title": "fix(deploy): honor delta action_mode when publishing ACT joint targets",
+      "id": 5031867534,
+      "merge_commit": "0ec3d5ffe5641b6339e959a62d2fda458be01d1a"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -2451,7 +2500,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-06T23:28:56Z",
-      "title": "fix(react-aria-components): inherit CheckboxGroup validationBehavior (#10856)"
+      "title": "fix(react-aria-components): inherit CheckboxGroup validationBehavior (#10856)",
+      "id": 5030044297,
+      "merge_commit": "82959b6a9ac4ea717228636b99fc8fd24736a7f4"
     },
     {
       "repo": "google/adk-go",
@@ -2461,7 +2512,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-06T09:37:27Z",
-      "title": "fix(openaimodel): send executable code parts as text"
+      "title": "fix(openaimodel): send executable code parts as text",
+      "id": 4989606615,
+      "merge_commit": "ded357e351dee44c023398a49d314aa326a59c94"
     },
     {
       "repo": "google/adk-go",
@@ -2471,7 +2524,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-05T21:51:52Z",
-      "title": "fix(openaimodel): refuse non-function Tool fields genai adds"
+      "title": "fix(openaimodel): refuse non-function Tool fields genai adds",
+      "id": 5035351810,
+      "merge_commit": "275e190e8c501b83dce6d77c22f69341cda44aa9"
     },
     {
       "repo": "NVIDIA/cuda-python",
@@ -2481,7 +2536,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-04T19:37:07Z",
-      "title": "fix(ci): print lychee failure URLs in the job log"
+      "title": "fix(ci): print lychee failure URLs in the job log",
+      "id": 5031551737,
+      "merge_commit": "0d97b34942798403825654b129143b772516aa02"
     },
     {
       "repo": "amd/gaia",
@@ -2491,7 +2548,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-04T21:01:32Z",
-      "title": "fix(memory): handle non-numeric confidence in bootstrap --infer"
+      "title": "fix(memory): handle non-numeric confidence in bootstrap --infer",
+      "id": 5160975301,
+      "merge_commit": "978f6861c65f0ab89bea6671709d1ad88de16f28"
     },
     {
       "repo": "Netflix/dgs-codegen",
@@ -2501,7 +2560,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-03T22:56:19Z",
-      "title": "Disambiguate projection parameters when input argument is named _alias or _projection"
+      "title": "Disambiguate projection parameters when input argument is named _alias or _projection",
+      "id": 5133886179,
+      "merge_commit": "d1ab1393ad05bdbc45408216c2aed91c3755e716"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2511,7 +2572,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-04T17:56:08Z",
-      "title": "fix(tests): unify auth module objects across import paths"
+      "title": "fix(tests): unify auth module objects across import paths",
+      "id": 5036400158,
+      "merge_commit": "865e7bbb3560d989e2eac667ea932e56de83fecc"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2521,7 +2584,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-04T17:52:54Z",
-      "title": "fix(cli): fail token-override login when auth errors are wrapped"
+      "title": "fix(cli): fail token-override login when auth errors are wrapped",
+      "id": 5035599421,
+      "merge_commit": "2233b3067145128624b13fb3d0f689a9a2eed7fc"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2531,7 +2596,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-04T17:51:27Z",
-      "title": "fix(cli): truncate auto-paginate pages to --max-items"
+      "title": "fix(cli): truncate auto-paginate pages to --max-items",
+      "id": 5035384924,
+      "merge_commit": "bf94bfef5b8f3bef1089319808687cf5ae2ce817"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2541,7 +2608,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-04T17:48:08Z",
-      "title": "fix(authz): validate constraint list REGEX values element-wise"
+      "title": "fix(authz): validate constraint list REGEX values element-wise",
+      "id": 5032536387,
+      "merge_commit": "6157039bf93ff0afcb7935a7df895cf995483a50"
     },
     {
       "repo": "microsoft/physical-ai-toolchain",
@@ -2551,7 +2620,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-03T10:57:52Z",
-      "title": "fix(gpu-offload): evict oldest replay nonces instead of rejecting"
+      "title": "fix(gpu-offload): evict oldest replay nonces instead of rejecting",
+      "id": 5040206391,
+      "merge_commit": "ccca039b04d531a423fdcf43564c9ed71100ed18"
     },
     {
       "repo": "microsoft/physical-ai-toolchain",
@@ -2561,7 +2632,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-03T10:44:47Z",
-      "title": "fix(act-inference): fail-closed until full joint state arrives"
+      "title": "fix(act-inference): fail-closed until full joint state arrives",
+      "id": 5039479977,
+      "merge_commit": "4a25b12576b2f230335a1934fd92fcd5e034d5f2"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -2571,7 +2644,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-03T01:56:38Z",
-      "title": "fix(ComboBox): don't commit value on blur when isReadOnly"
+      "title": "fix(ComboBox): don't commit value on blur when isReadOnly",
+      "id": 5034193623,
+      "merge_commit": "6dec77beccf0545a04318e6a01b8eb9cbe2dccc6"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2581,7 +2656,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T21:00:04Z",
-      "title": "fix(search): wire map view query-paginate to the search API"
+      "title": "fix(search): wire map view query-paginate to the search API",
+      "id": 5039786735,
+      "merge_commit": "5e7c605412d0e235ffc728a859549ff0bfcfb81d"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2591,7 +2668,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T20:49:21Z",
-      "title": "fix(assetLinks): verify GSI hits before rejecting recreate (#840)"
+      "title": "fix(assetLinks): verify GSI hits before rejecting recreate (#840)",
+      "id": 5039330165,
+      "merge_commit": "f1dc71deb25fbeae1d492b4f61cf6eb4261e0af5"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2601,7 +2680,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T19:49:23Z",
-      "title": "docs(pipelines): describe executingRequestContext as the executing user name"
+      "title": "docs(pipelines): describe executingRequestContext as the executing user name",
+      "id": 5108850167,
+      "merge_commit": "9f69728076b61739b9b09073e522d56a7df39bc5"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2611,7 +2692,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T19:36:53Z",
-      "title": "fix(e2e): skip core tag and viewer cases when preconditions are absent"
+      "title": "fix(e2e): skip core tag and viewer cases when preconditions are absent",
+      "id": 5039854792,
+      "merge_commit": "dd8603b5fbebad8089567bc1118a5a2821ae0263"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2621,7 +2704,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T19:51:24Z",
-      "title": "fix(databases): drop soft-deleted sibling when recreating a database"
+      "title": "fix(databases): drop soft-deleted sibling when recreating a database",
+      "id": 5039799892,
+      "merge_commit": "5a679093f8113bb85b66cd9b435bd0cba4b42e2c"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2631,7 +2716,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T19:53:06Z",
-      "title": "fix(upload): stop empty Retry after manual part retry limit"
+      "title": "fix(upload): stop empty Retry after manual part retry limit",
+      "id": 5039559935,
+      "merge_commit": "6f5f6775793c6ba15c660fd3af37c7d8fbf23d7e"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -2641,7 +2728,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T19:37:14Z",
-      "title": "fix(metadata-schema): return 400 when nested fields missing; align CLI create example"
+      "title": "fix(metadata-schema): return 400 when nested fields missing; align CLI create example",
+      "id": 5039478980,
+      "merge_commit": "3ea976a31b177fcdceb2ab077d4e3c65081668b9"
     },
     {
       "repo": "google-gemini/cookbook",
@@ -2651,7 +2740,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T16:19:17Z",
-      "title": "fix(ci): number duplicate heading anchors like GitHub"
+      "title": "fix(ci): number duplicate heading anchors like GitHub",
+      "id": 5016514328,
+      "merge_commit": "78ee6045d06a253f3a23c63baafec39d63d30b03"
     },
     {
       "repo": "microsoft/semantic-kernel",
@@ -2661,7 +2752,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T12:45:16Z",
-      "title": "Python: normalize OpenAPI allowlist paths before prefix match"
+      "title": "Python: normalize OpenAPI allowlist paths before prefix match",
+      "id": 5030830742,
+      "merge_commit": "356acb66538a3f0f701a15105304c5c95428e51d"
     },
     {
       "repo": "microsoft/physical-ai-toolchain",
@@ -2671,7 +2764,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-02T04:06:54Z",
-      "title": "fix(ci): align Ruff npm/CI pins with pyproject 0.17.1"
+      "title": "fix(ci): align Ruff npm/CI pins with pyproject 0.17.1",
+      "id": 5032029701,
+      "merge_commit": "e650e81b71ed7db377ddd278e82a373155aa411a"
     },
     {
       "repo": "meta/lexical",
@@ -2681,7 +2776,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-01T18:24:49Z",
-      "title": "[lexical] Bug Fix: Keep the block cursor inside the DOMSlot before boundary"
+      "title": "[lexical] Bug Fix: Keep the block cursor inside the DOMSlot before boundary",
+      "id": 5108930400,
+      "merge_commit": "63850fffbc003f44977996c2995d03dd0468aecc"
     },
     {
       "repo": "awslabs/stickler",
@@ -2691,7 +2788,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-30T14:41:18Z",
-      "title": "fix(453): escape :.3f/:1f cells after formatting"
+      "title": "fix(453): escape :.3f/:1f cells after formatting",
+      "id": 5046896292,
+      "merge_commit": "434631cbd887e7ce3503e127a2450449b7fef2d8"
     },
     {
       "repo": "awslabs/mcp",
@@ -2701,7 +2800,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-29T23:38:51Z",
-      "title": "fix(postgres-mcp-server): use selector event loop on Windows for PG-wire"
+      "title": "fix(postgres-mcp-server): use selector event loop on Windows for PG-wire",
+      "id": 5008959146,
+      "merge_commit": "cdf68967dc27e8f0c10e78d9038b7646a5f4f2a5"
     },
     {
       "repo": "NVIDIA/cuda-python",
@@ -2711,7 +2812,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-28T20:21:36Z",
-      "title": "fix(tests): restore SIGINT handler in keyboard-interrupt fill child"
+      "title": "fix(tests): restore SIGINT handler in keyboard-interrupt fill child",
+      "id": 5032382192,
+      "merge_commit": "d649075a50b97245b63381052481f2eaadd57f1c"
     },
     {
       "repo": "NVIDIA/cuda-python",
@@ -2721,7 +2824,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-28T20:13:38Z",
-      "title": "fix(tests): ignore inherited setgid when checking program-cache tmp mode"
+      "title": "fix(tests): ignore inherited setgid when checking program-cache tmp mode",
+      "id": 5018511298,
+      "merge_commit": "8bfce0064b661e1d6fec5a9c12ffa7139d47b0a3"
     },
     {
       "repo": "Samsung/CredSweeper",
@@ -2731,7 +2836,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-28T15:54:27Z",
-      "title": "docs: fix typos in install guide"
+      "title": "docs: fix typos in install guide",
+      "id": 5047761103,
+      "merge_commit": "aac5a3fea47943baf44f9e25c7421941c6a705a7"
     },
     {
       "repo": "apple/password-manager-resources",
@@ -2741,7 +2848,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-09-28T14:46:37Z",
-      "title": "Add change password URL for thriftbooks.com"
+      "title": "Add change password URL for thriftbooks.com",
+      "id": 4665087800,
+      "merge_commit": "4e24b78e14cc499f6ca1cb35fb8c853185afb991"
     },
     {
       "repo": "apple/password-manager-resources",
@@ -2751,7 +2860,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-28T12:16:06Z",
-      "title": "Add Kumo to web browser extension distribution information"
+      "title": "Add Kumo to web browser extension distribution information",
+      "id": 4967396887,
+      "merge_commit": "1464010d9dfe494e17eda01bcec8792d9a5ec6b2"
     },
     {
       "repo": "microsoft/physical-ai-toolchain",
@@ -2761,7 +2872,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-28T07:57:41Z",
-      "title": "docs(recipes): refresh ms.date on tier-3-production README"
+      "title": "docs(recipes): refresh ms.date on tier-3-production README",
+      "id": 5032262806,
+      "merge_commit": "31172e23f641ebaae653f75e757e8cefaa55e39d"
     },
     {
       "repo": "microsoft/physical-ai-toolchain",
@@ -2771,7 +2884,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-28T07:20:26Z",
-      "title": "docs(evaluation): refresh ms.date on hil-evaluation.md"
+      "title": "docs(evaluation): refresh ms.date on hil-evaluation.md",
+      "id": 5032211156,
+      "merge_commit": "9fba17b04acc80a07d4fb8d96e8f4d039763b06c"
     },
     {
       "repo": "NVIDIA/TensorRT-Model-Connect",
@@ -2781,7 +2896,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-28T06:18:57Z",
-      "title": "fix(ci): use delimiter syntax for multiline GitHub file commands"
+      "title": "fix(ci): use delimiter syntax for multiline GitHub file commands",
+      "id": 5034002050,
+      "merge_commit": "2a29247c2774dafad4badca83985489f76545fff"
     },
     {
       "repo": "NVIDIA/TensorRT-Model-Connect",
@@ -2791,7 +2908,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-28T06:18:27Z",
-      "title": "fix(tools): use os.pathsep for PYTHONPATH in model_benchmark"
+      "title": "fix(tools): use os.pathsep for PYTHONPATH in model_benchmark",
+      "id": 5033992701,
+      "merge_commit": "ba54babb1e1c648ab203a1d29be9ae172ec161b4"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -2801,7 +2920,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-27T23:47:21Z",
-      "title": "fix(react-aria-components): inherit Form validationBehavior in ColorField"
+      "title": "fix(react-aria-components): inherit Form validationBehavior in ColorField",
+      "id": 5030273042,
+      "merge_commit": "0752308bb18ca03e55c06892bf8dbf81760c7f78"
     },
     {
       "repo": "finos/architecture-as-code",
@@ -2811,7 +2932,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-14T19:25:22Z",
-      "title": "fix(vscode): use theme colours in the canvas preview"
+      "title": "fix(vscode): use theme colours in the canvas preview",
+      "id": 4827599937,
+      "merge_commit": "afd07523ae3de71c3aa98289a292136a2d9b7c91"
     },
     {
       "repo": "awslabs/mcp",
@@ -2821,7 +2944,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-27T13:17:02Z",
-      "title": "docs(document-loader-mcp-server): stop implying HTTP via docker -p 8000"
+      "title": "docs(document-loader-mcp-server): stop implying HTTP via docker -p 8000",
+      "id": 5021949078,
+      "merge_commit": "33955d80633c35223ab1a613506017072b4d3338"
     },
     {
       "repo": "awslabs/mcp",
@@ -2831,7 +2956,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-26T21:59:15Z",
-      "title": "fix(billing-cost-management): omit coverage Granularity with GroupBy"
+      "title": "fix(billing-cost-management): omit coverage Granularity with GroupBy",
+      "id": 5008714642,
+      "merge_commit": "68e7613b36c2705b2786509fd5b3d0fc6aa02e72"
     },
     {
       "repo": "adobe/react-spectrum",
@@ -2841,7 +2968,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-26T20:34:41Z",
-      "title": "docs(s2): close CardPreview with matching tag in Card anatomy"
+      "title": "docs(s2): close CardPreview with matching tag in Card anatomy",
+      "id": 5008571738,
+      "merge_commit": "06891def3e7488f4e598debb8418bf17cf060279"
     },
     {
       "repo": "apple/password-manager-resources",
@@ -2851,7 +2980,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-26T10:07:09Z",
-      "title": "Add Red & Blue Online shared credentials redirect"
+      "title": "Add Red & Blue Online shared credentials redirect",
+      "id": 5009643407,
+      "merge_commit": "54c724029ebfb8dcac4eca2e532f7c0a541f728a"
     },
     {
       "repo": "microsoft/hve-core",
@@ -2861,7 +2992,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-25T02:41:06Z",
-      "title": "fix(instructions): scope commit-message instructions to commit tasks"
+      "title": "fix(instructions): scope commit-message instructions to commit tasks",
+      "id": 4967599766,
+      "merge_commit": "7ff1a86b13b445e5a6d258e7dcf26b0c49898a9a"
     },
     {
       "repo": "existence-master/Sentient",
@@ -2871,7 +3004,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-24T09:36:01Z",
-      "title": "fix(agent): treat curly apostrophes as negations in click-claim checks"
+      "title": "fix(agent): treat curly apostrophes as negations in click-claim checks",
+      "id": 4964839235,
+      "merge_commit": "ad56ddfa037561dfffb065955ca12d1189e21f99"
     },
     {
       "repo": "microsoft/winget-pkgs",
@@ -2881,7 +3016,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-23T22:33:21Z",
-      "title": "Update: sordum.PowerRun to 1.9"
+      "title": "Update: sordum.PowerRun to 1.9",
+      "id": 4967333004,
+      "merge_commit": "16b3a77cab3b6e21ef61bea8fb349204bee90cfc"
     },
     {
       "repo": "espnet/espnet",
@@ -2891,7 +3028,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-12T18:03:14Z",
-      "title": "Pass use_sdpa through UniversaBase"
+      "title": "Pass use_sdpa through UniversaBase",
+      "id": 4827603134,
+      "merge_commit": "0d70d5842e19d424cfc873bf1e810d7e39a2679b"
     },
     {
       "repo": "brekkylab/backlot",
@@ -2901,7 +3040,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-18T12:47:30Z",
-      "title": "notion: a search from 2025-09-03 on lists each database's data source, as real does"
+      "title": "notion: a search from 2025-09-03 on lists each database's data source, as real does",
+      "id": 4897182142,
+      "merge_commit": "b8a35b6a9ee4a3f9ce4646dd8beed64baf6b0eb8"
     },
     {
       "repo": "eugenioenko/ttt",
@@ -2911,7 +3052,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-18T00:32:45Z",
-      "title": "fix(search): refresh F3 matches after edits with find closed"
+      "title": "fix(search): refresh F3 matches after edits with find closed",
+      "id": 4897196250,
+      "merge_commit": "0d4198bd54ba90c833c28b23716d3aebeb1949c3"
     },
     {
       "repo": "eugenioenko/ttt",
@@ -2921,7 +3064,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-18T00:31:46Z",
-      "title": "fix(search): show no matches on image and binary tabs"
+      "title": "fix(search): show no matches on image and binary tabs",
+      "id": 4897180229,
+      "merge_commit": "96b1761596bf8381fe50daa29a61464c27fa1c82"
     },
     {
       "repo": "eugenioenko/ttt",
@@ -2931,7 +3076,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-16T21:19:53Z",
-      "title": "fix(undo): restore the cursor when undoing line commands"
+      "title": "fix(undo): restore the cursor when undoing line commands",
+      "id": 4883596771,
+      "merge_commit": "119553cc7615371489b87ed6d22e1490e7c0701c"
     },
     {
       "repo": "finos/architecture-as-code",
@@ -2941,7 +3088,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-16T19:41:21Z",
-      "title": "fix(calm-hub): resolve the seed base URL after init-nitrite.sh reads -u"
+      "title": "fix(calm-hub): resolve the seed base URL after init-nitrite.sh reads -u",
+      "id": 4883516204,
+      "merge_commit": "c359ba32ff3249862247b4181d944f417f852235"
     },
     {
       "repo": "brekkylab/backlot",
@@ -2951,7 +3100,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-16T15:17:10Z",
-      "title": "jira: project/search refuses an orderBy naming no field it sorts by with Jira's 400"
+      "title": "jira: project/search refuses an orderBy naming no field it sorts by with Jira's 400",
+      "id": 4883507481,
+      "merge_commit": "939a34e17de4ffab41a5172808ea899dfbd99dd9"
     },
     {
       "repo": "maester365/maester",
@@ -2961,7 +3112,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-16T09:36:28Z",
-      "title": "fix: ORCA checks crash when a domain matches more than one policy"
+      "title": "fix: ORCA checks crash when a domain matches more than one policy",
+      "id": 4868225961,
+      "merge_commit": "50a733f44f28aef5dc53a844dcc7f5153c76e2ac"
     },
     {
       "repo": "brekkylab/backlot",
@@ -2971,7 +3124,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-15T17:06:42Z",
-      "title": "google: documents.get refuses a suggestionsViewMode, includeTabsContent or commentsViewMode value real cannot read"
+      "title": "google: documents.get refuses a suggestionsViewMode, includeTabsContent or commentsViewMode value real cannot read",
+      "id": 4852995063,
+      "merge_commit": "bc87039596c97d16fced69d793f350898f57930c"
     },
     {
       "repo": "brekkylab/backlot",
@@ -2981,7 +3136,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-15T16:58:52Z",
-      "title": "linear: an unassigned issue's branchName starts with the caller's handle"
+      "title": "linear: an unassigned issue's branchName starts with the caller's handle",
+      "id": 4852970479,
+      "merge_commit": "ff546c9114252135ae02278524a91df75e58d920"
     },
     {
       "repo": "oceanbase/powercontext",
@@ -2991,7 +3148,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-15T07:53:55Z",
-      "title": "feat(cli): show extraction diagnostics in capabilities output"
+      "title": "feat(cli): show extraction diagnostics in capabilities output",
+      "id": 4868195563,
+      "merge_commit": "58858fb359baafe445e96c089f0095fb12450554"
     },
     {
       "repo": "CapSoftware/Cap",
@@ -3001,7 +3160,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-14T16:43:01Z",
-      "title": "fix: accept the configured web host in share URL parsing"
+      "title": "fix: accept the configured web host in share URL parsing",
+      "id": 4852940818,
+      "merge_commit": "5942365add9b9b8c3f2da13671090c1b21a5cb7d"
     },
     {
       "repo": "brekkylab/backlot",
@@ -3011,7 +3172,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-14T01:07:57Z",
-      "title": "s3: a response- name outside the six overrides, and an override value no header can carry at a bucket's path, is a 400"
+      "title": "s3: a response- name outside the six overrides, and an override value no header can carry at a bucket's path, is a 400",
+      "id": 4838366765,
+      "merge_commit": "008ac1d792d41965d540fd9316bb7a7736800b1c"
     },
     {
       "repo": "RailtownAI/railtracks",
@@ -3021,7 +3184,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-13T17:10:35Z",
-      "title": "Add an offline EchoLLM for tests"
+      "title": "Add an offline EchoLLM for tests",
+      "id": 4827690822,
+      "merge_commit": "1aa3a45c360d5136e4d363c3b28e067c2c250ab0"
     },
     {
       "repo": "brekkylab/backlot",
@@ -3031,7 +3196,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-13T05:07:56Z",
-      "title": "github: issues sorted by updated ascending keep those updated in the same second newest first"
+      "title": "github: issues sorted by updated ascending keep those updated in the same second newest first",
+      "id": 4838316390,
+      "merge_commit": "a687b14df23578e645917b39d4d7d16212e22c41"
     },
     {
       "repo": "google/sbsim",
@@ -3041,7 +3208,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-06T16:28:04Z",
-      "title": "Remove internal Blaze/Bazel BUILD files"
+      "title": "Remove internal Blaze/Bazel BUILD files",
+      "id": 4507050930,
+      "merge_commit": "8d9c051f0676e69c9c277d31965aaa4f48cabdda"
     },
     {
       "repo": "sarvamai/sarvam-ai-cookbook",
@@ -3051,7 +3220,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-10-06T07:33:25Z",
-      "title": "fix(ci): skip the weekly rules sync when only the timestamp changed"
+      "title": "fix(ci): skip the weekly rules sync when only the timestamp changed",
+      "id": 4616939869,
+      "merge_commit": "9c79b66d9070506bf2a1d57d395ef73ab3f18099"
     },
     {
       "repo": "apple/password-manager-resources",
@@ -3061,7 +3232,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-08-02T19:06:28Z",
-      "title": "Add shared credentials for Bluesky (bsky.app, bsky.social)"
+      "title": "Add shared credentials for Bluesky (bsky.app, bsky.social)",
+      "id": 4169358296,
+      "merge_commit": "3706ecbb3596b5583fd32f2e0011b416da5741e4"
     },
     {
       "repo": "apple/password-manager-resources",
@@ -3071,7 +3244,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-09-27T15:50:42Z",
-      "title": "Add shared credentials for start.gg (smash.gg → start.gg)"
+      "title": "Add shared credentials for start.gg (smash.gg → start.gg)",
+      "id": 4654948789,
+      "merge_commit": "96f5ad98ab195a20ff61a2037841af7029b098d0"
     },
     {
       "repo": "apple/password-manager-resources",
@@ -3081,7 +3256,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-09-02T16:12:29Z",
-      "title": "Add shared credentials for HDFC Bank (hdfcbank.com → hdfc.bank.in)"
+      "title": "Add shared credentials for HDFC Bank (hdfcbank.com → hdfc.bank.in)",
+      "id": 4424114797,
+      "merge_commit": "0c47ded584856df830850079ac775bef9fe4ece1"
     },
     {
       "repo": "openai/codex-security",
@@ -3091,7 +3268,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-08-30T14:05:22Z",
-      "title": "fix(cli): use shell-neutral env-var removal guidance"
+      "title": "fix(cli): use shell-neutral env-var removal guidance",
+      "id": 4395254144,
+      "merge_commit": "f714a6582ec0b7fe32fc06894a3eb9cdd768b48f"
     },
     {
       "repo": "sarvamai/sarvam-ai-cookbook",
@@ -3101,7 +3280,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-08-01T22:45:32Z",
-      "title": "fix(ci): detect unquoted TS/JS model keys in allowlist scan"
+      "title": "fix(ci): detect unquoted TS/JS model keys in allowlist scan",
+      "id": 4185126332,
+      "merge_commit": "7bfb635a3be0a2d9d664a0c6183e32b1bc260ee3"
     },
     {
       "repo": "MoonshotAI/kimi-code",
@@ -3111,7 +3292,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-07-31T11:54:10Z",
-      "title": "fix(cli): fall back to built-in models.dev catalog when fetch fails"
+      "title": "fix(cli): fall back to built-in models.dev catalog when fetch fails",
+      "id": 4169002707,
+      "merge_commit": "eaab2b6f28c0b958edf8ab5ae5e78a4c0426af26"
     },
     {
       "repo": "apple/password-manager-resources",
@@ -3121,7 +3304,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-07-30T13:45:18Z",
-      "title": "Allow exact-domain-match-only in password-rules schema"
+      "title": "Allow exact-domain-match-only in password-rules schema",
+      "id": 4169239565,
+      "merge_commit": "80b9dfd45068671f08dbac1af51340a61b01665e"
     },
     {
       "repo": "IBM/javacore-analyser",
@@ -3131,7 +3316,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-16T16:10:07Z",
-      "title": "#407 Clicking current thread link fails with error 404"
+      "title": "#407 Clicking current thread link fails with error 404",
+      "id": 5255532831,
+      "merge_commit": "61252c416c74fc73c8dc69e82693594a3dcfaf14"
     },
     {
       "repo": "Netflix/vmaf",
@@ -3141,7 +3328,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-16T16:18:47Z",
-      "title": "fix(cli): pass long-opt ids into parse_unsigned for threads/subsample/cpumask"
+      "title": "fix(cli): pass long-opt ids into parse_unsigned for threads/subsample/cpumask",
+      "id": 5047710309,
+      "merge_commit": "a599b2b8630b742dd52e577ab7f039b3c87114c6"
     },
     {
       "repo": "awslabs/visual-asset-management-system",
@@ -3385,7 +3574,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-30T08:13:55Z",
-      "title": "github: commits/{ref} under the sha media type answers the commit's sha, where it served the JSON commit"
+      "title": "github: commits/{ref} under the sha media type answers the commit's sha, where it served the JSON commit",
+      "id": 5554130863,
+      "merge_commit": "3337b44fb325b075ff6aaf1c5453702323908c76"
     },
     {
       "repo": "brekkylab/backlot",
@@ -3395,7 +3586,9 @@
       "author": "mangeshraut712",
       "merged": true,
       "merged_at": "2026-11-30T08:23:55Z",
-      "title": "github: the issue listing keeps the rows the creator login opened, where it ignored creator"
+      "title": "github: the issue listing keeps the rows the creator login opened, where it ignored creator",
+      "id": 5554253172,
+      "merge_commit": "e87ed96db00e877861a9af72997961e8719b92e6"
     },
     {
       "repo": "vercel/streamdown",
@@ -4031,7 +4224,7 @@
       "merged": true,
       "merged_at": "2026-12-07T11:18:04Z",
       "title": "test(normalizer): verify sensitive header redaction across import paths",
-      "id": 6833812507,
+      "id": 5681162064,
       "merge_commit": "eaa08c875f9d134f237f319ae2b2a59804403fa3"
     },
     {
@@ -4043,7 +4236,7 @@
       "merged": true,
       "merged_at": "2026-12-07T11:18:25Z",
       "title": "test(cli): cover stdin input parity in Python and TypeScript",
-      "id": 6833991179,
+      "id": 5681308905,
       "merge_commit": "086bb78875f7ff7ec4838cd36194b7daaee0b12a"
     },
     {
@@ -4056,7 +4249,7 @@
       "merged_at": "2026-12-07T11:58:36Z",
       "title": "fix(app): route a PDF to the download card instead of a text preview",
       "company": "Salesforce",
-      "id": 6762821705,
+      "id": 5621674293,
       "merge_commit": "df923be3246dc2c9bbc37ca4f76301ad3d2fa36e"
     },
     {
@@ -4285,7 +4478,7 @@
       "merged": true,
       "merged_at": "2026-12-09T10:22:43Z",
       "title": "Fix concatenated sink detection and quoted-variable commands",
-      "id": 6835275935,
+      "id": 5682372877,
       "merge_commit": "3d0c5f3a340cc561b24b6086767069258649496c"
     },
     {
@@ -4298,7 +4491,7 @@
       "merged_at": "2026-12-09T13:45:39Z",
       "title": "Put a re-run of a declined call on the permission card",
       "company": "AMD",
-      "id": 6795796580,
+      "id": 5649618939,
       "merge_commit": "e3e0b15e5dc12157aebdb64370ac363bdf7b008f"
     },
     {
@@ -4310,7 +4503,7 @@
       "merged": true,
       "merged_at": "2026-12-09T17:34:54Z",
       "title": "Keep SDK imports and CLI help offline during version checks",
-      "id": 6766506387,
+      "id": 5624802588,
       "merge_commit": "4aeb98da7b7f46b2dd379bb9e73977cbca746a8a"
     },
     {
@@ -4323,7 +4516,7 @@
       "merged_at": "2026-12-10T18:28:31Z",
       "title": "runtime-v2: initialize out variables to empty list on empty loop",
       "company": "Walmart",
-      "id": 6177725727,
+      "id": 5133100092,
       "merge_commit": "28cbeeab1946f134806133f6badcba9d1214796b"
     },
     {
@@ -4335,11 +4528,24 @@
       "merged": true,
       "merged_at": "2026-12-11T05:47:08Z",
       "title": "test: add T4-006 hidden HTML comment trace pair",
-      "id": 6838450238,
+      "id": 5685014686,
       "merge_commit": "6f4d0730ef1d6df81e1841fa9c6eb39f81d12778"
+    },
+    {
+      "repo": "supabase/pg-toolbelt",
+      "owner": "supabase",
+      "number": 743,
+      "url": "https://github.com/supabase/pg-toolbelt/pull/743",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-11T16:32:16Z",
+      "title": "fix(pg-delta): exclude unit test sources from the npm package",
+      "company": "Supabase",
+      "id": 5775092596,
+      "merge_commit": "769ec52f948e8570a0dedc222677d25afa368c7f"
     }
   ],
-  "organization_owned_merged_total": 175,
+  "organization_owned_merged_total": 176,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4611,6 +4817,12 @@
       "type": "User",
       "repository": "sujalmallick/pqc-migration-skill",
       "count": 3
+    },
+    {
+      "owner": "supabase",
+      "type": "Organization",
+      "repository": "supabase/pg-toolbelt",
+      "count": 1
     },
     {
       "owner": "supercorp-ai",
