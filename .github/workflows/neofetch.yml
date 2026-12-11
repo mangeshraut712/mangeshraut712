@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "scripts/update_neofetch.py"
+      - "scripts/sync_oss.py"
       - ".github/workflows/neofetch.yml"
       - "requirements.txt"
 
@@ -36,23 +37,28 @@ jobs:
       - name: Check snapshot accuracy regressions
         run: python -m unittest discover -s tests -v
 
-      - name: Refresh banner stats
+      - name: Refresh GitHub stats and verified upstream merges
         env:
           # Prefer a PAT with read:user if private contributions should be counted.
           ACCESS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USER_NAME: mangeshraut712
-        run: python scripts/update_neofetch.py
+        run: |
+          python scripts/update_neofetch.py
+          python scripts/sync_oss.py
+          python -m unittest discover -s tests -v
+          git diff --check
 
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/oss-scoreboard.json
           git add banner-dark.svg banner-light.svg trajectory-dark.svg trajectory-light.svg metrics-dark.svg metrics-light.svg README.md data/github-snapshot.json data/whoburnedmore-snapshot.json
           if git diff --staged --quiet; then
             echo "No neofetch changes"
             exit 0
           fi
-          git commit -m "Update profile banner stats - [Skip GitHub Action]"
+          git commit -m "Sync profile statistics and verified upstream merges"
           # Preserve concurrent edits. Stop for review if changes conflict.
           git pull --rebase origin main
           git push origin HEAD:main

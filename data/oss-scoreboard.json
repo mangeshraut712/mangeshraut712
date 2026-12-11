@@ -1,6 +1,6 @@
 {
   "checked_on": "2026-12-12",
-  "source": "December 12, 2026 (IST). Verified 205 distinct public merged PRs against GitHub PullRequest database IDs, merge dates and merge commits.",
+  "source": "GitHub GraphQL user.pullRequests, verified by PR ID, author, public base, merge time and commit.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company list including Supabase. Google and IBM each group two GitHub owners. CodeSync landings excluded.",
   "external_merged_total": 205,
@@ -4563,13 +4563,13 @@
     {
       "owner": "apple",
       "type": "Organization",
-      "repository": "apple/password-manager-resources",
+      "repository": "apple/pkl-intellij",
       "count": 8
     },
     {
       "owner": "awslabs",
       "type": "Organization",
-      "repository": "awslabs/mcp",
+      "repository": "awslabs/visual-asset-management-system",
       "count": 56
     },
     {
@@ -4593,7 +4593,7 @@
     {
       "owner": "Comcast",
       "type": "Organization",
-      "repository": "Comcast/xCOMPASS",
+      "repository": "Comcast/fishymetrics",
       "count": 2
     },
     {
@@ -4659,7 +4659,7 @@
     {
       "owner": "google",
       "type": "Organization",
-      "repository": "google/sbsim",
+      "repository": "google/adk-go",
       "count": 3
     },
     {
@@ -4713,13 +4713,13 @@
     {
       "owner": "metraflaxtech-png",
       "type": "User",
-      "repository": "metraflaxtech-png/mcp-server-docs-search",
+      "repository": "metraflaxtech-png/prompttest",
       "count": 9
     },
     {
       "owner": "microsoft",
       "type": "Organization",
-      "repository": "microsoft/winget-pkgs",
+      "repository": "microsoft/SandDance",
       "count": 15
     },
     {
@@ -4737,7 +4737,7 @@
     {
       "owner": "NVIDIA",
       "type": "Organization",
-      "repository": "NVIDIA/TensorRT-Model-Connect",
+      "repository": "NVIDIA/cuda-python",
       "count": 5
     },
     {
@@ -4773,7 +4773,7 @@
     {
       "owner": "salesforce",
       "type": "Organization",
-      "repository": "salesforce/agentscript",
+      "repository": "salesforce/zana",
       "count": 5
     },
     {
@@ -4839,7 +4839,7 @@
     {
       "owner": "walmartlabs",
       "type": "Organization",
-      "repository": "walmartlabs/json-to-simple-graphql-schema",
+      "repository": "walmartlabs/lacinia",
       "count": 3
     },
     {

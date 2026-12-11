@@ -30,6 +30,7 @@ I’m open to software engineering roles in Pune or Philadelphia and to remote w
 
 ### Open-source contributions
 
+<!-- merges:start -->
 **205 merged pull requests across 75 upstream repositories** as of December 12, 2026 (IST). Of these, **176** landed in repositories owned by **39 GitHub organizations**. The other 29 landed in public repositories maintained by individual accounts.
 
 | Recent merge | What changed |
@@ -39,20 +40,31 @@ I’m open to software engineering roles in Pune or Philadelphia and to remote w
 | [Walmart · Concord #1428](https://github.com/walmartlabs/concord/pull/1428) | Initialized output variables to an empty list when a loop has no iterations. |
 | [Lightning AI · SDK #270](https://github.com/Lightning-AI/sdk/pull/270) | Kept SDK imports and CLI help usable offline during version checks. |
 | [AMD · GAIA #9882](https://github.com/amd/gaia/pull/9882) | Returned a previously declined tool call to the permission card when the user asked to run it again. |
+<!-- merges:end -->
 
 [Merge evidence and scope](data/oss-scoreboard.json) · [Open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests)
 
 <details>
 <summary><b>Contribution breakdown by month and organization</b></summary>
 
-My goal is 250 public upstream merges. Progress is **205 / 250 (82.0%)**. The scoreboard excludes my own repositories and the owners listed in its scope. The company list groups contributions by project affiliation, independently of GitHub account type.
+The scoreboard excludes my own repositories and the owners listed in its scope. Company groups reflect project affiliation, independently of GitHub account type.
 
-| 2026 · IST | July | August | September | October | November | December to date |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Merged PRs | 2 | 3 | 3 | 36 | 76 | 85 |
+<!-- progress:start -->
+My goal is 250 public upstream merges. Progress is **205 / 250 (82.0%)**.
+
+| Month (IST) | Merged PRs |
+| --- | ---: |
+| 2026-12 | 85 |
+| 2026-11 | 76 |
+| 2026-10 | 36 |
+| 2026-09 | 3 |
+| 2026-08 | 3 |
+| 2026-07 | 2 |
+<!-- progress:end -->
 
 #### By company group and open-source organization
 
+<!-- owners:start -->
 | Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
 | :--- | :--- | ---: | :---: | :--- |
 | [Amazon/AWS](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207) | `awslabs` | 56 | Target Company | MCP, Stickler, Social Messaging Agent Runtime Toolkit & Visual Asset Management System |
@@ -104,6 +116,7 @@ My goal is 250 public upstream merges. Progress is **205 / 250 (82.0%)**. The sc
 | [Loophalt](https://github.com/loophalt/loophalt/pull/733) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
 | [Agentest](https://github.com/srpadmanabhuni/agentest/pull/650) | `srpadmanabhuni` | 1 | External OSS | Regression fixture |
 | **Total** | **50 owners** | **205** | **130 target · 75 other** | **75 repositories** |
+<!-- owners:end -->
 
 </details>
 
@@ -285,7 +298,9 @@ Figures from the [repository's GitHub snapshot](data/github-snapshot.json), coll
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
-The December 12 (IST) snapshot covers **195 public repositories**, including [47 original projects](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) and [148 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories).
+<!-- inventory:start -->
+**195 public repositories** · [47 original projects](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [148 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
+<!-- inventory:end -->
 
 ### Writing
 
