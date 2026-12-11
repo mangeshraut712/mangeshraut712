@@ -32,6 +32,7 @@ I’m Mangesh Raut, a software engineer. I turn bugs people can describe into te
 
 | Project | What you can try |
 | --- | --- |
+| [Mangesh’s Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide#readme) | Reproduce a bug, write a regression test, and work through PR feedback. [Version 0.1.9](https://github.com/mangeshraut712/mangeshs-merge-guide/releases/tag/v0.1.9) flags blocked PRs and shows which unresolved threads are outdated. [Install from npm](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/v0.1.9/docs/installer.md). |
 | [Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) | Generate a private HTML/JSON report from local Codex sessions, without model calls in local-only mode. [Test evidence](https://github.com/mangeshraut712/codex-insights/pull/23). |
 | [Actions Nurse](https://github.com/mangeshraut712/actions-nurse#readme) | Run a no-key replay of a historical CI annotation and a synthetic TypeScript failure. [Replay instructions](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) · [Open Agent Hackathon submission notes](https://github.com/mangeshraut712/actions-nurse/blob/main/docs/OPEN-AGENT-SUBMISSION.md). |
 | [Document Scanner](https://github.com/mangeshraut712/document-scanner-cv#readme) | Straighten a photographed document in a browser or run the Python scanner locally. |
