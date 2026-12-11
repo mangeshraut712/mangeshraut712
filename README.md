@@ -284,7 +284,7 @@ The links below point to project manifests and dependency declarations.
   </picture>
 </p>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-11 21:46 UTC**:
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-11 21:53 UTC**:
 
 | Activity | Count |
 | --- | ---: |
