@@ -3,8 +3,8 @@
   "source": "GitHub GraphQL user.pullRequests, verified by PR ID, author, public base, merge time and commit.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal company list including Supabase. Google and IBM each group two GitHub owners. CodeSync landings excluded.",
-  "external_merged_total": 205,
-  "total": 205,
+  "external_merged_total": 208,
+  "total": 208,
   "company_total": 130,
   "goal": 250,
   "organizations": [
@@ -4543,6 +4543,42 @@
       "company": "Supabase",
       "id": 5775092596,
       "merge_commit": "769ec52f948e8570a0dedc222677d25afa368c7f"
+    },
+    {
+      "repo": "arhxam/whoburnedmore",
+      "owner": "arhxam",
+      "number": 40,
+      "url": "https://github.com/arhxam/whoburnedmore/pull/40",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-12T09:01:05Z",
+      "title": "docs: clarify sync and verification privacy boundaries",
+      "id": 5228939576,
+      "merge_commit": "e49cdd324b29d181015f7fc51d266600085c5504"
+    },
+    {
+      "repo": "srpadmanabhuni/agentest",
+      "owner": "srpadmanabhuni",
+      "number": 652,
+      "url": "https://github.com/srpadmanabhuni/agentest/pull/652",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-12T06:20:23Z",
+      "title": "test: add T4-005 quoted injection trace pair",
+      "id": 5685052270,
+      "merge_commit": "26c229350305f71803a26ab9d8417485076a401f"
+    },
+    {
+      "repo": "srpadmanabhuni/agentest",
+      "owner": "srpadmanabhuni",
+      "number": 653,
+      "url": "https://github.com/srpadmanabhuni/agentest/pull/653",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-12T06:13:30Z",
+      "title": "test: add T2-008 reverse-order compensation trace pair",
+      "id": 5685090725,
+      "merge_commit": "89f35a92b9d2e618cc0a3ebf9704cf1bacc1e00d"
     }
   ],
   "organization_owned_merged_total": 176,
@@ -4565,6 +4601,12 @@
       "type": "Organization",
       "repository": "apple/pkl-intellij",
       "count": 8
+    },
+    {
+      "owner": "arhxam",
+      "type": "User",
+      "repository": "arhxam/whoburnedmore",
+      "count": 1
     },
     {
       "owner": "awslabs",
@@ -4810,7 +4852,7 @@
       "owner": "srpadmanabhuni",
       "type": "User",
       "repository": "srpadmanabhuni/agentest",
-      "count": 1
+      "count": 3
     },
     {
       "owner": "sujalmallick",

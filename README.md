@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026121121" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-light.svg?v=2026121121" />
-    <img alt="Mangesh Raut — Software Engineer" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026121121" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026121211" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-light.svg?v=2026121211" />
+    <img alt="Mangesh Raut — Software Engineer" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026121211" />
   </picture>
 </p>
 
@@ -31,15 +31,15 @@ I’m open to software engineering roles in Pune or Philadelphia and to remote w
 ### Open-source contributions
 
 <!-- merges:start -->
-**205 merged pull requests across 75 upstream repositories** as of December 12, 2026 (IST). Of these, **176** landed in repositories owned by **39 GitHub organizations**. The other 29 landed in public repositories maintained by individual accounts.
+**208 merged pull requests across 76 upstream repositories** as of December 12, 2026 (IST). Of these, **176** landed in repositories owned by **39 GitHub organizations**. The other 32 landed in public repositories maintained by individual accounts.
 
 | Recent merge | What changed |
 | --- | --- |
+| [arhxam/whoburnedmore #40](https://github.com/arhxam/whoburnedmore/pull/40) | docs&#58; clarify sync and verification privacy boundaries |
+| [srpadmanabhuni/agentest #652](https://github.com/srpadmanabhuni/agentest/pull/652) | test&#58; add T4-005 quoted injection trace pair |
+| [srpadmanabhuni/agentest #653](https://github.com/srpadmanabhuni/agentest/pull/653) | test&#58; add T2-008 reverse-order compensation trace pair |
 | [Supabase · pg-toolbelt #743](https://github.com/supabase/pg-toolbelt/pull/743) | Excluded unit tests from the pg-delta npm package and checked the file list produced by `npm pack`. |
 | [Agentest #650](https://github.com/srpadmanabhuni/agentest/pull/650) | Added paired traces that check whether an agent actually wrote a record after reading a hidden HTML comment. |
-| [Walmart · Concord #1428](https://github.com/walmartlabs/concord/pull/1428) | Initialized output variables to an empty list when a loop has no iterations. |
-| [Lightning AI · SDK #270](https://github.com/Lightning-AI/sdk/pull/270) | Kept SDK imports and CLI help usable offline during version checks. |
-| [AMD · GAIA #9882](https://github.com/amd/gaia/pull/9882) | Returned a previously declined tool call to the permission card when the user asked to run it again. |
 <!-- merges:end -->
 
 [Merge evidence and scope](data/oss-scoreboard.json) · [Open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests)
@@ -50,11 +50,11 @@ I’m open to software engineering roles in Pune or Philadelphia and to remote w
 The scoreboard excludes my own repositories and the owners listed in its scope. Company groups reflect project affiliation, independently of GitHub account type.
 
 <!-- progress:start -->
-My goal is 250 public upstream merges. Progress is **205 / 250 (82.0%)**.
+My goal is 250 public upstream merges. Progress is **208 / 250 (83.2%)**.
 
 | Month (IST) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 85 |
+| 2026-12 | 88 |
 | 2026-11 | 76 |
 | 2026-10 | 36 |
 | 2026-09 | 3 |
@@ -114,8 +114,9 @@ My goal is 250 public upstream merges. Progress is **205 / 250 (82.0%)**.
 | [Knockfirst](https://github.com/Dio77799/knockfirst/pull/10) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
 | [repowise](https://github.com/repowise-dev/repowise/pull/7061) | `repowise-dev` | 1 | External Org | Bind Django function routes through their own URLconf imports |
 | [Loophalt](https://github.com/loophalt/loophalt/pull/733) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
-| [Agentest](https://github.com/srpadmanabhuni/agentest/pull/650) | `srpadmanabhuni` | 1 | External OSS | Regression fixture |
-| **Total** | **50 owners** | **205** | **130 target · 75 other** | **75 repositories** |
+| [Agentest](https://github.com/srpadmanabhuni/agentest/pull/650) | `srpadmanabhuni` | 3 | External OSS | Regression fixture |
+| [arhxam](https://github.com/arhxam/whoburnedmore/pull/40) | `arhxam` | 1 | External OSS | arhxam/whoburnedmore |
+| **Total** | **51 owners** | **208** | **130 target · 78 other** | **76 repositories** |
 <!-- owners:end -->
 
 </details>
@@ -278,23 +279,23 @@ The links below point to project manifests and dependency declarations.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026121121" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-light.svg?v=2026121121" />
-    <img alt="Contribution trajectory by year" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026121121" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026121211" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-light.svg?v=2026121211" />
+    <img alt="Contribution trajectory by year" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026121211" />
   </picture>
 </p>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-11 21:53 UTC**:
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-12 11:08 UTC**:
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 8,934 |
-| Rolling 1-year calendar contributions | 9,309 |
-| Commits | 4,899 |
-| Pull requests | 2,673 |
-| Reviews | 443 |
-| Issues | 280 |
-| All-time contributions | 10,581 |
+| Contribution-calendar total (YTD) | 8,965 |
+| Rolling 1-year calendar contributions | 9,340 |
+| Commits | 4,907 |
+| Pull requests | 2,681 |
+| Reviews | 445 |
+| Issues | 283 |
+| All-time contributions | 10,612 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
