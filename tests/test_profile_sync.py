@@ -27,7 +27,46 @@ class ProfileSyncTests(unittest.TestCase):
         self.assertIn('cached week 2026-09-28', burn['burn_week_data'])
         self.assertIn('est.', burn['burn_lifetime_data'])
 
-    def test_wbm_week_is_trailing_seven_utc_days_even_on_monday(self):
+    def test_wbm_uses_dashboard_periods_across_midnight(self):
+        profile = {'handle': sync.WBM_HANDLE, 'rank': 66, 'dailyRank': 22,
+                   'weeklyRank': 9, 'allTimeRank': 66, 'totals': {'tokens': 500},
+                   'daily': [{'date': '2026-12-12', 'tokens': 120, 'costUSD': 12},
+                             {'date': '2026-12-13', 'tokens': 40, 'costUSD': 4}]}
+        metrics = {'todayTokens': 40, 'todayCost': 4, 'weekTokens': 345, 'weekCost': 34.5}
+        payload = json.dumps({'profile': profile, 'metrics': metrics}, separators=(',', ':'))
+        html = f'<script>self.__next_f.push([1,{json.dumps(payload)}])</script>'
+        with patch.object(sync.requests, 'get') as get, patch.object(sync, 'datetime') as clock:
+            get.return_value.text = html
+            clock.now.return_value = datetime(2026, 12, 12, 19, 0, tzinfo=timezone.utc)
+            snapshot = sync.fetch_whoburnedmore()
+        self.assertEqual(get.call_args.kwargs['headers']['Accept-Encoding'], 'gzip, deflate')
+        self.assertEqual(snapshot['as_of'], '2026-12-13')
+        self.assertEqual(snapshot['today_tokens'], 40)
+        self.assertEqual(snapshot['today_cost_usd'], 4)
+        self.assertEqual(snapshot['week_tokens'], 345)
+        self.assertEqual(snapshot['week_cost_usd'], 34.5)
+        self.assertIsNone(snapshot['week_start'])
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.object(sync, 'WBM_SNAPSHOT_PATH', Path(directory) / 'snapshot.json'):
+                sync.write_whoburnedmore_snapshot(snapshot)
+                cached = sync.burn_from_snapshot()
+        self.assertIn('cached day 2026-12-13', cached['burn_today_data'])
+        self.assertIn('cached week as of 2026-12-13', cached['burn_week_data'])
+
+    def test_wbm_honors_zero_usage_reported_by_dashboard(self):
+        profile = {'handle': sync.WBM_HANDLE, 'rank': 1, 'dailyRank': None,
+                   'weeklyRank': None, 'allTimeRank': 1, 'totals': {'tokens': 110},
+                   'daily': [{'date': '2026-12-12', 'tokens': 110, 'costUSD': 12}]}
+        metrics = {'todayTokens': 0, 'todayCost': 0, 'weekTokens': 0, 'weekCost': 0}
+        with patch.object(sync.requests, 'get') as get, patch.object(sync, 'datetime') as clock:
+            get.return_value.text = json.dumps({'profile': profile, 'metrics': metrics}, separators=(',', ':'))
+            clock.now.return_value = datetime(2026, 12, 12, 19, 0, tzinfo=timezone.utc)
+            snapshot = sync.fetch_whoburnedmore()
+        self.assertEqual(snapshot['today_tokens'], 0)
+        self.assertEqual(snapshot['week_tokens'], 0)
+        self.assertEqual(snapshot['week_cost_usd'], 0)
+
+    def test_wbm_falls_back_to_seven_utc_days_without_dashboard_metrics(self):
         daily = [
             {'date': '2026-11-30', 'tokens': 99, 'costUSD': 99},
             {'date': '2026-12-01', 'tokens': 10, 'costUSD': 1},

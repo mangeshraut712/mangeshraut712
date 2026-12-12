@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026121211" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-light.svg?v=2026121211" />
-    <img alt="Mangesh Raut — Software Engineer" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026121211" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026121219" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-light.svg?v=2026121219" />
+    <img alt="Mangesh Raut — Software Engineer" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/banner-dark.svg?v=2026121219" />
   </picture>
 </p>
 
@@ -31,27 +31,128 @@ I’m open to software engineering roles in Pune or Philadelphia and to remote w
 ### Open-source contributions
 
 <!-- merges:start -->
-**208 merged pull requests across 76 upstream repositories** as of December 12, 2026 (IST). Of these, **176** landed in repositories owned by **39 GitHub organizations**. The other 32 landed in public repositories maintained by individual accounts.
+**208 merged pull requests across 76 upstream repositories** as of December 13, 2026 (IST). Of these, **176** landed in repositories owned by **39 GitHub organizations**. The other 32 landed in public repositories maintained by individual accounts.
 
 | Recent merge | What changed |
 | --- | --- |
-| [arhxam/whoburnedmore #40](https://github.com/arhxam/whoburnedmore/pull/40) | docs&#58; clarify sync and verification privacy boundaries |
-| [srpadmanabhuni/agentest #652](https://github.com/srpadmanabhuni/agentest/pull/652) | test&#58; add T4-005 quoted injection trace pair |
-| [srpadmanabhuni/agentest #653](https://github.com/srpadmanabhuni/agentest/pull/653) | test&#58; add T2-008 reverse-order compensation trace pair |
+| [WhoBurnedMore #40](https://github.com/arhxam/whoburnedmore/pull/40) | Clarified what routine sync shares and what additional evidence verification collects. |
+| [Agentest #652](https://github.com/srpadmanabhuni/agentest/pull/652) | Added paired test traces for instructions embedded in quoted text. |
+| [Agentest #653](https://github.com/srpadmanabhuni/agentest/pull/653) | Added paired test traces for undoing completed steps in reverse order. |
 | [Supabase · pg-toolbelt #743](https://github.com/supabase/pg-toolbelt/pull/743) | Excluded unit tests from the pg-delta npm package and checked the file list produced by `npm pack`. |
 | [Agentest #650](https://github.com/srpadmanabhuni/agentest/pull/650) | Added paired traces that check whether an agent actually wrote a record after reading a hidden HTML comment. |
 <!-- merges:end -->
 
-[Merge evidence and scope](data/oss-scoreboard.json) · [Open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests)
+#### Target organizations
+
+<!-- targets:start -->
+**130 merged PRs across 19 of 30 target groups**. The other 78 merges are in the wider open-source community.
+
+**208 / 250 (83.2%)** toward my public upstream merge goal. [203 open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests) · [Merge evidence and scope](data/oss-scoreboard.json)
+
+| Merged PRs per group | Target organizations · latest merge |
+| ---: | :--- |
+| 56 | [Amazon/AWS](https://github.com/awslabs/visual-asset-management-system/pull/2441) |
+| 15 | [Microsoft](https://github.com/microsoft/SandDance/pull/870) |
+| 12 | [AMD](https://github.com/amd/gaia/pull/9882) |
+| 8 | [Apple](https://github.com/apple/pkl-intellij/pull/294) |
+| 6 | [Adobe](https://github.com/adobe/react-spectrum/pull/10842) |
+| 5 | [NVIDIA](https://github.com/NVIDIA/cuda-python/pull/3240) · [Salesforce](https://github.com/salesforce/zana/pull/1029) |
+| 4 | [Google](https://github.com/google/adk-go/pull/1956) |
+| 3 | [IBM](https://github.com/carbon-design-system/carbon/pull/24019) · [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
+| 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/185) |
+| 1 | [Meta](https://github.com/meta/lexical/pull/9707) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
+<!-- targets:end -->
 
 <details>
-<summary><b>Contribution breakdown by month and organization</b></summary>
+<summary><b>Merged PRs by organization and repository</b> · target groups first</summary>
 
-The scoreboard excludes my own repositories and the owners listed in its scope. Company groups reflect project affiliation, independently of GitHub account type.
+#### By company group and open-source organization
+
+Google includes Google Gemini, and IBM includes Carbon Design System. I count each public upstream PR once. The [merge search](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests) excludes my own repositories, dayx61, Roojool and Hugging Face.
+
+<!-- owners:start -->
+| Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
+| :--- | :--- | ---: | :---: | :--- |
+| [Amazon/AWS](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207) | `awslabs` | 56 | Target Company | MCP, Stickler, Social Messaging Agent Runtime Toolkit & Visual Asset Management System |
+| [Microsoft](https://github.com/microsoft/playwright/pull/44030) | `microsoft` | 15 | Target Company | Playwright docs, [Semantic Kernel](https://github.com/microsoft/semantic-kernel/pull/14668), [physical-ai-toolchain](https://github.com/microsoft/physical-ai-toolchain/pull/2071), [WinApp CLI](https://github.com/microsoft/winappCli/pull/1258), hve-core, winget-pkgs & [jbpf](https://github.com/microsoft/jbpf/pull/136), and [SandDance embed snapshot reset](https://github.com/microsoft/SandDance/pull/870) |
+| [AMD](https://github.com/amd/gaia/pull/6656) | `amd` | 12 | Target Company | GAIA memory bootstrap confidence parsing and [cached chat attachment removal](https://github.com/amd/gaia/pull/9560) and [feature downgrade notices](https://github.com/amd/gaia/pull/9668) |
+| [Apple](https://github.com/apple/pkl-intellij/pull/294) | `apple` | 8 | Target Company | Pkl IntelliJ CLI runner, password-manager resources & JSON schemas |
+| [Adobe](https://github.com/adobe/react-spectrum/pull/10860) | `adobe` | 6 | Target Company | React Aria / Spectrum: form validation, CheckboxGroup, ComboBox selection & locale dates |
+| [NVIDIA](https://github.com/NVIDIA/cuda-python/pull/3241) | `NVIDIA` | 5 | Target Company | CUDA Python test harness & TensorRT tooling/CI integration |
+| [Salesforce](https://github.com/salesforce/zana/pull/725) | `salesforce` | 5 | Target Company | [AgentScript](https://github.com/salesforce/agentscript/pull/106) post-action transition compiler handoff, Zana Windows npm Claude provider, [Evalon sender identity](https://github.com/salesforce/evalon/pull/28) & [Zana UTF-8 locale parity](https://github.com/salesforce/zana/pull/1016); [Zana PDF download fallback](https://github.com/salesforce/zana/pull/1029) |
+| [Google](https://github.com/google/sbsim/pull/187) | `google` · `google-gemini` | 4 | Target Company | [ADK Go](https://github.com/google/adk-go/pull/1956), sbsim BUILD cleanup & [Gemini cookbook](https://github.com/google-gemini/cookbook/pull/1449) |
+| [IBM](https://github.com/IBM/javacore-analyser/pull/622) | `carbon-design-system` · `IBM` | 3 | Target Company | Alchemy Logging (Go goroutine-ID formatting), Javacore Analyser (thread link routing) & [Carbon DatePicker keyboard close](https://github.com/carbon-design-system/carbon/pull/24019) |
+| [Walmart](https://github.com/walmartlabs/json-to-simple-graphql-schema/pull/50) | `walmartlabs` | 3 | Target Company | JSON-to-GraphQL CLI compatibility on Node.js 22+ & [Lacinia documentation cleanup](https://github.com/walmartlabs/lacinia/pull/478) · [Concord empty-loop outputs](https://github.com/walmartlabs/concord/pull/1428) |
+| [Comcast](https://github.com/Comcast/xCOMPASS/pull/34) | `Comcast` | 2 | Target Company | xCOMPASS contributor-guide links · [Fishymetrics credential profiles from file](https://github.com/Comcast/fishymetrics/pull/192) |
+| [LG](https://github.com/fosslight/fosslight_util/pull/328) | `fosslight` | 2 | Target Company | FOSSLight wildcard exclusions in [Scanner #328](https://github.com/fosslight/fosslight_util/pull/328) and [Prechecker #334](https://github.com/fosslight/fosslight_util/pull/334) |
+| [Netflix](https://github.com/Netflix/vmaf/pull/1712) | `Netflix` | 2 | Target Company | VMAF (CLI long-opt integer parsing) & DGS codegen (Kotlin client generation) |
+| [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/185) | `sarvamai` | 2 | Target Company | Sarvam AI Cookbook CI workflows & example execution |
+| [Meta](https://github.com/meta/lexical/pull/9707) | `meta` | 1 | Target Company | Lexical rich-text editor framework |
+| [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) | `MoonshotAI` | 1 | Target Company | kimi-code models.dev fallback provider configuration |
+| [OpenAI](https://github.com/openai/codex-security/pull/754) | `openai` | 1 | Target Company | codex-security CLI error guidance & output clarity |
+| [Samsung](https://github.com/Samsung/CredSweeper/pull/997) | `Samsung` | 1 | Target Company | CredSweeper credential scanner install-guide documentation |
+| [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) | `supabase` | 1 | Target Company | Exclude unit tests from the pg-delta npm package |
+| [Brekkylab](https://github.com/brekkylab/backlot/pull/788) | `brekkylab` | 17 | External Org | Backlot: media asset ingest, pipeline automation & test suites |
+| [Prompttest and MCP Server Docs Search](https://github.com/metraflaxtech-png/prompttest/pull/20) | `metraflaxtech-png` | 9 | External OSS | [Structured-output validation](https://github.com/metraflaxtech-png/prompttest/pull/28), search ranking and [index statistics](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43) |
+| [Datallmhub](https://github.com/datallmhub/agentflow4j-cookbook/pull/16) | `datallmhub` | 7 | External Org | Cookbook build verification and [offline web research](https://github.com/datallmhub/agentflow4j-cookbook/pull/24), [Kotlin interoperability](https://github.com/datallmhub/agentflow4j/pull/135), [Maven compatibility](https://github.com/datallmhub/agentflow4j/pull/144) and [strict docs link checks](https://github.com/datallmhub/agentflow4j/pull/145) |
+| [BrigadeStack](https://github.com/escoffier-labs/brigadestack/pull/3386) | `escoffier-labs` | 3 | External Org | CLI validation and JSON diagnostics |
+| [Eugenio Enko](https://github.com/eugenioenko/ttt/pull/947) | `eugenioenko` | 3 | External OSS | TTT (Terminal Text Tools): terminal stream processing & utility pipelines |
+| [Postmortem AI](https://github.com/LMerikov/postmortem-ai/pull/72) | `LMerikov` | 3 | External OSS | Pytest discovery cleanup, frontend release-version consistency, and browser export tests across time zones |
+| [Agentest](https://github.com/srpadmanabhuni/agentest/pull/650) | `srpadmanabhuni` | 3 | External OSS | Agent evaluation traces for hidden instructions and rollback order |
+| [PQC Migration Skill](https://github.com/sujalmallick/pqc-migration-skill/pull/24) | `sujalmallick` | 3 | External OSS | Recognize more key formats, [clarify IPv6 input errors](https://github.com/sujalmallick/pqc-migration-skill/pull/23), and [distinguish probe failures from unsupported TLS](https://github.com/sujalmallick/pqc-migration-skill/pull/43) |
+| [Ethan-da-Tech-Wizard](https://github.com/Ethan-da-Tech-Wizard/ethan-cli-kit/pull/5) | `Ethan-da-Tech-Wizard` | 2 | External OSS | Offline telemetry tests and report output |
+| [FINOS](https://github.com/finos/architecture-as-code/pull/3331) | `finos` | 2 | External Org | Architecture-as-Code schema validation & model export |
+| [Intel](https://github.com/intel/dokimi/pull/705) | `intel` | 2 | External Org | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
+| [Lightning AI](https://github.com/Lightning-AI/sdk/pull/262) | `Lightning-AI` | 2 | External Org | CLI startup portability and [offline imports and help](https://github.com/Lightning-AI/sdk/pull/270) |
+| [Harflow and Jsondrift](https://github.com/ProstoAndriuha/harflow/pull/12) | `ProstoAndriuha` | 2 | External OSS | Header-redaction coverage and [cross-language stdin tests](https://github.com/ProstoAndriuha/jsondrift/pull/12) |
+| [Side Hustle Hourly](https://github.com/scrapertweeter3-prog/side-hustle-hourly/pull/4) | `scrapertweeter3-prog` | 2 | External OSS | Consistent comparison reports and exit codes; reject zero total hours |
+| [Vercel](https://github.com/vercel/streamdown/pull/786) | `vercel` | 2 | External Org | Streamdown table links and Node.js contributor setup |
+| [MemWhale](https://github.com/wuisabel-gif/MemWhale/pull/655) | `wuisabel-gif` | 2 | External OSS | Version consistency and integration-guide checks |
+| [WhoBurnedMore](https://github.com/arhxam/whoburnedmore/pull/40) | `arhxam` | 1 | External OSS | Privacy documentation for sync and verification |
+| [CapSoftware](https://github.com/CapSoftware/Cap/pull/2549) | `CapSoftware` | 1 | External Org | Cap: open-source screen recording & cross-platform audio pipeline |
+| [Knockfirst](https://github.com/Dio77799/knockfirst/pull/10) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
+| [ESPnet](https://github.com/espnet/espnet/pull/6890) | `espnet` | 1 | External Org | End-to-end speech processing toolkit documentation & build tests |
+| [Sentient](https://github.com/existence-master/Sentient/pull/500) | `existence-master` | 1 | External Org | Sentient autonomous agent framework coordination |
+| [GitHub](https://github.com/github/gitignore/pull/4942) | `github` | 1 | External Org | GitHub official gitignore template definitions |
+| [Loophalt](https://github.com/loophalt/loophalt/pull/733) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
+| [Maester](https://github.com/maester365/maester/pull/2392) | `maester365` | 1 | External Org | Maester Microsoft 365 security test framework |
+| [OceanBase](https://github.com/oceanbase/powercontext/pull/2009) | `oceanbase` | 1 | External Org | PowerContext distributed database context management |
+| [Railtown AI](https://github.com/RailtownAI/railtracks/pull/1684) | `RailtownAI` | 1 | External Org | Railtracks AI runtime monitoring & diagnostics |
+| [repowise](https://github.com/repowise-dev/repowise/pull/7061) | `repowise-dev` | 1 | External Org | Bind Django function routes through their own URLconf imports |
+| [Money Redux](https://github.com/seud0nym/money-redux/pull/71) | `seud0nym` | 1 | External OSS | Repository-root commands for schema tests |
+| [Snaglet](https://github.com/snaglet-org/snaglet/pull/150) | `snaglet-org` | 1 | External Org | Consistent literal matching in table searches |
+| [Supercorp AI](https://github.com/supercorp-ai/supergateway/pull/398) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
+| **Total** | **51 owners** | **208** | **130 target · 78 other** | **76 repositories** |
+<!-- owners:end -->
+
+</details>
+
+<!-- watchlist:start -->
+#### First-merge watchlist
+
+**11 target groups with 0 merged PRs**. I have **84 open PRs** across 7 of them. Select a count to see the live list.
+
+| Target group | Merged PRs | Open PRs | Selected open PRs |
+| :--- | ---: | ---: | :--- |
+| **Cisco** | 0 | [20](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests) | [terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1010](https://github.com/CiscoTestAutomation/genieparser/pull/1010) · [mlspp #477](https://github.com/cisco/mlspp/pull/477) · [otelify.sh #17](https://github.com/cisco-open/otelify.sh/pull/17) |
+| **SpaceX / xAI** | 0 | [19](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests) | [x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [priompt #31](https://github.com/anysphere/priompt/pull/31) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
+| **Anthropic** | 0 | [15](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
+| **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
+| **Firecrawl** | 0 | [8](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Afirecrawl&type=pullrequests) | [anydoc #225](https://github.com/firecrawl/anydoc/pull/225) |
+| **Tesla** | 0 | [6](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ateslamotors&type=pullrequests) | [fixed-containers #249](https://github.com/teslamotors/fixed-containers/pull/249) |
+| **Perplexity** | 0 | [5](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aperplexityai&type=pullrequests) | [numbat #100](https://github.com/perplexityai/numbat/pull/100) |
+| **Apache** | 0 | [0](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aapache&type=pullrequests) | Tracking [apache](https://github.com/apache) |
+| **DeepSeek** | 0 | [0](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Adeepseek-ai&type=pullrequests) | Tracking [deepseek-ai](https://github.com/deepseek-ai) |
+| **MiniMax** | 0 | [0](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3AMiniMax-AI&type=pullrequests) | Tracking [MiniMax-AI](https://github.com/MiniMax-AI) |
+| **UnitedHealth / Optum** | 0 | [0](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3AOptum&type=pullrequests) | Tracking [Optum](https://github.com/Optum) |
+<!-- watchlist:end -->
+
+I group X and Cursor with SpaceX / xAI. [Intel](https://github.com/intel/dokimi/pull/705), [Vercel](https://github.com/vercel/streamdown/pull/786) and [Lightning AI](https://github.com/Lightning-AI/sdk/pull/262) have each merged a PR since I began tracking them. I count those merges in the wider community total.
+
+<details>
+<summary><b>Merge history by month and top five repositories</b></summary>
 
 <!-- progress:start -->
-My goal is 250 public upstream merges. Progress is **208 / 250 (83.2%)**.
-
 | Month (IST) | Merged PRs |
 | --- | ---: |
 | 2026-12 | 88 |
@@ -60,64 +161,15 @@ My goal is 250 public upstream merges. Progress is **208 / 250 (83.2%)**.
 | 2026-09 | 3 |
 | 2026-08 | 3 |
 | 2026-07 | 2 |
+
+| Top five upstream repositories | Merged PRs |
+| --- | ---: |
+| [awslabs/visual-asset-management-system](https://github.com/awslabs/visual-asset-management-system/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 36 |
+| [brekkylab/backlot](https://github.com/brekkylab/backlot/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 17 |
+| [amd/gaia](https://github.com/amd/gaia/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 12 |
+| [awslabs/stickler](https://github.com/awslabs/stickler/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 10 |
+| [microsoft/physical-ai-toolchain](https://github.com/microsoft/physical-ai-toolchain/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 8 |
 <!-- progress:end -->
-
-#### By company group and open-source organization
-
-<!-- owners:start -->
-| Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
-| :--- | :--- | ---: | :---: | :--- |
-| [Amazon/AWS](https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/207) | `awslabs` | 56 | Target Company | MCP, Stickler, Social Messaging Agent Runtime Toolkit & Visual Asset Management System |
-| [Microsoft](https://github.com/microsoft/playwright/pull/44030) | `microsoft` | 15 | Target Company | Playwright docs, [Semantic Kernel](https://github.com/microsoft/semantic-kernel/pull/14668), [physical-ai-toolchain](https://github.com/microsoft/physical-ai-toolchain/pull/2071), [WinApp CLI](https://github.com/microsoft/winappCli/pull/1258), hve-core, winget-pkgs & [jbpf](https://github.com/microsoft/jbpf/pull/136), and [SandDance embed snapshot reset](https://github.com/microsoft/SandDance/pull/870) |
-| [Apple](https://github.com/apple/pkl-intellij/pull/294) | `apple` | 8 | Target Company | Pkl IntelliJ CLI runner, password-manager resources & JSON schemas |
-| [Adobe](https://github.com/adobe/react-spectrum/pull/10860) | `adobe` | 6 | Target Company | React Aria / Spectrum: form validation, CheckboxGroup, ComboBox selection & locale dates |
-| [NVIDIA](https://github.com/NVIDIA/cuda-python/pull/3241) | `NVIDIA` | 5 | Target Company | CUDA Python test harness & TensorRT tooling/CI integration |
-| [Google](https://github.com/google/sbsim/pull/187) | `google` · `google-gemini` | 4 | Target Company | [ADK Go](https://github.com/google/adk-go/pull/1956), sbsim BUILD cleanup & [Gemini cookbook](https://github.com/google-gemini/cookbook/pull/1449) |
-| [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/185) | `sarvamai` | 2 | Target Company | Sarvam AI Cookbook CI workflows & example execution |
-| [Salesforce](https://github.com/salesforce/zana/pull/725) | `salesforce` | 5 | Target Company | [AgentScript](https://github.com/salesforce/agentscript/pull/106) post-action transition compiler handoff, Zana Windows npm Claude provider, [Evalon sender identity](https://github.com/salesforce/evalon/pull/28) & [Zana UTF-8 locale parity](https://github.com/salesforce/zana/pull/1016); [Zana PDF download fallback](https://github.com/salesforce/zana/pull/1029) |
-| [AMD](https://github.com/amd/gaia/pull/6656) | `amd` | 12 | Target Company | GAIA memory bootstrap confidence parsing and [cached chat attachment removal](https://github.com/amd/gaia/pull/9560) and [feature downgrade notices](https://github.com/amd/gaia/pull/9668) |
-| [Comcast](https://github.com/Comcast/xCOMPASS/pull/34) | `Comcast` | 2 | Target Company | xCOMPASS contributor-guide links · [Fishymetrics credential profiles from file](https://github.com/Comcast/fishymetrics/pull/192) |
-| [IBM](https://github.com/IBM/javacore-analyser/pull/622) | `IBM` · `carbon-design-system` | 3 | Target Company | Alchemy Logging (Go goroutine-ID formatting), Javacore Analyser (thread link routing) & [Carbon DatePicker keyboard close](https://github.com/carbon-design-system/carbon/pull/24019) |
-| [Meta](https://github.com/meta/lexical/pull/9707) | `meta` | 1 | Target Company | Lexical rich-text editor framework |
-| [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) | `MoonshotAI` | 1 | Target Company | kimi-code models.dev fallback provider configuration |
-| [Netflix](https://github.com/Netflix/vmaf/pull/1712) | `Netflix` | 2 | Target Company | VMAF (CLI long-opt integer parsing) & DGS codegen (Kotlin client generation) |
-| [OpenAI](https://github.com/openai/codex-security/pull/754) | `openai` | 1 | Target Company | codex-security CLI error guidance & output clarity |
-| [Samsung](https://github.com/Samsung/CredSweeper/pull/997) | `Samsung` | 1 | Target Company | CredSweeper credential scanner install-guide documentation |
-| [Walmart](https://github.com/walmartlabs/json-to-simple-graphql-schema/pull/50) | `walmartlabs` | 3 | Target Company | JSON-to-GraphQL CLI compatibility on Node.js 22+ & [Lacinia documentation cleanup](https://github.com/walmartlabs/lacinia/pull/478) · [Concord empty-loop outputs](https://github.com/walmartlabs/concord/pull/1428) |
-| [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) | `supabase` | 1 | Target Company | Exclude unit tests from the pg-delta npm package |
-| [Brekkylab](https://github.com/brekkylab/backlot/pull/788) | `brekkylab` | 17 | External Org | Backlot: media asset ingest, pipeline automation & test suites |
-| [Eugenio Enko](https://github.com/eugenioenko/ttt/pull/947) | `eugenioenko` | 3 | External OSS | TTT (Terminal Text Tools): terminal stream processing & utility pipelines |
-| [FINOS](https://github.com/finos/architecture-as-code/pull/3331) | `finos` | 2 | External Org | Architecture-as-Code schema validation & model export |
-| [GitHub](https://github.com/github/gitignore/pull/4942) | `github` | 1 | External Org | GitHub official gitignore template definitions |
-| [CapSoftware](https://github.com/CapSoftware/Cap/pull/2549) | `CapSoftware` | 1 | External Org | Cap: open-source screen recording & cross-platform audio pipeline |
-| [ESPnet](https://github.com/espnet/espnet/pull/6890) | `espnet` | 1 | External Org | End-to-end speech processing toolkit documentation & build tests |
-| [Maester](https://github.com/maester365/maester/pull/2392) | `maester365` | 1 | External Org | Maester Microsoft 365 security test framework |
-| [OceanBase](https://github.com/oceanbase/powercontext/pull/2009) | `oceanbase` | 1 | External Org | PowerContext distributed database context management |
-| [Railtown AI](https://github.com/RailtownAI/railtracks/pull/1684) | `RailtownAI` | 1 | External Org | Railtracks AI runtime monitoring & diagnostics |
-| [Sentient](https://github.com/existence-master/Sentient/pull/500) | `existence-master` | 1 | External Org | Sentient autonomous agent framework coordination |
-| [Intel](https://github.com/intel/dokimi/pull/705) | `intel` | 2 | External Org | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
-| [Supercorp AI](https://github.com/supercorp-ai/supergateway/pull/398) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
-| [Vercel](https://github.com/vercel/streamdown/pull/786) | `vercel` | 2 | External Org | Streamdown table links and Node.js contributor setup |
-| [Lightning AI](https://github.com/Lightning-AI/sdk/pull/262) | `Lightning-AI` | 2 | External Org | CLI startup portability and [offline imports and help](https://github.com/Lightning-AI/sdk/pull/270) |
-| [LG](https://github.com/fosslight/fosslight_util/pull/328) | `fosslight` | 2 | Target Company | FOSSLight wildcard exclusions in [Scanner #328](https://github.com/fosslight/fosslight_util/pull/328) and [Prechecker #334](https://github.com/fosslight/fosslight_util/pull/334) |
-| [Side Hustle Hourly](https://github.com/scrapertweeter3-prog/side-hustle-hourly/pull/4) | `scrapertweeter3-prog` | 2 | External OSS | Consistent comparison reports and exit codes; reject zero total hours |
-| [PQC Migration Skill](https://github.com/sujalmallick/pqc-migration-skill/pull/24) | `sujalmallick` | 3 | External OSS | Recognize more key formats, [clarify IPv6 input errors](https://github.com/sujalmallick/pqc-migration-skill/pull/23), and [distinguish probe failures from unsupported TLS](https://github.com/sujalmallick/pqc-migration-skill/pull/43) |
-| [Datallmhub](https://github.com/datallmhub/agentflow4j-cookbook/pull/16) | `datallmhub` | 7 | External Org | Cookbook build verification and [offline web research](https://github.com/datallmhub/agentflow4j-cookbook/pull/24), [Kotlin interoperability](https://github.com/datallmhub/agentflow4j/pull/135), [Maven compatibility](https://github.com/datallmhub/agentflow4j/pull/144) and [strict docs link checks](https://github.com/datallmhub/agentflow4j/pull/145) |
-| [BrigadeStack](https://github.com/escoffier-labs/brigadestack/pull/3386) | `escoffier-labs` | 3 | External Org | CLI validation and JSON diagnostics |
-| [Snaglet](https://github.com/snaglet-org/snaglet/pull/150) | `snaglet-org` | 1 | External Org | Consistent literal matching in table searches |
-| [Ethan-da-Tech-Wizard](https://github.com/Ethan-da-Tech-Wizard/ethan-cli-kit/pull/5) | `Ethan-da-Tech-Wizard` | 2 | External OSS | Offline telemetry tests and report output |
-| [Money Redux](https://github.com/seud0nym/money-redux/pull/71) | `seud0nym` | 1 | External OSS | Repository-root commands for schema tests |
-| [Prompttest and MCP Server Docs Search](https://github.com/metraflaxtech-png/prompttest/pull/20) | `metraflaxtech-png` | 9 | External OSS | [Structured-output validation](https://github.com/metraflaxtech-png/prompttest/pull/28), search ranking and [index statistics](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43) |
-| [MemWhale](https://github.com/wuisabel-gif/MemWhale/pull/655) | `wuisabel-gif` | 2 | External OSS | Version consistency and integration-guide checks |
-| [Harflow and Jsondrift](https://github.com/ProstoAndriuha/harflow/pull/12) | `ProstoAndriuha` | 2 | External OSS | Header-redaction coverage and [cross-language stdin tests](https://github.com/ProstoAndriuha/jsondrift/pull/12) |
-| [Postmortem AI](https://github.com/LMerikov/postmortem-ai/pull/72) | `LMerikov` | 3 | External OSS | Pytest discovery cleanup, frontend release-version consistency, and browser export tests across time zones |
-| [Knockfirst](https://github.com/Dio77799/knockfirst/pull/10) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
-| [repowise](https://github.com/repowise-dev/repowise/pull/7061) | `repowise-dev` | 1 | External Org | Bind Django function routes through their own URLconf imports |
-| [Loophalt](https://github.com/loophalt/loophalt/pull/733) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
-| [Agentest](https://github.com/srpadmanabhuni/agentest/pull/650) | `srpadmanabhuni` | 3 | External OSS | Regression fixture |
-| [arhxam](https://github.com/arhxam/whoburnedmore/pull/40) | `arhxam` | 1 | External OSS | arhxam/whoburnedmore |
-| **Total** | **51 owners** | **208** | **130 target · 78 other** | **76 repositories** |
-<!-- owners:end -->
 
 </details>
 
@@ -197,6 +249,7 @@ In the [recorded TF-IDF stub run](https://github.com/mangeshraut712/ai-ml-portfo
   </picture>
 </p>
 
+[erdos142](https://github.com/mangeshraut712/erdos142) · [HindAI](https://github.com/mangeshraut712/Hindai) · [Stanford CS336](https://github.com/mangeshraut712/Stanford-CS336) · [Sarvam AI Cookbook](https://github.com/mangeshraut712/sarvam-ai-cookbook) · [Codex Insights](https://github.com/mangeshraut712/codex-insights) · [Vitals.AI](https://github.com/mangeshraut712/Vitals.AI)
 
 - [**Asset Intelligence Copilot**](https://github.com/mangeshraut712/asset-intelligence-copilot) — FlytBase challenge entry (AI Hackers Collective × Hacktoberfest 2026 Hack Day). Chat copilot for oil-field operators: deterministic tools compute numbers, answers cite record IDs and SOP passages, Gemma 4 for planning/phrasing. Local; MIT.
 
@@ -279,9 +332,9 @@ The links below point to project manifests and dependency declarations.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026121211" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-light.svg?v=2026121211" />
-    <img alt="Contribution trajectory by year" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026121211" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026121219" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-light.svg?v=2026121219" />
+    <img alt="Contribution trajectory by year" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/trajectory-dark.svg?v=2026121219" />
   </picture>
 </p>
 

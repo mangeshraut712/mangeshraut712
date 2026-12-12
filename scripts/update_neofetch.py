@@ -8,6 +8,7 @@ import math
 import os
 import re
 import sys
+import time
 from calendar import monthrange
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
@@ -179,6 +180,18 @@ def _rank_int(raw: str) -> int:
     return 0 if raw == "null" else int(raw)
 
 
+def _dashboard_metrics(payload: str) -> dict:
+    # The visible dashboard stores these alongside the profile, outside its daily rows.
+    for match in re.finditer(r'"metrics":\s*\{', payload):
+        try:
+            metrics, _ = JSONDecoder().raw_decode(payload, match.end() - 1)
+        except json.JSONDecodeError:
+            continue
+        if "todayTokens" in metrics or "weekTokens" in metrics:
+            return metrics
+    return {}
+
+
 def _parse_total_users(html: str, rank: int) -> int | None:
     match = re.search(rf"#{rank}\s+of\s+(\d+)", html)
     if match:
@@ -227,18 +240,18 @@ def fetch_whoburnedmore(handle: str = WBM_HANDLE) -> dict:
         headers={
             "User-Agent": "mangeshraut712-neofetch-bot/1.0 (+https://github.com/mangeshraut712/mangeshraut712)",
             "Accept": "text/html,application/xhtml+xml",
+            "Accept-Encoding": "gzip, deflate",
         },
         timeout=60,
     )
     res.raise_for_status()
     html = res.text
 
-    record = _parse_user_from_text(html, handle)
+    payload = html
+    record = _parse_user_from_text(payload, handle)
     if record is None:
-        for payload in _iter_next_payloads(html):
-            record = _parse_user_from_text(payload, handle)
-            if record is not None:
-                break
+        payload = "".join(_iter_next_payloads(html))
+        record = _parse_user_from_text(payload, handle)
     if record is None:
         raise RuntimeError(f"Could not parse WhoBurnedMore payload for {handle}")
 
@@ -247,13 +260,30 @@ def fetch_whoburnedmore(handle: str = WBM_HANDLE) -> dict:
     rank = int(record["allTimeRank"] or record["rank"])
     total_users = _parse_total_users(html, rank)
     if total_users is None:
-        total_users = _parse_total_users("".join(_iter_next_payloads(html)), rank)
+        total_users = _parse_total_users(payload, rank)
 
-    today = datetime.now(timezone.utc).date()
-    # WBM displays the trailing seven UTC dates, including today.
-    week_start = today - timedelta(days=6)
-    today_tokens, today_cost = _sum_period(daily, today, today)
-    week_tokens, week_cost = _sum_period(daily, week_start, today)
+    now = datetime.now(timezone.utc)
+    today = now.date()
+    metrics = _dashboard_metrics(payload)
+    # WBM may already be reporting the next local day before midnight UTC.
+    # Keep the legacy UTC calculations only for missing dashboard periods.
+    if metrics.get("todayTokens") is not None and metrics.get("todayCost") is not None:
+        today_tokens, today_cost = metrics["todayTokens"], metrics["todayCost"]
+        nearby = {(today + timedelta(days=d)).isoformat() for d in (-1, 0, 1)}
+        dates = [
+            row["date"] for row in daily if isinstance(row, dict)
+            and row.get("date") in nearby and row.get("tokens") == today_tokens
+        ]
+        as_of = dates[0] if len(dates) == 1 else None
+    else:
+        today_tokens, today_cost = _sum_period(daily, today, today)
+        as_of = today.isoformat()
+    if metrics.get("weekTokens") is not None and metrics.get("weekCost") is not None:
+        week_tokens, week_cost = metrics["weekTokens"], metrics["weekCost"]
+        week_start = None  # The dashboard publishes the total, not its start date.
+    else:
+        week_start = today - timedelta(days=6)
+        week_tokens, week_cost = _sum_period(daily, week_start, today)
 
     percentile = None
     if total_users and total_users > 0:
@@ -294,9 +324,9 @@ def fetch_whoburnedmore(handle: str = WBM_HANDLE) -> dict:
         "today_cost_usd": today_cost,
         "week_tokens": week_tokens,
         "week_cost_usd": week_cost,
-        "week_start": week_start.isoformat(),
-        "as_of": today.isoformat(),
-        "synced_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "week_start": week_start.isoformat() if week_start else None,
+        "as_of": as_of,
+        "synced_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "WhoBurnedMore public profile HTML (Next.js payload)",
         "burn_rank_data": rank_line,
         "burn_lifetime_data": lifetime_line,
@@ -336,8 +366,11 @@ def burn_from_snapshot() -> dict:
         }
     )
     # Never describe a cached historical day/week as the current period.
-    burn["burn_today_data"] = f"cached day {snap.get('as_of', 'unknown')} · {fmt_tokens(snap.get('today_tokens') or 0)} tokens"
-    burn["burn_week_data"] = f"cached week {snap.get('week_start', 'unknown')} · {fmt_tokens(snap.get('week_tokens') or 0)} tokens"
+    as_of = "as of " + (snap.get("as_of") or snap.get("synced_at", "unknown")[:10] + " UTC")
+    day = snap.get("as_of") or as_of
+    week = snap.get("week_start") or as_of
+    burn["burn_today_data"] = f"cached day {day} · {fmt_tokens(snap.get('today_tokens') or 0)} tokens"
+    burn["burn_week_data"] = f"cached week {week} · {fmt_tokens(snap.get('week_tokens') or 0)} tokens"
     burn["cached"] = True
     return burn
 
@@ -617,12 +650,46 @@ def set_text(root: ET.Element, element_id: str, value: str) -> None:
             return
 
 
+def update_trajectory(root: ET.Element, yearly: dict[str, int], *, light: bool) -> None:
+    """Draw annual totals on one linear scale, including new years as they appear."""
+    chart = root.find("./{*}g[@id='years']")
+    if chart is None:
+        raise ValueError("Missing trajectory chart group")
+    if not yearly:
+        return
+    chart[:] = []
+    svg = "{http://www.w3.org/2000/svg}"
+    peak = max(yearly.values()) or 1
+    step = 960 / len(yearly)
+    width = min(100, step * 0.625)
+    color = "#0071E3" if light else "#2997FF"
+    suffix = "_light" if light else ""
+    descriptions = []
+
+    def coord(value):
+        return f"{value:.3f}".rstrip("0").rstrip(".")
+
+    for i, (year, count) in enumerate(sorted(yearly.items())):
+        center = 72 + (i + 0.5) * step
+        height = 64 * count / peak
+        caption = f"{year} YTD" if i == len(yearly) - 1 else year
+        ET.SubElement(chart, svg + "rect", x=coord(center - width / 2), y=coord(160 - height),
+                      width=coord(width), height=coord(height), rx=coord(min(5, height / 4)), fill=color)
+        ET.SubElement(chart, svg + "text", x=coord(center), y=coord(152 - height),
+                      id=f"y{year}_count{suffix}", fill=color).text = fmt(count)
+        ET.SubElement(chart, svg + "text", x=coord(center), y="183").text = caption
+        descriptions.append(f"{caption}, {fmt(count)}")
+    root.set("aria-label", "GitHub contributions by year. " + ". ".join(descriptions))
+    ET.indent(chart, level=1)
+
+
 def update_svgs(stats: dict | None = None, burn: dict | None = None, views: str | None = None) -> None:
     mapping: dict[str, str] = {}
     if stats:
         mapping.update(
             {
                 "lifetime_data": stats["lifetime_data"],
+                "ytd_label": f"{stats['year']} YTD",
                 "ytd_data": stats["ytd_data"],
                 "repos_data": stats["repos_data"],
                 "stars_data": stats["stars_data"],
@@ -685,17 +752,11 @@ def update_svgs(stats: dict | None = None, burn: dict | None = None, views: str 
     if not stats:
         return
     yearly = stats.get("yearly_contributions") or {}
-    traj = {}
-    for y, n in yearly.items():
-        traj[f"y{y}_count"] = fmt(int(n))
-        traj[f"y{y}_count_light"] = fmt(int(n))
     for path in TRAJECTORY_PATHS:
         if not path.exists():
             continue
         tree = ET.parse(path)
-        root = tree.getroot()
-        for key, value in traj.items():
-            set_text(root, key, value)
+        update_trajectory(tree.getroot(), yearly, light=path.stem.endswith("-light"))
         tree.write(path, encoding="utf-8", xml_declaration=True)
 
 

@@ -35,7 +35,10 @@ class OssScoreboardTests(unittest.TestCase):
         records = self.data["merge_evidence"]
         owners = [group["owner"] for group in self.data["organizations"]]
         self.assertEqual(len(owners), len(set(owners)))
-        self.assertEqual(set(owners), {record["owner"] for record in records})
+        self.assertEqual(
+            {g["owner"] for g in self.data["organizations"] if g["count"]},
+            {record["owner"] for record in records},
+        )
         self.assertEqual(sum(group["count"] for group in self.data["organizations"]), self.data["company_total"])
         for group in self.data["organizations"]:
             expected = {record["url"] for record in records if record["owner"] == group["owner"]}
@@ -80,6 +83,42 @@ class OssScoreboardTests(unittest.TestCase):
         expected = Counter(record["company"] for record in self.data["merge_evidence"])
         self.assertEqual(target_dict, dict(expected))
         self.assertEqual(sum(int(m[2]) for m in matches), self.data["external_merged_total"])
+
+    def test_zero_merge_groups_and_open_links_match_their_owners(self):
+        companies = {g["owner"].lower(): g["company"] for g in self.data["organizations"]}
+        merged = Counter(r["company"] for r in self.data["merge_evidence"])
+        pending = set(companies.values()) - set(merged)
+        links = self.data["first_merge_open_prs"]
+        self.assertEqual(len(links), len(set(links)))
+        self.assertLessEqual(len(links), self.data["public_open_total"])
+        self.assertTrue(set(links).isdisjoint(r["url"] for r in self.data["external_merge_evidence"]))
+        totals = Counter(companies[url.split("/")[3].lower()] for url in links)
+        self.assertTrue(set(totals) <= pending)
+        section = self.readme.split("<!-- watchlist:start -->")[1].split("<!-- watchlist:end -->")[0]
+        rows = re.findall(r"^\| \*\*(.+?)\*\* \| 0 \| \[(\d+)\].*? \| (.+) \|$", section, re.M)
+        self.assertEqual(len(rows), len(pending))
+        self.assertEqual({name for name, _, _ in rows}, pending)
+        for name, count, examples in rows:
+            self.assertEqual(int(count), totals[name])
+            sample = re.findall(r"\((https://github.com/[^)]+/pull/\d+)\)", examples)
+            self.assertEqual(bool(sample), bool(totals[name]))
+            for url in sample:
+                self.assertIn(url, links)
+                self.assertEqual(companies[url.split("/")[3].lower()], name)
+
+    def test_visible_targets_link_to_most_recent_merge(self):
+        section = self.readme.split("<!-- targets:start -->")[1].split("<!-- targets:end -->")[0]
+        expected = {}
+        for row in self.data["merge_evidence"]:
+            expected.setdefault(row["company"], []).append(row)
+        visible = {}
+        for count, cells in re.findall(r"^\| (\d+) \| (.*) \|$", section, re.M):
+            for name, url in re.findall(r"\[([^]]+)\]\(([^)]+)\)", cells):
+                self.assertNotIn(name, visible)
+                visible[name] = int(count)
+                latest = max(expected[name], key=lambda r: (r["merged_at"], r["id"]))
+                self.assertEqual(url, latest["url"])
+        self.assertEqual(visible, {name: len(rows) for name, rows in expected.items()})
 
     def test_readme_goal_matches_snapshot(self):
         total, goal = self.data["total"], self.data["goal"]

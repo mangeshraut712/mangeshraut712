@@ -1,8 +1,8 @@
 {
-  "checked_on": "2026-12-12",
-  "source": "GitHub GraphQL user.pullRequests, verified by PR ID, author, public base, merge time and commit.",
+  "checked_on": "2026-12-13",
+  "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
-  "scope": "Personal company list including Supabase. Google and IBM each group two GitHub owners. CodeSync landings excluded.",
+  "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
   "external_merged_total": 208,
   "total": 208,
   "company_total": 130,
@@ -284,6 +284,121 @@
       "prs": [
         "https://github.com/supabase/pg-toolbelt/pull/743"
       ]
+    },
+    {
+      "owner": "anthropics",
+      "company": "Anthropic",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/anthropics/claude-agent-sdk-python/pull/1536"
+    },
+    {
+      "owner": "CiscoDevNet",
+      "company": "Cisco",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525"
+    },
+    {
+      "owner": "CiscoTestAutomation",
+      "company": "Cisco",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/CiscoTestAutomation/genieparser/pull/1010"
+    },
+    {
+      "owner": "cisco",
+      "company": "Cisco",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/cisco/mlspp/pull/477"
+    },
+    {
+      "owner": "cisco-open",
+      "company": "Cisco",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/cisco-open/otelify.sh/pull/17"
+    },
+    {
+      "owner": "firecrawl",
+      "company": "Firecrawl",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/firecrawl/anydoc/pull/225"
+    },
+    {
+      "owner": "jpmorganchase",
+      "company": "JPMorgan Chase",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/jpmorganchase/jupyter-fs/pull/409"
+    },
+    {
+      "owner": "perplexityai",
+      "company": "Perplexity",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/perplexityai/numbat/pull/100"
+    },
+    {
+      "owner": "xai-org",
+      "company": "SpaceX / xAI",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/xai-org/x-algorithm/pull/265"
+    },
+    {
+      "owner": "xdevplatform",
+      "company": "SpaceX / xAI",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/xdevplatform/chat-xdk/pull/78"
+    },
+    {
+      "owner": "anysphere",
+      "company": "SpaceX / xAI",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/anysphere/priompt/pull/31"
+    },
+    {
+      "owner": "cursor",
+      "company": "SpaceX / xAI",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/cursor/plugins/pull/1195"
+    },
+    {
+      "owner": "teslamotors",
+      "company": "Tesla",
+      "count": 0,
+      "prs": [],
+      "featured_pr": "https://github.com/teslamotors/fixed-containers/pull/249"
+    },
+    {
+      "owner": "apache",
+      "company": "Apache",
+      "count": 0,
+      "prs": []
+    },
+    {
+      "owner": "deepseek-ai",
+      "company": "DeepSeek",
+      "count": 0,
+      "prs": []
+    },
+    {
+      "owner": "MiniMax-AI",
+      "company": "MiniMax",
+      "count": 0,
+      "prs": []
+    },
+    {
+      "owner": "Optum",
+      "company": "UnitedHealth / Optum",
+      "count": 0,
+      "prs": []
     }
   ],
   "merge_evidence": [
@@ -4899,5 +5014,92 @@
     }
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
-  "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17"
+  "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
+  "public_open_total": 203,
+  "first_merge_open_prs": [
+    "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
+    "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
+    "https://github.com/CiscoDevNet/ansible-nd/pull/681",
+    "https://github.com/CiscoDevNet/ansible-nd/pull/720",
+    "https://github.com/CiscoDevNet/ansible-nd/pull/738",
+    "https://github.com/CiscoDevNet/ansible-nd/pull/739",
+    "https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525",
+    "https://github.com/CiscoDevNet/terraform-provider-meraki/pull/332",
+    "https://github.com/CiscoDevNet/terraform-provider-meraki/pull/333",
+    "https://github.com/CiscoDevNet/terraform-provider-meraki/pull/337",
+    "https://github.com/CiscoTestAutomation/genieparser/pull/1010",
+    "https://github.com/CiscoTestAutomation/genieparser/pull/1011",
+    "https://github.com/CiscoTestAutomation/genieparser/pull/1012",
+    "https://github.com/anthropics/anthropic-sdk-go/pull/498",
+    "https://github.com/anthropics/anthropic-sdk-python/pull/2039",
+    "https://github.com/anthropics/anthropic-sdk-python/pull/2041",
+    "https://github.com/anthropics/anthropic-sdk-python/pull/2127",
+    "https://github.com/anthropics/anthropic-sdk-typescript/pull/1315",
+    "https://github.com/anthropics/buffa/pull/860",
+    "https://github.com/anthropics/claude-agent-sdk-python/pull/1445",
+    "https://github.com/anthropics/claude-agent-sdk-python/pull/1536",
+    "https://github.com/anthropics/claude-code-action/pull/1912",
+    "https://github.com/anthropics/claude-code-action/pull/1923",
+    "https://github.com/anthropics/claude-code-action/pull/1924",
+    "https://github.com/anthropics/claude-code-action/pull/1925",
+    "https://github.com/anthropics/claude-code-action/pull/1926",
+    "https://github.com/anthropics/claude-code-action/pull/1938",
+    "https://github.com/anthropics/skills/pull/2177",
+    "https://github.com/anysphere/priompt/pull/31",
+    "https://github.com/anysphere/priompt/pull/32",
+    "https://github.com/cisco-open/app-simulator/pull/226",
+    "https://github.com/cisco-open/app-simulator/pull/227",
+    "https://github.com/cisco-open/martian-bank-demo/pull/64",
+    "https://github.com/cisco-open/otelify.sh/pull/17",
+    "https://github.com/cisco/mlspp/pull/477",
+    "https://github.com/cisco/mlspp/pull/479",
+    "https://github.com/cisco/mlspp/pull/480",
+    "https://github.com/cursor/plugins/pull/1191",
+    "https://github.com/cursor/plugins/pull/1194",
+    "https://github.com/cursor/plugins/pull/1195",
+    "https://github.com/cursor/plugins/pull/1196",
+    "https://github.com/cursor/plugins/pull/1197",
+    "https://github.com/cursor/plugins/pull/1198",
+    "https://github.com/firecrawl/anydoc/pull/225",
+    "https://github.com/firecrawl/anydoc/pull/226",
+    "https://github.com/firecrawl/firecrawl/pull/6261",
+    "https://github.com/firecrawl/pdf-inspector/pull/598",
+    "https://github.com/firecrawl/pdf-inspector/pull/599",
+    "https://github.com/firecrawl/pdf-inspector/pull/600",
+    "https://github.com/firecrawl/pdf-inspector/pull/601",
+    "https://github.com/firecrawl/pdf-inspector/pull/602",
+    "https://github.com/jpmorganchase/Phantom/pull/137",
+    "https://github.com/jpmorganchase/dataquery-sdk/pull/88",
+    "https://github.com/jpmorganchase/jupyter-fs/pull/409",
+    "https://github.com/jpmorganchase/jupyter-fs/pull/410",
+    "https://github.com/jpmorganchase/jupyter-fs/pull/411",
+    "https://github.com/jpmorganchase/modular/pull/2474",
+    "https://github.com/jpmorganchase/mosaic/pull/961",
+    "https://github.com/jpmorganchase/mosaic/pull/962",
+    "https://github.com/jpmorganchase/mosaic/pull/963",
+    "https://github.com/jpmorganchase/mosaic/pull/964",
+    "https://github.com/jpmorganchase/mosaic/pull/965",
+    "https://github.com/perplexityai/bumblebee/pull/107",
+    "https://github.com/perplexityai/numbat/pull/100",
+    "https://github.com/perplexityai/numbat/pull/110",
+    "https://github.com/perplexityai/perplexity-cli/pull/6",
+    "https://github.com/perplexityai/perplexity-py/pull/164",
+    "https://github.com/teslamotors/ansible_puller/pull/64",
+    "https://github.com/teslamotors/fixed-containers/pull/249",
+    "https://github.com/teslamotors/fixed-containers/pull/251",
+    "https://github.com/teslamotors/fleet-telemetry/pull/593",
+    "https://github.com/teslamotors/kafka-helmsman/pull/101",
+    "https://github.com/teslamotors/light-show/pull/187",
+    "https://github.com/xai-org/x-algorithm/pull/265",
+    "https://github.com/xai-org/xai-sdk-python/pull/247",
+    "https://github.com/xdevplatform/.github/pull/24",
+    "https://github.com/xdevplatform/chat-xdk/pull/78",
+    "https://github.com/xdevplatform/docs/pull/664",
+    "https://github.com/xdevplatform/playground/pull/10",
+    "https://github.com/xdevplatform/samples/pull/220",
+    "https://github.com/xdevplatform/search-tweets-python/pull/173",
+    "https://github.com/xdevplatform/xurl/pull/111",
+    "https://github.com/xdevplatform/xurl/pull/112",
+    "https://github.com/xdevplatform/xurl/pull/117"
+  ]
 }
