@@ -338,17 +338,17 @@ The links below point to project manifests and dependency declarations.
   </picture>
 </p>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-12 11:08 UTC**:
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-12 19:14 UTC**:
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 8,965 |
-| Rolling 1-year calendar contributions | 9,340 |
+| Contribution-calendar total (YTD) | 8,966 |
+| Rolling 1-year calendar contributions | 9,341 |
 | Commits | 4,907 |
 | Pull requests | 2,681 |
 | Reviews | 445 |
 | Issues | 283 |
-| All-time contributions | 10,612 |
+| All-time contributions | 10,613 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
