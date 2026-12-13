@@ -127,6 +127,21 @@ class ProfileSyncTests(unittest.TestCase):
         self.assertIn('WBM cached · 2026-10-01 12:00:00Z', text)
         self.assertIn('cached day 2026-10-01', text)
 
+    def test_two_refreshes_in_one_hour_have_distinct_image_urls(self):
+        with tempfile.TemporaryDirectory() as directory:
+            readme = Path(directory) / 'README.md'
+            readme.write_text('<img src="banner-light.svg?v=old" />\n'
+                              '<img src="trajectory-dark.svg?v=old" />')
+            with patch.object(sync, 'README_PATH', readme), patch.object(sync, 'datetime') as clock:
+                clock.now.return_value = datetime(2026, 12, 13, 10, 29, 42, tzinfo=timezone.utc)
+                sync.update_readme_whoburnedmore({})
+                first = readme.read_text().splitlines()
+                clock.now.return_value = datetime(2026, 12, 13, 10, 34, 36, tzinfo=timezone.utc)
+                sync.update_readme_whoburnedmore({})
+                second = readme.read_text().splitlines()
+        for old, new in zip(first, second, strict=True):
+            self.assertNotEqual(old, new)
+
     def test_update_readme_refreshes_trajectory_table_and_cache_busters(self):
         with tempfile.TemporaryDirectory() as directory:
             readme = Path(directory) / 'README.md'
