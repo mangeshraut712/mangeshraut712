@@ -1,0 +1,60 @@
+"""Guard the public profile against drift between themes and refreshes."""
+
+import json
+import re
+import unittest
+from xml.etree import ElementTree as ET
+
+from scripts.sync_oss import ROOT, update_banner
+
+
+class PresentationTests(unittest.TestCase):
+    def test_published_banner_matches_ledger(self):
+        data = json.loads((ROOT / "data/oss-scoreboard.json").read_text())
+        repos = {row["repo"] for row in data["external_merge_evidence"]}
+        for theme in ("dark", "light"):
+            root = ET.parse(ROOT / f"banner-{theme}.svg").getroot()
+            summary = root.find(".//*[@id='oss_summary']").text
+            self.assertEqual(
+                summary,
+                f"{data['total']:,} merged PRs · {len(repos):,} repos · "
+                f"{data['public_open_total']:,} open PRs",
+            )
+            before = ET.tostring(root)
+            update_banner(root, data)
+            self.assertEqual(ET.tostring(root), before)
+
+    def test_progress_caps_the_bar_but_keeps_the_actual_count(self):
+        root = ET.parse(ROOT / "banner-light.svg").getroot()
+        for total, width in [(0, 0), (125, 132.5), (250, 265), (251, 265)]:
+            data = dict(total=total, goal=250, public_open_total=3,
+                        external_merge_evidence=[{"repo": "org/repo"}] * total)
+            update_banner(root, data)
+            self.assertEqual(float(root.find(".//*[@id='oss_progress']").get("width")), width)
+            goal = root.find(".//*[@id='oss_goal']").text
+            self.assertIn(f"{total} / 250", goal)
+            self.assertIn(f"{total / 250:.1%}", goal)
+
+    def test_readme_theme_pairs_have_the_same_text(self):
+        readme = (ROOT / "README.md").read_text()
+        for name in ("banner", "metrics", "projects", "stack", "trajectory"):
+            with self.subTest(name=name):
+                labels = []
+                for theme in ("dark", "light"):
+                    filename = f"{name}-{theme}.svg"
+                    self.assertIn(filename, readme)
+                    root = ET.parse(ROOT / filename).getroot()
+                    labels.append(["".join(node.itertext()) for node in root.findall(".//{*}text")])
+                self.assertTrue(labels[0])
+                self.assertEqual(*labels)
+
+    def test_navigation_and_contact_rows(self):
+        readme = (ROOT / "README.md").read_text()
+        headings = re.findall(r"^#{2,4} (.+)$", readme, re.M)
+        anchors = [heading.lower().replace(" ", "-") for heading in headings]
+        links = re.findall(r'href="#([^"]+)"', readme)
+        self.assertTrue(links)
+        for target in links:
+            self.assertEqual(anchors.count(target), 1, target)
+        self.assertEqual(readme.count("https://img.shields.io/badge/"), 10)
+        self.assertEqual(readme.count("<details>"), readme.count("</details>"))

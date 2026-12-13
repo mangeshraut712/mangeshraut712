@@ -2,18 +2,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1104 340" role="img" aria-label="AI engineering stack">
   <rect width="1104" height="340" rx="28" fill="#FFFFFF"/>
   <rect x="1" y="1" width="1102" height="338" rx="27" fill="none" stroke="#D2D2D7" stroke-width="1"/>
-  <text x="40" y="44" fill="#1D1D1F" font-size="28" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">AI Stack</text>
-  <text x="40" y="70" fill="#6E6E73" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif">Tools used or explored across project work; dependency sources in README</text>
+  <text x="40" y="44" fill="#1D1D1F" font-size="28" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Engineering stack</text>
+  <text x="40" y="70" fill="#555960" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif">Tools I use or study across separate projects</text>
 
-  <text x="40" y="110" fill="#0071E3" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="700" letter-spacing="1.2">MODELS · ROUTING</text>
+  <text x="40" y="110" fill="#0066CC" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="700" letter-spacing="1.2">MODELS · ROUTING</text>
   <text x="40" y="134" fill="#1D1D1F" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="600">OpenRouter  ·  OpenAI  ·  Claude  ·  Gemini  ·  Gemma  ·  DeepSeek  ·  Sarvam</text>
 
-  <text x="40" y="170" fill="#0071E3" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="700" letter-spacing="1.2">SPEECH · RETRIEVAL · EVAL</text>
+  <text x="40" y="170" fill="#0066CC" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="700" letter-spacing="1.2">SPEECH · RETRIEVAL · EVAL</text>
   <text x="40" y="194" fill="#1D1D1F" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="600">WebRTC VAD  ·  BM25  ·  RAG  ·  faithfulness  ·  NumPy  ·  PyTorch  ·  scikit-learn</text>
 
-  <text x="40" y="230" fill="#0071E3" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="700" letter-spacing="1.2">AGENTS · TOOLING</text>
+  <text x="40" y="230" fill="#0066CC" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="700" letter-spacing="1.2">AGENTS · TOOLING</text>
   <text x="40" y="254" fill="#1D1D1F" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="600">MCP  ·  tool calling  ·  streaming  ·  WebSockets  ·  Ollama</text>
 
-  <text x="40" y="290" fill="#0071E3" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="700" letter-spacing="1.2">IDE · AGENTS · PLATFORM</text>
+  <text x="40" y="290" fill="#0066CC" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="700" letter-spacing="1.2">IDE · AGENTS · PLATFORM</text>
   <text x="40" y="314" fill="#1D1D1F" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="600">Cursor  ·  Codex  ·  VS Code  ·  Claude  ·  Next.js  ·  FastAPI  ·  Docker  ·  Vercel</text>
 </svg>

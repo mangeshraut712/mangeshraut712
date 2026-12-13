@@ -303,8 +303,10 @@ def fetch_whoburnedmore(handle: str = WBM_HANDLE) -> dict:
         f"{fmt_tokens(lifetime_tokens)} tokens · est. {fmt_money(lifetime_cost)} · "
         f"{active_days} active days · {streak_days}d streak"
     )
-    today_line = f"{fmt_tokens(today_tokens)} · {fmt_money(today_cost)}"
-    week_line = f"{fmt_tokens(week_tokens)} · {fmt_money(week_cost)}"
+    day_label = as_of or "as of " + today.isoformat() + " UTC"
+    today_line = f"{day_label} · {fmt_tokens(today_tokens)} tokens · est. {fmt_money(today_cost)}"
+    week_label = f"from {week_start}" if week_start else "dashboard week"
+    week_line = f"{week_label} · {fmt_tokens(week_tokens)} tokens · est. {fmt_money(week_cost)}"
 
     return {
         "handle": handle,

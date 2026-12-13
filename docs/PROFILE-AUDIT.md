@@ -536,3 +536,11 @@ The [scoreboard](../data/oss-scoreboard.json) now records **203 public external 
 [Agentest #650](https://github.com/srpadmanabhuni/agentest/pull/650) adds a regression fixture. GitHub records `mangeshraut712` as the author and an upstream maintainer merge at 11:17:08 IST in commit `6f4d0730ef1d6df81e1841fa9c6eb39f81d12778`. The public repository is individually owned and outside the company allowlist.
 
 The [scoreboard](../data/oss-scoreboard.json) now records **204 public external merges**, including **129 company-allowlist merges**, **75 wider-ecosystem merges**, and **175 organization-owned merges**, across **49 owners / organizations** and **74 repositories**. **46** remain toward the current 250-merge goal (81.6%).
+
+## December 13, 2026 (IST) · Profile refresh
+
+The [merge ledger](../data/oss-scoreboard.json) matched the 208 public upstream PR URLs and merge timestamps returned by the scoped search. Of these, 130 were in 19 of my 30 target groups. The separate open search returned 204 unique PRs across 107 repositories. The 84 URLs in the first-merge table matched the open PRs for the 11 groups without a merge. The banner and README now use the same ledger on each scheduled refresh.
+
+The [speech model card](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/MODEL_CARD.md) supplies the mean frame F1 for clean and noisy clips. The September 11 CI figures cited above came from an earlier run. The [retrieval report](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/RESULTS.md) supplies Recall@5 and MRR for 40 questions using offline TF-IDF. These are recorded measurements. The profile refresh did not rerun either benchmark.
+
+The [Incident Desk demo](https://mangeshraut712.github.io/agent-console/) is a recorded replay with seeded telemetry. The [2×2 lab](https://mangeshraut712.github.io/ai-rubiks-cube/legacy-2x2-solver/index.html) runs the deterministic solver. The [VoteDine preview](https://mangeshraut712.github.io/VoteDine/) is a static frontend. Real-time voting requires the application server.

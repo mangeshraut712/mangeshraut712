@@ -41,6 +41,8 @@ class ProfileSyncTests(unittest.TestCase):
             snapshot = sync.fetch_whoburnedmore()
         self.assertEqual(get.call_args.kwargs['headers']['Accept-Encoding'], 'gzip, deflate')
         self.assertEqual(snapshot['as_of'], '2026-12-13')
+        self.assertIn('2026-12-13 · 40 tokens · est. $4', snapshot['burn_today_data'])
+        self.assertIn('345 tokens · est.', snapshot['burn_week_data'])
         self.assertEqual(snapshot['today_tokens'], 40)
         self.assertEqual(snapshot['today_cost_usd'], 4)
         self.assertEqual(snapshot['week_tokens'], 345)

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 1104 480" role="img" aria-label="Featured projects">
   <rect width="1104" height="480" fill="#000000" rx="28"/>
-  <text x="24" y="36" fill="#6E6E73" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600" letter-spacing="1.5">FEATURED PROJECTS</text>
-  <text x="24" y="64" fill="#F5F5F7" font-size="28" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Research, demos and developer tools</text>
+  <text x="24" y="36" fill="#B4B4BD" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600" letter-spacing="1.5">FEATURED PROJECTS</text>
+  <text x="24" y="64" fill="#F5F5F7" font-size="28" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Research, learning and experiments</text>
   <a href="https://github.com/mangeshraut712/erdos142" target="_blank">
     <g transform="translate(24,96)">
       <rect width="340" height="168" rx="22" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
       <rect x="0" y="0" width="6" height="168" rx="3" fill="#2997FF"/>
       <text x="22" y="38" fill="#2997FF" font-size="17" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Erdős 142</text>
-      <text x="22" y="68" fill="#A1A1A6" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Offline r4 density-increment audits;</tspan><tspan x="22" dy="18">stdlib checkers. Status OPEN.</tspan></text>
-      <text x="22" y="140" fill="#F5F5F7" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">erdos142 → Repo</text>
+      <text x="22" y="68" fill="#A1A1A6" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Check bounds for four-term</tspan><tspan x="22" dy="22">progressions. The problem is open.</tspan></text>
+      <text x="22" y="140" fill="#F5F5F7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Discrete mathematics</text>
     </g>
   </a>
   <a href="https://github.com/mangeshraut712/Hindai" target="_blank">
@@ -17,8 +17,8 @@
       <rect width="340" height="168" rx="22" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
       <rect x="0" y="0" width="6" height="168" rx="3" fill="#2997FF"/>
       <text x="22" y="38" fill="#2997FF" font-size="17" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">HindAI</text>
-      <text x="22" y="68" fill="#A1A1A6" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Gemma scripture learning:</tspan><tspan x="22" dy="18">Workers AI; optional OpenRouter.</tspan></text>
-      <text x="22" y="140" fill="#F5F5F7" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Hindai → Repo</text>
+      <text x="22" y="68" fill="#A1A1A6" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Explore scripture with Gemma</tspan><tspan x="22" dy="22">on Cloudflare Workers AI.</tspan></text>
+      <text x="22" y="140" fill="#F5F5F7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Language models</text>
     </g>
   </a>
   <a href="https://github.com/mangeshraut712/Stanford-CS336" target="_blank">
@@ -26,8 +26,8 @@
       <rect width="340" height="168" rx="22" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
       <rect x="0" y="0" width="6" height="168" rx="3" fill="#2997FF"/>
       <text x="22" y="38" fill="#2997FF" font-size="17" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Stanford CS336</text>
-      <text x="22" y="68" fill="#A1A1A6" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Self-study labs: BPE, transformers,</tspan><tspan x="22" dy="18">GRPO. Not a course dump.</tspan></text>
-      <text x="22" y="140" fill="#F5F5F7" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Stanford-CS336 → Repo</text>
+      <text x="22" y="68" fill="#A1A1A6" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Self-study labs on tokenization,</tspan><tspan x="22" dy="22">transformers and GRPO.</tspan></text>
+      <text x="22" y="140" fill="#F5F5F7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Machine learning</text>
     </g>
   </a>
   <a href="https://github.com/mangeshraut712/sarvam-ai-cookbook" target="_blank">
@@ -35,8 +35,8 @@
       <rect width="340" height="168" rx="22" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
       <rect x="0" y="0" width="6" height="168" rx="3" fill="#2997FF"/>
       <text x="22" y="38" fill="#2997FF" font-size="17" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Sarvam Cookbook</text>
-      <text x="22" y="68" fill="#A1A1A6" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Contributed to Indic examples;</tspan><tspan x="22" dy="18">CI fix merged upstream.</tspan></text>
-      <text x="22" y="140" fill="#F5F5F7" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">sarvam-ai-cookbook → Repo</text>
+      <text x="22" y="68" fill="#A1A1A6" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Explore Indic language examples</tspan><tspan x="22" dy="22">and my upstream CI fix.</tspan></text>
+      <text x="22" y="140" fill="#F5F5F7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Speech and translation</text>
     </g>
   </a>
   <a href="https://github.com/mangeshraut712/codex-insights" target="_blank">
@@ -44,8 +44,8 @@
       <rect width="340" height="168" rx="22" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
       <rect x="0" y="0" width="6" height="168" rx="3" fill="#2997FF"/>
       <text x="22" y="38" fill="#2997FF" font-size="17" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Codex Insights</text>
-      <text x="22" y="68" fill="#A1A1A6" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">$insights Codex skill + CLI: private,</tspan><tspan x="22" dy="18">trust-aware session reports.</tspan></text>
-      <text x="22" y="140" fill="#F5F5F7" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">codex-insights → Repo</text>
+      <text x="22" y="68" fill="#A1A1A6" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Turn local Codex sessions into</tspan><tspan x="22" dy="22">a private activity report.</tspan></text>
+      <text x="22" y="140" fill="#F5F5F7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Developer tools</text>
     </g>
   </a>
   <a href="https://github.com/mangeshraut712/Vitals.AI" target="_blank">
@@ -53,8 +53,8 @@
       <rect width="340" height="168" rx="22" fill="#1C1C1E" stroke="#2C2C2E" stroke-width="1"/>
       <rect x="0" y="0" width="6" height="168" rx="3" fill="#2997FF"/>
       <text x="22" y="38" fill="#2997FF" font-size="17" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Vitals.AI</text>
-      <text x="22" y="68" fill="#A1A1A6" font-size="13" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Health dashboard and agent tools;</tspan><tspan x="22" dy="18">Pages demo uses sample data.</tspan></text>
-      <text x="22" y="140" fill="#F5F5F7" font-size="12" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Vitals.AI → Repo</text>
+      <text x="22" y="68" fill="#A1A1A6" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Try a health dashboard and</tspan><tspan x="22" dy="22">agent tools with sample data.</tspan></text>
+      <text x="22" y="140" fill="#F5F5F7" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Data visualization</text>
     </g>
   </a>
 </svg>

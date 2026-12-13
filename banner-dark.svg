@@ -47,39 +47,41 @@
   </text>
 
   <text xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13">
-    <tspan x="404" y="40" fill="#F5F5F7" font-weight="700" font-size="16">mangesh</tspan><tspan fill="#2997FF" font-weight="700" font-size="16">@raut</tspan>
-    <tspan x="404" y="58" fill="#3A3A3C">────────────────────────────────────────</tspan>
-    <tspan x="404" y="76" fill="#8E8E93">·</tspan><tspan x="520" y="76" text-anchor="end" fill="#2997FF" font-weight="700">OS</tspan><tspan x="528" y="76" fill="#8E8E93">:</tspan><tspan x="540" fill="#F5F5F7">macOS · Linux</tspan>
-    <tspan x="404" y="94" fill="#8E8E93">·</tspan><tspan x="520" y="94" text-anchor="end" fill="#2997FF" font-weight="700">Account age</tspan><tspan x="528" y="94" fill="#8E8E93">:</tspan><tspan id="uptime_data" x="540" fill="#F5F5F7">5 years, 0 months, 16 days</tspan>
-    <tspan x="404" y="112" fill="#8E8E93">·</tspan><tspan x="520" y="112" text-anchor="end" fill="#2997FF" font-weight="700">Host</tspan><tspan x="528" y="112" fill="#8E8E93">:</tspan><tspan id="host_data" x="540" fill="#F5F5F7">Pune · Philadelphia</tspan>
-    <tspan x="404" y="130" fill="#8E8E93">·</tspan><tspan x="520" y="130" text-anchor="end" fill="#2997FF" font-weight="700">Kernel</tspan><tspan x="528" y="130" fill="#8E8E93">:</tspan><tspan id="role_data" x="540" fill="#F5F5F7">Applied AI Engineer</tspan>
-    <tspan x="404" y="148" fill="#8E8E93">·</tspan><tspan x="520" y="148" text-anchor="end" fill="#2997FF" font-weight="700">IDE</tspan><tspan x="528" y="148" fill="#8E8E93">:</tspan><tspan x="540" fill="#F5F5F7">Cursor · Codex · VS Code · Claude</tspan>
-    <tspan x="404" y="166" fill="#8E8E93">·</tspan><tspan x="520" y="166" text-anchor="end" fill="#2997FF" font-weight="700">Shell</tspan><tspan x="528" y="166" fill="#8E8E93">:</tspan><tspan x="540" fill="#F5F5F7">zsh · make · pytest · CI</tspan>
-    <tspan x="404" y="182" fill="#3A3A3C">────────────────────────────────────────</tspan>
-    <tspan x="404" y="200" fill="#8E8E93">·</tspan><tspan x="520" y="200" text-anchor="end" fill="#2997FF" font-weight="700">Languages</tspan><tspan x="528" y="200" fill="#8E8E93">:</tspan><tspan id="langs_data" x="540" fill="#F5F5F7">Python · TypeScript · JavaScript · PHP</tspan>
-    <tspan x="404" y="218" fill="#8E8E93">·</tspan><tspan x="520" y="218" text-anchor="end" fill="#2997FF" font-weight="700">Focus.AI</tspan><tspan x="528" y="218" fill="#8E8E93">:</tspan><tspan id="focus_ai_data" x="540" fill="#F5F5F7">WebRTC VAD · RAG/BM25 · MCP · PyTorch</tspan>
-    <tspan x="404" y="236" fill="#8E8E93">·</tspan><tspan x="520" y="236" text-anchor="end" fill="#2997FF" font-weight="700">Focus.Stack</tspan><tspan x="528" y="236" fill="#8E8E93">:</tspan><tspan id="focus_stack_data" x="540" fill="#F5F5F7">Next.js · React · FastAPI · Turbopack</tspan>
-    <tspan x="404" y="254" fill="#8E8E93">·</tspan><tspan x="520" y="254" text-anchor="end" fill="#2997FF" font-weight="700">Checks</tspan><tspan x="528" y="254" fill="#8E8E93">:</tspan><tspan x="540" fill="#F5F5F7">make verify-all · offline eval</tspan>
-    <tspan x="404" y="270" fill="#3A3A3C">────────────────────────────────────────</tspan>
-    <tspan x="404" y="288" fill="#8E8E93">·</tspan><tspan x="520" y="288" text-anchor="end" fill="#2997FF" font-weight="700">Public repos</tspan><tspan x="528" y="288" fill="#8E8E93">:</tspan><tspan id="repos_data" x="540" fill="#F5F5F7">195</tspan><tspan fill="#8E8E93"> · Owned </tspan><tspan id="owned_data" fill="#F5F5F7">47</tspan><tspan fill="#8E8E93"> · Stars </tspan><tspan id="stars_data" fill="#F5F5F7">15</tspan><tspan fill="#8E8E93"> · Forks </tspan><tspan id="forks_data" fill="#F5F5F7">5</tspan>
-    <tspan x="404" y="306" fill="#8E8E93">·</tspan><tspan x="520" y="306" text-anchor="end" fill="#2997FF" font-weight="700">Contrib</tspan><tspan x="528" y="306" fill="#8E8E93">:</tspan><tspan id="lifetime_data" x="540" fill="#F5F5F7">10,616</tspan><tspan fill="#8E8E93"> all-time · </tspan><tspan id="ytd_label" fill="#2997FF" font-weight="700">2026 YTD</tspan><tspan fill="#F5F5F7"> </tspan><tspan id="ytd_data" fill="#30D158" font-weight="700">8,969</tspan><tspan fill="#8E8E93"> · PRs </tspan><tspan id="prs_data" fill="#F5F5F7">2,683</tspan><tspan fill="#8E8E93"> · Commits </tspan><tspan id="commits_data" fill="#F5F5F7">4,908</tspan>
-    <tspan x="404" y="324" fill="#8E8E93">·</tspan><tspan x="520" y="324" text-anchor="end" fill="#2997FF" font-weight="700">Followers</tspan><tspan x="528" y="324" fill="#8E8E93">:</tspan><tspan id="follower_data" x="540" fill="#F5F5F7">19</tspan><tspan fill="#8E8E93"> · Status: </tspan><tspan fill="#30D158" font-weight="700">Open to work</tspan>
-    <tspan x="404" y="340" fill="#3A3A3C">────────────────────────────────────────</tspan>
-    <tspan x="404" y="358" fill="#2997FF" font-weight="700">WhoBurnedMore · tracked leaderboard</tspan>
-    <tspan x="404" y="376" fill="#8E8E93">·</tspan><tspan x="520" y="376" text-anchor="end" fill="#2997FF" font-weight="700">Rank</tspan><tspan x="528" y="376" fill="#8E8E93">:</tspan><tspan id="burn_rank_data" x="540" fill="#F5F5F7">#66 of 399 (top 17%)</tspan>
-    <tspan x="404" y="394" fill="#8E8E93">·</tspan><tspan x="520" y="394" text-anchor="end" fill="#2997FF" font-weight="700">Lifetime</tspan><tspan x="528" y="394" fill="#8E8E93">:</tspan><tspan id="burn_lifetime_data" x="540" fill="#F5F5F7">36.92B tokens · est. $26,165 · 291 active days · 8d streak</tspan>
-    <tspan x="404" y="412" fill="#8E8E93">·</tspan><tspan x="520" y="412" text-anchor="end" fill="#2997FF" font-weight="700">Today</tspan><tspan x="528" y="412" fill="#8E8E93">:</tspan><tspan id="burn_today_data" x="540" fill="#F5F5F7">171.5M · $114</tspan>
-    <tspan x="404" y="430" fill="#8E8E93">·</tspan><tspan x="520" y="430" text-anchor="end" fill="#2997FF" font-weight="700">This week</tspan><tspan x="528" y="430" fill="#8E8E93">:</tspan><tspan id="burn_week_data" x="540" fill="#F5F5F7">6.53B · $2,775</tspan>
+    <tspan x="404" y="40" fill="#F5F5F7" font-weight="700" font-size="16">mangesh</tspan><tspan fill="#58A9FF" font-weight="700" font-size="16">@raut</tspan>
+    <tspan x="404" y="58" fill="#3A3A3C">───────────────────────────────────────────────────────────────────────────────</tspan>
+    <tspan x="404" y="76" fill="#B4B4BD">·</tspan><tspan x="520" y="76" text-anchor="end" fill="#58A9FF" font-weight="700">OS</tspan><tspan x="528" y="76" fill="#B4B4BD">:</tspan><tspan x="540" fill="#F5F5F7">macOS · Linux</tspan>
+    <tspan x="404" y="94" fill="#B4B4BD">·</tspan><tspan x="520" y="94" text-anchor="end" fill="#58A9FF" font-weight="700">Account age</tspan><tspan x="528" y="94" fill="#B4B4BD">:</tspan><tspan id="uptime_data" x="540" fill="#F5F5F7">5 years, 0 months, 16 days</tspan>
+    <tspan x="404" y="112" fill="#B4B4BD">·</tspan><tspan x="520" y="112" text-anchor="end" fill="#58A9FF" font-weight="700">Location</tspan><tspan x="528" y="112" fill="#B4B4BD">:</tspan><tspan id="host_data" x="540" fill="#F5F5F7">Pune · Philadelphia</tspan>
+    <tspan x="404" y="130" fill="#B4B4BD">·</tspan><tspan x="520" y="130" text-anchor="end" fill="#58A9FF" font-weight="700">Role</tspan><tspan x="528" y="130" fill="#B4B4BD">:</tspan><tspan id="role_data" x="540" fill="#F5F5F7">Applied AI Engineer</tspan>
+    <tspan x="404" y="148" fill="#B4B4BD">·</tspan><tspan x="520" y="148" text-anchor="end" fill="#58A9FF" font-weight="700">Upstream</tspan><tspan x="528" y="148" fill="#B4B4BD">:</tspan><tspan x="540" fill="#F5F5F7" id="oss_summary" font-weight="700">208 merged PRs · 76 repos · 204 open PRs</tspan>
+    <tspan x="404" y="166" fill="#B4B4BD">·</tspan><tspan x="520" y="166" text-anchor="end" fill="#58A9FF" font-weight="700">Merge goal</tspan><tspan x="528" y="166" fill="#B4B4BD">:</tspan><tspan x="540" fill="#F5F5F7" id="oss_goal">208 / 250  ·  83.2%</tspan>
+    <tspan x="404" y="182" fill="#3A3A3C">───────────────────────────────────────────────────────────────────────────────</tspan>
+    <tspan x="404" y="200" fill="#B4B4BD">·</tspan><tspan x="520" y="200" text-anchor="end" fill="#58A9FF" font-weight="700">Languages</tspan><tspan x="528" y="200" fill="#B4B4BD">:</tspan><tspan id="langs_data" x="540" fill="#F5F5F7">Python · TypeScript · JavaScript · PHP</tspan>
+    <tspan x="404" y="218" fill="#B4B4BD">·</tspan><tspan x="520" y="218" text-anchor="end" fill="#58A9FF" font-weight="700">AI</tspan><tspan x="528" y="218" fill="#B4B4BD">:</tspan><tspan id="focus_ai_data" x="540" fill="#F5F5F7">WebRTC VAD · RAG/BM25 · MCP · PyTorch</tspan>
+    <tspan x="404" y="236" fill="#B4B4BD">·</tspan><tspan x="520" y="236" text-anchor="end" fill="#58A9FF" font-weight="700">Web</tspan><tspan x="528" y="236" fill="#B4B4BD">:</tspan><tspan id="focus_stack_data" x="540" fill="#F5F5F7">Next.js · React · FastAPI · Turbopack</tspan>
+    <tspan x="404" y="254" fill="#B4B4BD">·</tspan><tspan x="520" y="254" text-anchor="end" fill="#58A9FF" font-weight="700">Checks</tspan><tspan x="528" y="254" fill="#B4B4BD">:</tspan><tspan x="540" fill="#F5F5F7">pytest · GitHub Actions · offline evaluation</tspan>
+    <tspan x="404" y="270" fill="#3A3A3C">───────────────────────────────────────────────────────────────────────────────</tspan>
+    <tspan x="404" y="288" fill="#B4B4BD">·</tspan><tspan x="520" y="288" text-anchor="end" fill="#58A9FF" font-weight="700">Public repos</tspan><tspan x="528" y="288" fill="#B4B4BD">:</tspan><tspan id="repos_data" x="540" fill="#F5F5F7">195</tspan><tspan fill="#B4B4BD"> · Non-forks </tspan><tspan id="owned_data" fill="#F5F5F7">47</tspan><tspan fill="#B4B4BD"> · Stars </tspan><tspan id="stars_data" fill="#F5F5F7">15</tspan><tspan fill="#B4B4BD"> · Forks received </tspan><tspan id="forks_data" fill="#F5F5F7">5</tspan>
+    <tspan x="404" y="306" fill="#B4B4BD">·</tspan><tspan x="520" y="306" text-anchor="end" fill="#58A9FF" font-weight="700">Contrib</tspan><tspan x="528" y="306" fill="#B4B4BD">:</tspan><tspan id="lifetime_data" x="540" fill="#F5F5F7">10,616</tspan><tspan fill="#B4B4BD"> all-time · </tspan><tspan id="ytd_label" fill="#58A9FF" font-weight="700">2026 YTD</tspan><tspan fill="#F5F5F7"> </tspan><tspan id="ytd_data" fill="#4BD37A" font-weight="700">8,969</tspan><tspan fill="#B4B4BD"> · PRs </tspan><tspan id="prs_data" fill="#F5F5F7">2,683</tspan><tspan fill="#B4B4BD"> · Commits </tspan><tspan id="commits_data" fill="#F5F5F7">4,908</tspan>
+    <tspan x="404" y="324" fill="#B4B4BD">·</tspan><tspan x="520" y="324" text-anchor="end" fill="#58A9FF" font-weight="700">Followers</tspan><tspan x="528" y="324" fill="#B4B4BD">:</tspan><tspan id="follower_data" x="540" fill="#F5F5F7">19</tspan><tspan fill="#B4B4BD"> · </tspan><tspan fill="#4BD37A" font-weight="700">Open to work · Remote / Pune / Philadelphia</tspan>
+    <tspan x="404" y="340" fill="#3A3A3C">───────────────────────────────────────────────────────────────────────────────</tspan>
+    <tspan x="404" y="358" fill="#58A9FF" font-weight="700">WhoBurnedMore · synced usage</tspan>
+    <tspan x="404" y="376" fill="#B4B4BD">·</tspan><tspan x="520" y="376" text-anchor="end" fill="#58A9FF" font-weight="700">Global rank</tspan><tspan x="528" y="376" fill="#B4B4BD">:</tspan><tspan id="burn_rank_data" x="540" fill="#F5F5F7">#63 of 399 (top 16%)</tspan>
+    <tspan x="404" y="394" fill="#B4B4BD">·</tspan><tspan x="520" y="394" text-anchor="end" fill="#58A9FF" font-weight="700">Lifetime</tspan><tspan x="528" y="394" fill="#B4B4BD">:</tspan><tspan id="burn_lifetime_data" x="540" fill="#F5F5F7">37.64B tokens · est. $26,510 · 291 active days · 8d streak</tspan>
+    <tspan x="404" y="412" fill="#B4B4BD">·</tspan><tspan x="520" y="412" text-anchor="end" fill="#58A9FF" font-weight="700">Day</tspan><tspan x="528" y="412" fill="#B4B4BD">:</tspan><tspan id="burn_today_data" x="540" fill="#F5F5F7">2026-12-13 · 890.1M tokens · est. $459</tspan>
+    <tspan x="404" y="430" fill="#B4B4BD">·</tspan><tspan x="520" y="430" text-anchor="end" fill="#58A9FF" font-weight="700">Week</tspan><tspan x="528" y="430" fill="#B4B4BD">:</tspan><tspan id="burn_week_data" x="540" fill="#F5F5F7">dashboard week · 7.24B tokens · est. $3,119</tspan>
   </text>
 
+  <rect x="770" y="157" width="265" height="8" rx="4" fill="#34343A" />
+  <rect id="oss_progress" x="770" y="157" width="220.48" height="8" rx="4" fill="#58A9FF" />
   <rect x="404" y="448" width="18" height="10" rx="2" fill="#F5F5F7" />
   <rect x="426" y="448" width="18" height="10" rx="2" fill="#FF453A" />
-  <rect x="448" y="448" width="18" height="10" rx="2" fill="#30D158" />
+  <rect x="448" y="448" width="18" height="10" rx="2" fill="#4BD37A" />
   <rect x="470" y="448" width="18" height="10" rx="2" fill="#FFD60A" />
-  <rect x="492" y="448" width="18" height="10" rx="2" fill="#2997FF" />
+  <rect x="492" y="448" width="18" height="10" rx="2" fill="#58A9FF" />
   <rect x="514" y="448" width="18" height="10" rx="2" fill="#BF5AF2" />
   <rect x="536" y="448" width="18" height="10" rx="2" fill="#64D2FF" />
   <rect x="558" y="448" width="18" height="10" rx="2" fill="#1C1C1E" stroke="#3A3A3C" />
-  <text id="github_as_of" x="600" y="448" fill="#8E8E93" font-family="monospace" font-size="8">GitHub · 2026-12-13 02:55:57Z</text>
-  <text id="wbm_as_of" x="600" y="460" fill="#8E8E93" font-family="monospace" font-size="8">WBM · 2026-12-13 02:55:58Z</text>
+  <text id="github_as_of" x="600" y="449" fill="#B4B4BD" font-family="monospace" font-size="10">GitHub · 2026-12-13 02:55:57Z</text>
+  <text id="wbm_as_of" x="600" y="461" fill="#B4B4BD" font-family="monospace" font-size="10">WBM · 2026-12-13 10:29:42Z</text>
 </svg>

@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlencode, urlparse
+from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -224,9 +225,9 @@ def watchlist(data):
         opened[urlparse(url).path.split("/")[1].lower()].append(url)
     active = sum(any(opened[g["owner"].lower()] for g in groups) for groups in pending.values())
     lines = ["#### First-merge watchlist", "",
-             f"**{len(pending)} target groups with 0 merged PRs**. I have "
+             f"**{len(pending)} target groups with 0 merged PRs** · "
              f"**{len(data['first_merge_open_prs'])} open PRs** across {active} of them. "
-             "Select a count to see the live list.", "",
+             "Each count links to a live GitHub search.", "",
              "| Target group | Merged PRs | Open PRs | Selected open PRs |",
              "| :--- | ---: | ---: | :--- |"]
     if not pending:
@@ -251,6 +252,18 @@ def watchlist(data):
     return "\n".join(lines)
 
 
+def update_banner(root, data):
+    """Use the same verified ledger as the README, including above-goal totals."""
+    total, goal = data["total"], data["goal"]
+    repos = len({pr["repo"] for pr in data["external_merge_evidence"]})
+    root.find(".//*[@id='oss_summary']").text = (
+        f"{total:,} merged PRs · {repos:,} repos · {data['public_open_total']:,} open PRs"
+    )
+    root.find(".//*[@id='oss_goal']").text = f"{total:,} / {goal:,}  ·  {total / goal:.1%}"
+    bar = root.find(".//*[@id='oss_progress']")
+    bar.set("width", f"{265 * min(total / goal, 1):.2f}")
+
+
 def render(text, data, stats, today):
     rows = data["external_merge_evidence"]
     total, goal = data["total"], data["goal"]
@@ -258,17 +271,19 @@ def render(text, data, stats, today):
     organizations = sum(o["type"] == "Organization" for o in data["external_owner_evidence"])
     org_total = data["organization_owned_merged_total"]
     summary = (f"**{total} merged pull requests across {repos} upstream repositories** "
-               f"as of {today:%B %d, %Y} (IST). Of these, **{org_total}** landed in repositories "
-               f"owned by **{organizations} GitHub organizations**. The other {total-org_total} "
-               "landed in public repositories maintained by individual accounts.")
+               f"as of {today:%B %d, %Y} (IST). "
+               f"Repositories owned by **{organizations} GitHub organizations** account for {org_total} merges. "
+               f"The other {total-org_total} are in individually owned repositories.")
     text = replace_block(text, "merges", summary + "\n\n" + recent_table(block(text, "merges"), rows))
     months = Counter(datetime.fromisoformat(r["merged_at"].replace("Z", "+00:00")).astimezone(IST)
                      .strftime("%Y-%m") for r in rows)
     companies = {g["company"] for g in data["organizations"]}
     landed = {r["company"] for r in data["merge_evidence"]}
+    remaining = goal - total
+    progress_label = "Goal reached" if remaining <= 0 else f"{remaining} merge{'s' if remaining != 1 else ''} to go"
     status = (f"**{data['company_total']} merged PRs across {len(landed)} of {len(companies)} target groups**. "
               f"The other {total-data['company_total']} merges are in the wider open-source community.\n\n"
-              f"**{total} / {goal} ({total/goal:.1%})** toward my public upstream merge goal. "
+              f"**{total} / {goal} ({total/goal:.1%})** · {progress_label} · "
               f"[{data['public_open_total']} open upstream PRs](https://github.com/search?"
               "q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests)"
               " · [Merge evidence and scope](data/oss-scoreboard.json)")
@@ -284,14 +299,14 @@ def render(text, data, stats, today):
     text = replace_block(text, "owners", owner_table(block(text, "owners"), data, repos))
     public, original = stats["public_repos"], stats["owned_non_fork"]
     inventory = (f"**{public:,} public repositories** · "
-                 f"[{original:,} original projects](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · "
+                 f"[{original:,} non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · "
                  f"[{public-original:,} forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)")
     text = replace_block(text, "inventory", inventory)
     return re.sub(r"issues cover \d{4} to date", f"issues cover {stats['ytd']['year']} to date", text)
 
 
 def main():
-    from update_neofetch import USER, gql
+    from update_neofetch import SVG_PATHS, USER, gql
     scoreboard = ROOT / "data/oss-scoreboard.json"
     readme = ROOT / "README.md"
     stats = json.loads((ROOT / "data/github-snapshot.json").read_text())
@@ -302,6 +317,10 @@ def main():
     updated = render(readme.read_text(), data, stats, today)
     scoreboard.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
     readme.write_text(updated)
+    for path in SVG_PATHS:
+        tree = ET.parse(path)
+        update_banner(tree.getroot(), data)
+        tree.write(path, encoding="utf-8", xml_declaration=True)
     print(f"Verified {len(records)} upstream merges across {len(types)} owners")
 
 
