@@ -2,11 +2,12 @@ name: Update profile stats
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "13,43 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
+      - "README.md"
       - "scripts/update_neofetch.py"
       - "scripts/sync_oss.py"
       - ".github/workflows/neofetch.yml"
@@ -52,13 +53,23 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/oss-scoreboard.json
-          git add banner-dark.svg banner-light.svg trajectory-dark.svg trajectory-light.svg metrics-dark.svg metrics-light.svg README.md data/github-snapshot.json data/whoburnedmore-snapshot.json
-          if git diff --staged --quiet; then
-            echo "No neofetch changes"
-            exit 0
+          # Push both commits together. The README must reference the exact
+          # snapshot commit, even if main moves or a CDN caches a branch URL.
+          git add data/oss-scoreboard.json data/github-snapshot.json data/whoburnedmore-snapshot.json
+          git add banner-dark.svg banner-light.svg trajectory-dark.svg trajectory-light.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "Refresh profile snapshots and rendered statistics"
           fi
-          git commit -m "Sync profile statistics and verified upstream merges"
-          # Preserve concurrent edits. Stop for review if changes conflict.
-          git pull --rebase origin main
+          python - "$(git rev-parse HEAD)" <<'PYTHON'
+          import sys
+          from scripts.update_neofetch import README_PATH, pin_images
+          README_PATH.write_text(pin_images(README_PATH.read_text(), sys.argv[1]))
+          PYTHON
+          python -m unittest discover -s tests
+          git add README.md
+          git diff --cached --check
+          if ! git diff --staged --quiet; then
+            git commit -m "Pin profile images to the matching statistics snapshot"
+          fi
+          # A concurrent main update must not rewrite the pinned commit.
           git push origin HEAD:main

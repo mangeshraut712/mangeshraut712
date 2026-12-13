@@ -127,27 +127,30 @@ class ProfileSyncTests(unittest.TestCase):
         self.assertIn('WBM cached · 2026-10-01 12:00:00Z', text)
         self.assertIn('cached day 2026-10-01', text)
 
-    def test_two_refreshes_in_one_hour_have_distinct_image_urls(self):
-        with tempfile.TemporaryDirectory() as directory:
-            readme = Path(directory) / 'README.md'
-            readme.write_text('<img src="banner-light.svg?v=old" />\n'
-                              '<img src="trajectory-dark.svg?v=old" />')
-            with patch.object(sync, 'README_PATH', readme), patch.object(sync, 'datetime') as clock:
-                clock.now.return_value = datetime(2026, 12, 13, 10, 29, 42, tzinfo=timezone.utc)
-                sync.update_readme_whoburnedmore({})
-                first = readme.read_text().splitlines()
-                clock.now.return_value = datetime(2026, 12, 13, 10, 34, 36, tzinfo=timezone.utc)
-                sync.update_readme_whoburnedmore({})
-                second = readme.read_text().splitlines()
-        for old, new in zip(first, second, strict=True):
-            self.assertNotEqual(old, new)
+    def test_pins_both_themes_and_fallback_to_the_rendered_commit(self):
+        text = sync.README_PATH.read_text()
+        base = "https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/"
+        first = sync.pin_images(text, "a" * 40)
+        second = sync.pin_images(first, "b" * 40)
+        self.assertEqual(second, sync.pin_images(second, "b" * 40))
+        self.assertNotIn(base + "a" * 40, second)
+        for card in ("banner", "trajectory"):
+            for theme, count in (("light", 1), ("dark", 2)):
+                name = f"{card}-{theme}.svg"
+                url = base + "b" * 40 + "/" + name
+                self.assertEqual(second.count(url + '"'), count)
+                legacy = first.replace(base + "a" * 40 + "/" + name, base + "main/" + name + "?v=old")
+                self.assertEqual(sync.pin_images(legacy, "b" * 40), second)
+        self.assertIn("/main/projects-light.svg", second)
+        with self.assertRaises(ValueError):
+            sync.pin_images(text, "main")
+        with self.assertRaises(ValueError):
+            sync.pin_images(text.replace("banner-light.svg", "missing.svg"), "b" * 40)
 
-    def test_update_readme_refreshes_trajectory_table_and_cache_busters(self):
+    def test_update_readme_refreshes_trajectory_table(self):
         with tempfile.TemporaryDirectory() as directory:
             readme = Path(directory) / 'README.md'
             readme.write_text(
-                '<img src="banner-dark.svg?v=old" />\n'
-                '<img src="trajectory-dark.svg?v=old" />\n'
                 "Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-11-17 16:30 IST**:\n\n"
                 '| 2026 activity | Count |\n'
                 '| --- | ---: |\n'
@@ -172,10 +175,7 @@ class ProfileSyncTests(unittest.TestCase):
             }
             with patch.object(sync, 'README_PATH', readme):
                 sync.update_readme(stats)
-                sync.bump_banner_cache_buster('2026111719')
             updated = readme.read_text()
-        self.assertIn('banner-dark.svg?v=2026111719', updated)
-        self.assertIn('trajectory-dark.svg?v=2026111719', updated)
         self.assertIn('collected **2026-11-17 19:00 UTC**', updated)
         self.assertIn('| Contribution-calendar total (YTD) | 6,554 |', updated)
         self.assertIn('| Rolling 1-year calendar contributions | 7,087 |', updated)

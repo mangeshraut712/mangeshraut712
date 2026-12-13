@@ -383,34 +383,19 @@ def write_whoburnedmore_snapshot(burn: dict) -> None:
     WBM_SNAPSHOT_PATH.write_text(json.dumps(payload, indent=2) + "\n")
 
 
-def bump_banner_cache_buster(stamp: str) -> None:
-    """Force GitHub/raw CDN to refetch banner/trajectory/neofetch SVGs after each sync."""
-    if not README_PATH.exists():
-        return
-    text = README_PATH.read_text()
-    text = re.sub(
-        r"((?:banner|trajectory)-(?:dark|light)\.svg|neofetch\.svg)\?v=[^\"\s]+",
-        rf"\1?v={stamp}",
-        text,
-    )
-    README_PATH.write_text(text)
-
-
-def update_readme_whoburnedmore(burn: dict) -> None:
-    """Keep WhoBurnedMore out of README text — stats live in the banner SVG only."""
-    if not README_PATH.exists():
-        return
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S")
-    text = README_PATH.read_text()
-    text2, n = re.subn(
-        r"\n*<!-- whoburnedmore:start -->[\s\S]*?<!-- whoburnedmore:end -->\n*",
-        "\n",
-        text,
-        count=1,
-    )
-    if n:
-        README_PATH.write_text(text2)
-    bump_banner_cache_buster(stamp)
+def pin_images(text: str, revision: str) -> str:
+    """Link the profile to an immutable commit containing the rendered SVGs."""
+    if not re.fullmatch(r"[0-9a-f]{40}", revision):
+        raise ValueError("Expected a full Git commit SHA")
+    base = f"https://raw.githubusercontent.com/{USER}/{USER}/"
+    for card in ("banner", "trajectory"):
+        for theme in ("light", "dark"):
+            name = f"{card}-{theme}.svg"
+            pattern = re.escape(base) + r"(?:main|[0-9a-f]{40})/" + re.escape(name) + r'(?:\?v=[^"\s]+)?'
+            text, count = re.subn(pattern, f"{base}{revision}/{name}", text)
+            if count != (2 if theme == "dark" else 1):
+                raise ValueError(f"Missing or ambiguous image references for {name}")
+    return text
 
 
 def fetch_owned_repos() -> list[dict]:
@@ -909,7 +894,6 @@ def main() -> int:
     except Exception as exc:  # network / payload-shape changes must not block GitHub sync
         print(f"WARNING: WhoBurnedMore sync failed ({exc}); using cached snapshot")
         burn = burn_from_snapshot()
-    update_readme_whoburnedmore(burn)
     update_svgs(stats, burn)
     print("Synced WhoBurnedMore stats:")
     for k in (
