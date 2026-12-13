@@ -3,6 +3,7 @@
 import json
 import re
 import unittest
+from urllib.parse import parse_qs, urlparse
 from xml.etree import ElementTree as ET
 
 from scripts.sync_oss import ROOT, update_banner
@@ -58,3 +59,26 @@ class PresentationTests(unittest.TestCase):
             self.assertEqual(anchors.count(target), 1, target)
         self.assertEqual(readme.count("https://img.shields.io/badge/"), 10)
         self.assertEqual(readme.count("<details>"), readme.count("</details>"))
+
+    def test_owner_rows_link_to_group_history(self):
+        text = (ROOT / "README.md").read_text()
+        owners = text.split("<!-- owners:start -->")[1].split("<!-- owners:end -->")[0]
+        rows = [line for line in owners.splitlines() if line.startswith("| [")]
+        self.assertTrue(rows)
+        for row in rows:
+            first, names, *_ = row.split(" | ")
+            url = urlparse(first.split("](")[1].removesuffix(")"))
+            self.assertEqual(url.path, "/search")
+            query = parse_qs(url.query)["q"][0]
+            self.assertIn("is:merged", query)
+            self.assertIn("author:mangeshraut712", query)
+            self.assertEqual(set(re.findall(r"(?:org|user):([\w-]+)", query)),
+                             set(re.findall(r"`([^`]+)`", names)))
+
+    def test_profile_has_one_entry_per_contact_and_project(self):
+        text = (ROOT / "README.md").read_text()
+        links = re.findall(r'(?:href="|\]\()([^")]+)', text)
+        unique = [url.split("#")[0] for url in links if url.startswith("mailto:")
+                  or url.startswith("https://mangeshraut712.github.io/")
+                  or re.fullmatch(r"https://github.com/mangeshraut712/[^/#]+(?:#.*)?", url)]
+        self.assertEqual(len(unique), len(set(unique)))

@@ -44,7 +44,7 @@
       <rect width="340" height="168" rx="22" fill="#F5F5F7" stroke="#D2D2D7" stroke-width="1"/>
       <rect x="0" y="0" width="6" height="168" rx="3" fill="#0066CC"/>
       <text x="22" y="38" fill="#0066CC" font-size="17" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display',sans-serif" font-weight="700">Codex Insights</text>
-      <text x="22" y="68" fill="#555960" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Turn local Codex sessions into</tspan><tspan x="22" dy="22">a private activity report.</tspan></text>
+      <text x="22" y="68" fill="#555960" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif"><tspan x="22" dy="0">Generate private HTML or JSON</tspan><tspan x="22" dy="22">reports with --local-only.</tspan></text>
       <text x="22" y="140" fill="#1D1D1F" font-size="14" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif" font-weight="600">Developer tools</text>
     </g>
   </a>
