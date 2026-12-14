@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d43d4f5fad5b3247412d5dc69fb92365896fb085/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d43d4f5fad5b3247412d5dc69fb92365896fb085/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d43d4f5fad5b3247412d5dc69fb92365896fb085/banner-dark.svg" />
   </picture>
 </p>
 
@@ -304,9 +304,9 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d43d4f5fad5b3247412d5dc69fb92365896fb085/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d43d4f5fad5b3247412d5dc69fb92365896fb085/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d43d4f5fad5b3247412d5dc69fb92365896fb085/trajectory-dark.svg" />
   </picture>
 </p>
 
