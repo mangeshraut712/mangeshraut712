@@ -191,7 +191,7 @@ def owner_table(text, data, repos):
         # The compact table links to the latest PR. Here link to the full
         # list of merged work, retaining curated labels and descriptions.
         last = f"{recent['repo']} |"
-        if old and old[3] == scope:
+        if old and (old[3] == scope or scope == "Target Company"):
             last = old[4]
             if scope != "Target Company":
                 label = old[0].removeprefix("| [").partition("](")[0]
@@ -263,14 +263,14 @@ def watchlist(data):
 
 def update_banner(root, data):
     """Use the same verified ledger as the README, including above-goal totals."""
-    total, goal = data["total"], data["goal"]
+    total, target, goal = data["total"], data["company_total"], data["goal"]
     repos = len({pr["repo"] for pr in data["external_merge_evidence"]})
     root.find(".//*[@id='oss_summary']").text = (
         f"{total:,} merged PRs · {repos:,} repos · {data['public_open_total']:,} open PRs"
     )
-    root.find(".//*[@id='oss_goal']").text = f"{total:,} / {goal:,}  ·  {total / goal:.1%}"
+    root.find(".//*[@id='oss_goal']").text = f"{target:,} / {goal:,}  ·  {target / goal:.1%}"
     bar = root.find(".//*[@id='oss_progress']")
-    bar.set("width", f"{265 * min(total / goal, 1):.2f}")
+    bar.set("width", f"{265 * min(target / goal, 1):.2f}")
 
 
 def render(text, data, stats, today):
@@ -279,7 +279,7 @@ def render(text, data, stats, today):
     repos = len({r["repo"] for r in rows})
     organizations = sum(o["type"] == "Organization" for o in data["external_owner_evidence"])
     org_total = data["organization_owned_merged_total"]
-    summary = (f"**{total} / {goal} ({total/goal:.1%})** upstream PRs merged across **{repos} repositories** "
+    summary = (f"**{total}** upstream PRs merged across **{repos} repositories** "
                f"as of {today:%B %d, %Y} (IST). "
                f"Repositories owned by **{organizations} GitHub organizations** account for {org_total} merges. "
                f"The other {total-org_total} are in individually owned repositories.")
@@ -288,7 +288,8 @@ def render(text, data, stats, today):
                      .strftime("%Y-%m") for r in rows)
     companies = {g["company"] for g in data["organizations"]}
     landed = {r["company"] for r in data["merge_evidence"]}
-    status = (f"**{data['company_total']} merged PRs across {len(landed)} of {len(companies)} target groups**. "
+    status = (f"**Target merge goal: {data['company_total']} / {goal} ({data['company_total']/goal:.1%})**. "
+              f"Merged PRs across **{len(landed)} of {len(companies)} target groups**. "
               f"The other {total-data['company_total']} merges are in the wider open-source community.\n\n"
               f"[{data['public_open_total']} open upstream PRs](https://github.com/search?"
               "q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests)"

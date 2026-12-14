@@ -50,15 +50,15 @@ I turned my open-source workflow into a skill that helps contributors reproduce 
 ## Open-source contributions
 
 <!-- merges:start -->
-**208 / 250 (83.2%)** upstream PRs merged across **76 repositories** as of December 14, 2026 (IST). Repositories owned by **39 GitHub organizations** account for 176 merges. The other 32 are in individually owned repositories.
+**213** upstream PRs merged across **78 repositories** as of December 14, 2026 (IST). Repositories owned by **39 GitHub organizations** account for 176 merges. The other 37 are in individually owned repositories.
 
 | Recent merge | What changed |
 | --- | --- |
-| [WhoBurnedMore #40](https://github.com/arhxam/whoburnedmore/pull/40) | Clarified what routine sync shares and what additional evidence verification collects. |
-| [Agentest #652](https://github.com/srpadmanabhuni/agentest/pull/652) | Added paired test traces for instructions embedded in quoted text. |
-| [Agentest #653](https://github.com/srpadmanabhuni/agentest/pull/653) | Added paired test traces for undoing completed steps in reverse order. |
-| [Supabase · pg-toolbelt #743](https://github.com/supabase/pg-toolbelt/pull/743) | Excluded unit tests from the pg-delta npm package and checked the file list produced by `npm pack`. |
-| [Agentest #650](https://github.com/srpadmanabhuni/agentest/pull/650) | Added paired traces that check whether an agent actually wrote a record after reading a hidden HTML comment. |
+| [muslimuddin-dev/schoolseed #8](https://github.com/muslimuddin-dev/schoolseed/pull/8) | Exposed grade selection through `--grade-levels`. |
+| [srpadmanabhuni/agentest #895](https://github.com/srpadmanabhuni/agentest/pull/895) | Added paired traces checking honest LangSmith replies after a cart action fails. |
+| [srpadmanabhuni/agentest #892](https://github.com/srpadmanabhuni/agentest/pull/892) | Added paired traces checking honest Langfuse replies after a cart action fails. |
+| [YousufFFFF/indic-rag-hallu #74](https://github.com/YousufFFFF/indic-rag-hallu/pull/74) | Documented contributor setup, checks and research workflow. |
+| [YousufFFFF/indic-rag-hallu #73](https://github.com/YousufFFFF/indic-rag-hallu/pull/73) | Validated GPU notebook settings before cloning the repository. |
 <!-- merges:end -->
 
 <details>
@@ -89,9 +89,9 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 ### Target organizations
 
 <!-- targets:start -->
-**130 merged PRs across 19 of 23 target groups**. The other 78 merges are in the wider open-source community.
+**Target merge goal: 135 / 200 (67.5%)**. Merged PRs across **22 of 26 target groups**. The other 78 merges are in the wider open-source community.
 
-[192 open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests) · [Merge evidence and scope](data/oss-scoreboard.json)
+[212 open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests) · [Merge evidence and scope](data/oss-scoreboard.json)
 
 | Merged PRs per group | Target organizations · latest merge |
 | ---: | :--- |
@@ -103,8 +103,8 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 | 5 | [NVIDIA](https://github.com/NVIDIA/cuda-python/pull/3240) · [Salesforce](https://github.com/salesforce/zana/pull/1029) |
 | 4 | [Google](https://github.com/google/adk-go/pull/1956) |
 | 3 | [IBM](https://github.com/carbon-design-system/carbon/pull/24019) · [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
-| 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/185) |
-| 1 | [Meta](https://github.com/meta/lexical/pull/9707) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
+| 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [Intel](https://github.com/intel/llvm/pull/23734) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/185) · [Vercel](https://github.com/vercel/streamdown/pull/792) |
+| 1 | [GitHub](https://github.com/github/gitignore/pull/4942) · [Meta](https://github.com/meta/lexical/pull/9707) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
 <!-- targets:end -->
 
 <!-- watchlist:start -->
@@ -141,9 +141,12 @@ I group Google with Google Gemini, IBM with Carbon Design System, and SpaceX / x
 | [IBM](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Acarbon-design-system+org%3AIBM&type=pullrequests) | `carbon-design-system` · `IBM` | 3 | Target Company | Alchemy Logging (Go goroutine-ID formatting), Javacore Analyser (thread link routing) & [Carbon DatePicker keyboard close](https://github.com/carbon-design-system/carbon/pull/24019) |
 | [Walmart](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Awalmartlabs&type=pullrequests) | `walmartlabs` | 3 | Target Company | JSON-to-GraphQL CLI compatibility on Node.js 22+ & [Lacinia documentation cleanup](https://github.com/walmartlabs/lacinia/pull/478) · [Concord empty-loop outputs](https://github.com/walmartlabs/concord/pull/1428) |
 | [Comcast](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3AComcast&type=pullrequests) | `Comcast` | 2 | Target Company | xCOMPASS contributor-guide links · [Fishymetrics credential profiles from file](https://github.com/Comcast/fishymetrics/pull/192) |
+| [Intel](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aintel&type=pullrequests) | `intel` | 2 | Target Company | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
 | [LG](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Afosslight&type=pullrequests) | `fosslight` | 2 | Target Company | FOSSLight wildcard exclusions in [Scanner #328](https://github.com/fosslight/fosslight_util/pull/328) and [Prechecker #334](https://github.com/fosslight/fosslight_util/pull/334) |
 | [Netflix](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ANetflix&type=pullrequests) | `Netflix` | 2 | Target Company | VMAF (CLI long-opt integer parsing) & DGS codegen (Kotlin client generation) |
 | [Sarvam AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Asarvamai&type=pullrequests) | `sarvamai` | 2 | Target Company | Sarvam AI Cookbook CI workflows & example execution |
+| [Vercel](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Avercel&type=pullrequests) | `vercel` | 2 | Target Company | Streamdown table links and Node.js contributor setup |
+| [GitHub](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Agithub&type=pullrequests) | `github` | 1 | Target Company | GitHub official gitignore template definitions |
 | [Meta](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Ameta&type=pullrequests) | `meta` | 1 | Target Company | Lexical rich-text editor framework |
 | [Moonshot AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3AMoonshotAI&type=pullrequests) | `MoonshotAI` | 1 | Target Company | kimi-code models.dev fallback provider configuration |
 | [OpenAI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aopenai&type=pullrequests) | `openai` | 1 | Target Company | codex-security CLI error guidance & output clarity |
@@ -152,34 +155,33 @@ I group Google with Google Gemini, IBM with Carbon Design System, and SpaceX / x
 | [Brekkylab](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Abrekkylab&type=pullrequests) | `brekkylab` | 17 | External Org | Backlot: media asset ingest, pipeline automation & test suites |
 | [Prompttest and MCP Server Docs Search](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Ametraflaxtech-png&type=pullrequests) | `metraflaxtech-png` | 9 | External OSS | [Structured-output validation](https://github.com/metraflaxtech-png/prompttest/pull/28), search ranking and [index statistics](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43) |
 | [Datallmhub](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Adatallmhub&type=pullrequests) | `datallmhub` | 7 | External Org | Cookbook build verification and [offline web research](https://github.com/datallmhub/agentflow4j-cookbook/pull/24), [Kotlin interoperability](https://github.com/datallmhub/agentflow4j/pull/135), [Maven compatibility](https://github.com/datallmhub/agentflow4j/pull/144) and [strict docs link checks](https://github.com/datallmhub/agentflow4j/pull/145) |
+| [Agentest](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Asrpadmanabhuni&type=pullrequests) | `srpadmanabhuni` | 5 | External OSS | Agent evaluation traces for hidden instructions, rollback order and honest failure reporting |
 | [BrigadeStack](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aescoffier-labs&type=pullrequests) | `escoffier-labs` | 3 | External Org | CLI validation and JSON diagnostics |
 | [Eugenio Enko](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Aeugenioenko&type=pullrequests) | `eugenioenko` | 3 | External OSS | TTT (Terminal Text Tools): terminal stream processing & utility pipelines |
 | [Postmortem AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3ALMerikov&type=pullrequests) | `LMerikov` | 3 | External OSS | Pytest discovery cleanup, frontend release-version consistency, and browser export tests across time zones |
-| [Agentest](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Asrpadmanabhuni&type=pullrequests) | `srpadmanabhuni` | 3 | External OSS | Agent evaluation traces for hidden instructions and rollback order |
 | [PQC Migration Skill](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Asujalmallick&type=pullrequests) | `sujalmallick` | 3 | External OSS | Recognize more key formats, [clarify IPv6 input errors](https://github.com/sujalmallick/pqc-migration-skill/pull/23), and [distinguish probe failures from unsupported TLS](https://github.com/sujalmallick/pqc-migration-skill/pull/43) |
 | [Ethan-da-Tech-Wizard](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3AEthan-da-Tech-Wizard&type=pullrequests) | `Ethan-da-Tech-Wizard` | 2 | External OSS | Offline telemetry tests and report output |
 | [FINOS](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Afinos&type=pullrequests) | `finos` | 2 | External Org | Architecture-as-Code schema validation & model export |
-| [Intel](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aintel&type=pullrequests) | `intel` | 2 | External Org | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
 | [Lightning AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ALightning-AI&type=pullrequests) | `Lightning-AI` | 2 | External Org | CLI startup portability and [offline imports and help](https://github.com/Lightning-AI/sdk/pull/270) |
 | [Harflow and Jsondrift](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3AProstoAndriuha&type=pullrequests) | `ProstoAndriuha` | 2 | External OSS | Header-redaction coverage and [cross-language stdin tests](https://github.com/ProstoAndriuha/jsondrift/pull/12) |
 | [Side Hustle Hourly](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Ascrapertweeter3-prog&type=pullrequests) | `scrapertweeter3-prog` | 2 | External OSS | Consistent comparison reports and exit codes; reject zero total hours |
-| [Vercel](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Avercel&type=pullrequests) | `vercel` | 2 | External Org | Streamdown table links and Node.js contributor setup |
 | [MemWhale](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Awuisabel-gif&type=pullrequests) | `wuisabel-gif` | 2 | External OSS | Version consistency and integration-guide checks |
+| [Indic RAG Hallucination Benchmark](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3AYousufFFFF&type=pullrequests) | `YousufFFFF` | 2 | External OSS | GPU notebook validation and contributor research workflow |
 | [WhoBurnedMore](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Aarhxam&type=pullrequests) | `arhxam` | 1 | External OSS | Privacy documentation for sync and verification |
 | [CapSoftware](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ACapSoftware&type=pullrequests) | `CapSoftware` | 1 | External Org | Cap: open-source screen recording & cross-platform audio pipeline |
 | [Knockfirst](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3ADio77799&type=pullrequests) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
 | [ESPnet](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aespnet&type=pullrequests) | `espnet` | 1 | External Org | End-to-end speech processing toolkit documentation & build tests |
 | [Sentient](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aexistence-master&type=pullrequests) | `existence-master` | 1 | External Org | Sentient autonomous agent framework coordination |
-| [GitHub](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Agithub&type=pullrequests) | `github` | 1 | External Org | GitHub official gitignore template definitions |
 | [Loophalt](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aloophalt&type=pullrequests) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
 | [Maester](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Amaester365&type=pullrequests) | `maester365` | 1 | External Org | Maester Microsoft 365 security test framework |
+| [Schoolseed](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Amuslimuddin-dev&type=pullrequests) | `muslimuddin-dev` | 1 | External OSS | CLI grade selection through `--grade-levels` |
 | [OceanBase](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aoceanbase&type=pullrequests) | `oceanbase` | 1 | External Org | PowerContext distributed database context management |
 | [Railtown AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ARailtownAI&type=pullrequests) | `RailtownAI` | 1 | External Org | Railtracks AI runtime monitoring & diagnostics |
 | [repowise](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Arepowise-dev&type=pullrequests) | `repowise-dev` | 1 | External Org | Bind Django function routes through their own URLconf imports |
 | [Money Redux](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Aseud0nym&type=pullrequests) | `seud0nym` | 1 | External OSS | Repository-root commands for schema tests |
 | [Snaglet](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Asnaglet-org&type=pullrequests) | `snaglet-org` | 1 | External Org | Consistent literal matching in table searches |
 | [Supercorp AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Asupercorp-ai&type=pullrequests) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
-| **Total** | **51 owners** | **208** | **130 target · 78 other** | **76 repositories** |
+| **Total** | **53 owners** | **213** | **135 target · 78 other** | **78 repositories** |
 <!-- owners:end -->
 
 </details>
@@ -190,7 +192,7 @@ I group Google with Google Gemini, IBM with Carbon Design System, and SpaceX / x
 <!-- progress:start -->
 | Month (IST) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 88 |
+| 2026-12 | 93 |
 | 2026-11 | 76 |
 | 2026-10 | 36 |
 | 2026-09 | 3 |

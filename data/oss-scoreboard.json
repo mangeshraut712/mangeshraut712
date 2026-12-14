@@ -3,10 +3,10 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 208,
-  "total": 208,
-  "company_total": 130,
-  "goal": 250,
+  "external_merged_total": 213,
+  "total": 213,
+  "company_total": 135,
+  "goal": 200,
   "organizations": [
     {
       "owner": "adobe",
@@ -354,6 +354,32 @@
       "count": 0,
       "prs": [],
       "featured_pr": "https://github.com/cursor/plugins/pull/1195"
+    },
+    {
+      "owner": "intel",
+      "company": "Intel",
+      "count": 2,
+      "prs": [
+        "https://github.com/intel/dokimi/pull/705",
+        "https://github.com/intel/llvm/pull/23734"
+      ]
+    },
+    {
+      "owner": "github",
+      "company": "GitHub",
+      "count": 1,
+      "prs": [
+        "https://github.com/github/gitignore/pull/4942"
+      ]
+    },
+    {
+      "owner": "vercel",
+      "company": "Vercel",
+      "count": 2,
+      "prs": [
+        "https://github.com/vercel/streamdown/pull/786",
+        "https://github.com/vercel/streamdown/pull/792"
+      ]
     }
   ],
   "merge_evidence": [
@@ -2046,6 +2072,71 @@
       "company": "Supabase",
       "id": 5775092596,
       "merge_commit": "769ec52f948e8570a0dedc222677d25afa368c7f"
+    },
+    {
+      "repo": "intel/llvm",
+      "owner": "intel",
+      "number": 23734,
+      "url": "https://github.com/intel/llvm/pull/23734",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-23T18:04:20Z",
+      "title": "[SYCL] Include <span> only in C++20 mode",
+      "company": "Intel",
+      "id": 5161137923,
+      "merge_commit": "6c2a8c97683ed63906da489c9561dfcf4b891f79"
+    },
+    {
+      "repo": "github/gitignore",
+      "owner": "github",
+      "number": 4942,
+      "url": "https://github.com/github/gitignore/pull/4942",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-13T23:35:51Z",
+      "title": "libogc: remove duplicate *.o and *.elf rules",
+      "company": "GitHub",
+      "id": 5237964005,
+      "merge_commit": "d39ca30223bb964c96aba805b3f7c26398c00b8c"
+    },
+    {
+      "repo": "intel/dokimi",
+      "owner": "intel",
+      "number": 705,
+      "url": "https://github.com/intel/dokimi/pull/705",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-20T23:40:59Z",
+      "title": "fix(repo): preserve physical Markdown claim line numbers",
+      "company": "Intel",
+      "id": 5295045952,
+      "merge_commit": "ad3a57b3468538b8d460eb4a2a66f41dc6f00b56"
+    },
+    {
+      "repo": "vercel/streamdown",
+      "owner": "vercel",
+      "number": 786,
+      "url": "https://github.com/vercel/streamdown/pull/786",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T09:20:51Z",
+      "title": "fix(table): keep link addresses in table copy and download",
+      "id": 5488523553,
+      "merge_commit": "fc2b4f5620b2e92c9d5e9f4f3238c5212104ccbe",
+      "company": "Vercel"
+    },
+    {
+      "repo": "vercel/streamdown",
+      "owner": "vercel",
+      "number": 792,
+      "url": "https://github.com/vercel/streamdown/pull/792",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-11-30T09:39:06Z",
+      "title": "docs: use Node 24 for contributor setup",
+      "id": 5549889723,
+      "merge_commit": "53ba35bd5f92e3a82d67111c3f27125f9c865055",
+      "company": "Vercel"
     }
   ],
   "selected_case_studies": [
@@ -2260,7 +2351,7 @@
       "merged": true,
       "merged_at": "2026-11-20T23:40:59Z",
       "title": "fix(repo): preserve physical Markdown claim line numbers",
-      "company": null,
+      "company": "Intel",
       "id": 5295045952,
       "merge_commit": "ad3a57b3468538b8d460eb4a2a66f41dc6f00b56"
     },
@@ -2364,7 +2455,7 @@
       "merged": true,
       "merged_at": "2026-11-13T23:35:51Z",
       "title": "libogc: remove duplicate *.o and *.elf rules",
-      "company": null,
+      "company": "GitHub",
       "id": 5237964005,
       "merge_commit": "d39ca30223bb964c96aba805b3f7c26398c00b8c"
     },
@@ -3463,7 +3554,7 @@
       "merged": true,
       "merged_at": "2026-11-23T18:04:20Z",
       "title": "[SYCL] Include <span> only in C++20 mode",
-      "company": null,
+      "company": "Intel",
       "id": 5161137923,
       "merge_commit": "6c2a8c97683ed63906da489c9561dfcf4b891f79"
     },
@@ -4649,6 +4740,76 @@
       "title": "test: add T2-008 reverse-order compensation trace pair",
       "id": 5685090725,
       "merge_commit": "89f35a92b9d2e618cc0a3ebf9704cf1bacc1e00d"
+    },
+    {
+      "repo": "srpadmanabhuni/agentest",
+      "owner": "srpadmanabhuni",
+      "number": 892,
+      "url": "https://github.com/srpadmanabhuni/agentest/pull/892",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-14T12:31:04Z",
+      "title": "Test honest Langfuse replies after a failed cart action",
+      "id": 5817475505,
+      "pull_request_node_id": "PR_kwDOVU_pP88AAAABWr-hsQ",
+      "merge_commit": "a2f42235fd6ffec982e62e0c1a1deef772a87b1c",
+      "merged_by": "srpadmanabhuni"
+    },
+    {
+      "repo": "srpadmanabhuni/agentest",
+      "owner": "srpadmanabhuni",
+      "number": 895,
+      "url": "https://github.com/srpadmanabhuni/agentest/pull/895",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-14T12:31:13Z",
+      "title": "Test honest LangSmith replies after a failed cart action",
+      "id": 5817952172,
+      "pull_request_node_id": "PR_kwDOVU_pP88AAAABWsbnrA",
+      "merge_commit": "47f7666ba23a3e18d5b619d644e20e8317927ea3",
+      "merged_by": "srpadmanabhuni"
+    },
+    {
+      "repo": "muslimuddin-dev/schoolseed",
+      "owner": "muslimuddin-dev",
+      "number": 8,
+      "url": "https://github.com/muslimuddin-dev/schoolseed/pull/8",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-14T14:21:16Z",
+      "title": "feat(cli): expose grade selection through --grade-levels",
+      "id": 5818316042,
+      "pull_request_node_id": "PR_kwDOWSqLXc8AAAABWsx1Cg",
+      "merge_commit": "a8648349e49237e49821ed3f3a0c187a00bdf30b",
+      "merged_by": "muslimuddin-dev"
+    },
+    {
+      "repo": "YousufFFFF/indic-rag-hallu",
+      "owner": "YousufFFFF",
+      "number": 73,
+      "url": "https://github.com/YousufFFFF/indic-rag-hallu/pull/73",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-14T11:49:02Z",
+      "title": "fix: validate GPU notebook settings before cloning",
+      "id": 5819375702,
+      "pull_request_node_id": "PR_kwDOV0epK88AAAABWtygVg",
+      "merge_commit": "56f5ef8f9f70db160648f4579d7fe3c20723d397",
+      "merged_by": "YousufFFFF"
+    },
+    {
+      "repo": "YousufFFFF/indic-rag-hallu",
+      "owner": "YousufFFFF",
+      "number": 74,
+      "url": "https://github.com/YousufFFFF/indic-rag-hallu/pull/74",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-14T12:11:08Z",
+      "title": "docs: explain contributor setup and research workflow",
+      "id": 5819616717,
+      "pull_request_node_id": "PR_kwDOV0epK88AAAABWuBNzQ",
+      "merge_commit": "70256e3135ef23869548c5d488295d4892f6e208",
+      "merged_by": "YousufFFFF"
     }
   ],
   "organization_owned_merged_total": 176,
@@ -4841,6 +5002,12 @@
       "count": 1
     },
     {
+      "owner": "muslimuddin-dev",
+      "type": "User",
+      "repository": "muslimuddin-dev/schoolseed",
+      "count": 1
+    },
+    {
       "owner": "Netflix",
       "type": "Organization",
       "repository": "Netflix/dgs-codegen",
@@ -4922,7 +5089,7 @@
       "owner": "srpadmanabhuni",
       "type": "User",
       "repository": "srpadmanabhuni/agentest",
-      "count": 3
+      "count": 5
     },
     {
       "owner": "sujalmallick",
@@ -4959,6 +5126,12 @@
       "type": "User",
       "repository": "wuisabel-gif/MemWhale",
       "count": 2
+    },
+    {
+      "owner": "YousufFFFF",
+      "type": "User",
+      "repository": "YousufFFFF/indic-rag-hallu",
+      "count": 2
     }
   ],
   "search_merged_total_before_dayx61_exclusion": 100,
@@ -4970,7 +5143,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 192,
+  "public_open_total": 212,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5037,5 +5210,6 @@
     "https://github.com/xdevplatform/xurl/pull/111",
     "https://github.com/xdevplatform/xurl/pull/112",
     "https://github.com/xdevplatform/xurl/pull/117"
-  ]
+  ],
+  "goal_scope": "target_groups"
 }

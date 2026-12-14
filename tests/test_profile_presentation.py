@@ -27,14 +27,15 @@ class PresentationTests(unittest.TestCase):
 
     def test_progress_caps_the_bar_but_keeps_the_actual_count(self):
         root = ET.parse(ROOT / "banner-light.svg").getroot()
-        for total, width in [(0, 0), (125, 132.5), (250, 265), (251, 265)]:
-            data = dict(total=total, goal=250, public_open_total=3,
-                        external_merge_evidence=[{"repo": "org/repo"}] * total)
+        for target, width in [(0, 0), (100, 132.5), (135, 178.88), (200, 265), (201, 265)]:
+            # Wider-community merges must not advance the target-only goal.
+            data = dict(total=1000 + target, company_total=target, goal=200, public_open_total=3,
+                        external_merge_evidence=[{"repo": "org/repo"}])
             update_banner(root, data)
             self.assertEqual(float(root.find(".//*[@id='oss_progress']").get("width")), width)
             goal = root.find(".//*[@id='oss_goal']").text
-            self.assertIn(f"{total} / 250", goal)
-            self.assertIn(f"{total / 250:.1%}", goal)
+            self.assertIn(f"{target} / 200", goal)
+            self.assertIn(f"{target / 200:.1%}", goal)
 
     def test_readme_theme_pairs_have_the_same_text(self):
         readme = (ROOT / "README.md").read_text()

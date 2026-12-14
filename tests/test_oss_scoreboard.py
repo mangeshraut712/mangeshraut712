@@ -121,9 +121,10 @@ class OssScoreboardTests(unittest.TestCase):
         self.assertEqual(visible, {name: len(rows) for name, rows in expected.items()})
 
     def test_readme_goal_matches_snapshot(self):
-        total, goal = self.data["total"], self.data["goal"]
-        self.assertIn(f"{total} / {goal}", self.readme)
-        self.assertIn(f"{100 * total / goal:.1f}%", self.readme)
+        total, target, goal = self.data["total"], self.data["company_total"], self.data["goal"]
+        self.assertEqual(self.data["goal_scope"], "target_groups")
+        self.assertIn(f"Target merge goal: {target} / {goal}", self.readme)
+        self.assertIn(f"{100 * target / goal:.1f}%", self.readme)
         external_total = self.data["external_merged_total"]
         self.assertGreaterEqual(external_total, total)
 
