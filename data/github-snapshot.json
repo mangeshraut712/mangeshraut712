@@ -5,7 +5,7 @@
   "created_at": "2021-11-27",
   "location": "Pune \u00b7 Philadelphia",
   "bio": "Building production systems: speech VAD \u00b7 RAG eval \u00b7 agents \u00b7 full-stack | Open to Software Engineer roles (Pune \u00b7 Philadelphia \u00b7 remote)",
-  "public_repos": 189,
+  "public_repos": 138,
   "owned_non_fork": 47,
   "stars_on_owned": 15,
   "forks_on_owned": 5,
@@ -63,5 +63,7 @@
         "supabase"
       ]
     }
-  }
+  },
+  "inventory_synced_at": "2026-12-14T18:38:41.946741+00:00",
+  "inventory_source": "Connected GitHub owner inventory after confirmed external fork cleanup; other fields retain their original synced_at until the hosted refresh."
 }

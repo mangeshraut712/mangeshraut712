@@ -50,48 +50,15 @@ I turned my open-source workflow into a skill that helps contributors reproduce 
 ## Open-source contributions
 
 <!-- merges:start -->
-**213** upstream PRs merged across **78 repositories** as of December 14, 2026 (IST). Repositories owned by **39 GitHub organizations** account for 176 merges. The other 37 are in individually owned repositories.
-
-| Recent merge | What changed |
-| --- | --- |
-| [muslimuddin-dev/schoolseed #8](https://github.com/muslimuddin-dev/schoolseed/pull/8) | Exposed grade selection through `--grade-levels`. |
-| [srpadmanabhuni/agentest #895](https://github.com/srpadmanabhuni/agentest/pull/895) | Added paired traces checking honest LangSmith replies after a cart action fails. |
-| [srpadmanabhuni/agentest #892](https://github.com/srpadmanabhuni/agentest/pull/892) | Added paired traces checking honest Langfuse replies after a cart action fails. |
-| [YousufFFFF/indic-rag-hallu #74](https://github.com/YousufFFFF/indic-rag-hallu/pull/74) | Documented contributor setup, checks and research workflow. |
-| [YousufFFFF/indic-rag-hallu #73](https://github.com/YousufFFFF/indic-rag-hallu/pull/73) | Validated GPU notebook settings before cloning the repository. |
+Verified contributions across **45 target repositories**, as of December 15, 2026 (IST). Current contribution work is limited to these target groups.
 <!-- merges:end -->
-
-<details>
-<summary><b>Selected engineering impact</b></summary>
-
-#### Google · ADK-Go · Replay code and output across model providers
-
-I preserved code and output as labeled text when converting Gemini history to OpenAI requests. Tests check the order of text, images and code in both request formats, including empty code blocks. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/adk-go-history.html) · [Merged PR #1956](https://github.com/google/adk-go/pull/1956) · [Chat Completions tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/completions/request_test.go) · [Responses tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/responses/request_test.go).
-
-#### Microsoft · Semantic Kernel · Validate the path the HTTP client will request
-
-The URL allowlist and the HTTP client could interpret the same path differently. I aligned validation with path normalization. Runner tests check that rejected destinations trigger neither authentication nor an outbound request, and validator tests cover allowed paths. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/semantic-kernel-url-policy.html) · [Merged PR #14668](https://github.com/microsoft/semantic-kernel/pull/14668) · [Validator tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_server_url_validator.py) · [Runner tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_openapi_runner.py).
-
-#### AWS Labs · PostgreSQL MCP · Keep database connections on the serving event loop
-
-Startup succeeded but the first query could fail because the pool belonged to a closed event loop. I moved validation and cleanup into the server lifespan. Tests with database doubles check the first query after startup and shutdown when a connection stalls. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/postgres-mcp-event-loop.html) · [Merged PR #4846](https://github.com/awslabs/mcp/pull/4846) · [Regression tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_server_error_handling.py) · [Cleanup tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_db_connection_map.py).
-
-#### IBM · Alchemy Logging · Keep concurrent Go logs aligned
-
-Log columns shifted when a goroutine ID gained a digit. I padded the header to the widest ID seen so far and updated that width atomically. Tests check the emitted header as ID widths grow and shrink, and verify that resetting the logger clears the width. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/alchemy-go-log-headers.html) · [Merged PR #807](https://github.com/IBM/alchemy-logging/pull/807) · [Regression tests](https://github.com/IBM/alchemy-logging/blob/c22f4d658b2eaa96654a2508cdd0fd8b039d68ca/src/go/alog/alog_test.go).
-
-#### Salesforce · AgentScript · Preserve the handoff after an action
-
-I fixed a compiler case that dropped a topic transition after a tool action. The test checks both the next topic and the emitted handoff. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/agentscript-topic-handoff.html) · [Merged PR #106](https://github.com/salesforce/agentscript/pull/106) · [Conditionals tests](https://github.com/salesforce/agentscript/blob/22fc597122db8c0bfc5f5e5e6d1f91645080c26f/packages/compiler/test/conditionals.test.ts).
-
-</details>
 
 ### Target organizations
 
 <!-- targets:start -->
-**Target merge goal: 135 / 200 (67.5%)**. Merged PRs across **22 of 26 target groups**. The other 78 merges are in the wider open-source community.
+**Target merge goal: 135 / 200 (67.5%)**. Merged PRs across **22 of 26 target groups**.
 
-[212 open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests) · [Merge evidence and scope](data/oss-scoreboard.json)
+**160 open target PRs** · [Merge evidence and scope](data/oss-scoreboard.json)
 
 | Merged PRs per group | Target organizations · latest merge |
 | ---: | :--- |
@@ -121,91 +88,42 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 <!-- watchlist:end -->
 
 <details>
-<summary><b>Explore repositories and merged work</b></summary>
+<summary><b>Selected engineering impact</b></summary>
 
-#### By company group and open-source organization
+#### Google · ADK-Go · Replay code and output across model providers
 
-I group Google with Google Gemini, IBM with Carbon Design System, and SpaceX / xAI with X and Cursor. I count each public upstream PR once. The [merge search](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests) excludes my own repositories, dayx61, Roojool and Hugging Face.
+I preserved code and output as labeled text when converting Gemini history to OpenAI requests. Tests check the order of text, images and code in both request formats, including empty code blocks. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/adk-go-history.html) · [Merged PR #1956](https://github.com/google/adk-go/pull/1956) · [Chat Completions tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/completions/request_test.go) · [Responses tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/responses/request_test.go).
 
-<!-- owners:start -->
-| Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |
-| :--- | :--- | ---: | :---: | :--- |
-| [Amazon/AWS](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aawslabs&type=pullrequests) | `awslabs` | 56 | Target Company | MCP, Stickler, Social Messaging Agent Runtime Toolkit & Visual Asset Management System |
-| [Microsoft](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Amicrosoft&type=pullrequests) | `microsoft` | 15 | Target Company | Playwright docs, [Semantic Kernel](https://github.com/microsoft/semantic-kernel/pull/14668), [physical-ai-toolchain](https://github.com/microsoft/physical-ai-toolchain/pull/2071), [WinApp CLI](https://github.com/microsoft/winappCli/pull/1258), hve-core, winget-pkgs & [jbpf](https://github.com/microsoft/jbpf/pull/136), and [SandDance embed snapshot reset](https://github.com/microsoft/SandDance/pull/870) |
-| [AMD](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aamd&type=pullrequests) | `amd` | 12 | Target Company | GAIA memory bootstrap confidence parsing and [cached chat attachment removal](https://github.com/amd/gaia/pull/9560) and [feature downgrade notices](https://github.com/amd/gaia/pull/9668) |
-| [Apple](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aapple&type=pullrequests) | `apple` | 8 | Target Company | Pkl IntelliJ CLI runner, password-manager resources & JSON schemas |
-| [Adobe](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aadobe&type=pullrequests) | `adobe` | 6 | Target Company | React Aria / Spectrum: form validation, CheckboxGroup, ComboBox selection & locale dates |
-| [NVIDIA](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ANVIDIA&type=pullrequests) | `NVIDIA` | 5 | Target Company | CUDA Python test harness & TensorRT tooling/CI integration |
-| [Salesforce](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Asalesforce&type=pullrequests) | `salesforce` | 5 | Target Company | [AgentScript](https://github.com/salesforce/agentscript/pull/106) post-action transition compiler handoff, Zana Windows npm Claude provider, [Evalon sender identity](https://github.com/salesforce/evalon/pull/28) & [Zana UTF-8 locale parity](https://github.com/salesforce/zana/pull/1016); [Zana PDF download fallback](https://github.com/salesforce/zana/pull/1029) |
-| [Google](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Agoogle+org%3Agoogle-gemini&type=pullrequests) | `google` · `google-gemini` | 4 | Target Company | [ADK Go](https://github.com/google/adk-go/pull/1956), sbsim BUILD cleanup & [Gemini cookbook](https://github.com/google-gemini/cookbook/pull/1449) |
-| [IBM](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Acarbon-design-system+org%3AIBM&type=pullrequests) | `carbon-design-system` · `IBM` | 3 | Target Company | Alchemy Logging (Go goroutine-ID formatting), Javacore Analyser (thread link routing) & [Carbon DatePicker keyboard close](https://github.com/carbon-design-system/carbon/pull/24019) |
-| [Walmart](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Awalmartlabs&type=pullrequests) | `walmartlabs` | 3 | Target Company | JSON-to-GraphQL CLI compatibility on Node.js 22+ & [Lacinia documentation cleanup](https://github.com/walmartlabs/lacinia/pull/478) · [Concord empty-loop outputs](https://github.com/walmartlabs/concord/pull/1428) |
-| [Comcast](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3AComcast&type=pullrequests) | `Comcast` | 2 | Target Company | xCOMPASS contributor-guide links · [Fishymetrics credential profiles from file](https://github.com/Comcast/fishymetrics/pull/192) |
-| [Intel](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aintel&type=pullrequests) | `intel` | 2 | Target Company | Dokimi Markdown diagnostics & [LLVM SYCL C++20 header compatibility](https://github.com/intel/llvm/pull/23734) |
-| [LG](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Afosslight&type=pullrequests) | `fosslight` | 2 | Target Company | FOSSLight wildcard exclusions in [Scanner #328](https://github.com/fosslight/fosslight_util/pull/328) and [Prechecker #334](https://github.com/fosslight/fosslight_util/pull/334) |
-| [Netflix](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ANetflix&type=pullrequests) | `Netflix` | 2 | Target Company | VMAF (CLI long-opt integer parsing) & DGS codegen (Kotlin client generation) |
-| [Sarvam AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Asarvamai&type=pullrequests) | `sarvamai` | 2 | Target Company | Sarvam AI Cookbook CI workflows & example execution |
-| [Vercel](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Avercel&type=pullrequests) | `vercel` | 2 | Target Company | Streamdown table links and Node.js contributor setup |
-| [GitHub](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Agithub&type=pullrequests) | `github` | 1 | Target Company | GitHub official gitignore template definitions |
-| [Meta](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Ameta&type=pullrequests) | `meta` | 1 | Target Company | Lexical rich-text editor framework |
-| [Moonshot AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3AMoonshotAI&type=pullrequests) | `MoonshotAI` | 1 | Target Company | kimi-code models.dev fallback provider configuration |
-| [OpenAI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aopenai&type=pullrequests) | `openai` | 1 | Target Company | codex-security CLI error guidance & output clarity |
-| [Samsung](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ASamsung&type=pullrequests) | `Samsung` | 1 | Target Company | CredSweeper credential scanner install-guide documentation |
-| [Supabase](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Asupabase&type=pullrequests) | `supabase` | 1 | Target Company | Exclude unit tests from the pg-delta npm package |
-| [Brekkylab](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Abrekkylab&type=pullrequests) | `brekkylab` | 17 | External Org | Backlot: media asset ingest, pipeline automation & test suites |
-| [Prompttest and MCP Server Docs Search](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Ametraflaxtech-png&type=pullrequests) | `metraflaxtech-png` | 9 | External OSS | [Structured-output validation](https://github.com/metraflaxtech-png/prompttest/pull/28), search ranking and [index statistics](https://github.com/metraflaxtech-png/mcp-server-docs-search/pull/43) |
-| [Datallmhub](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Adatallmhub&type=pullrequests) | `datallmhub` | 7 | External Org | Cookbook build verification and [offline web research](https://github.com/datallmhub/agentflow4j-cookbook/pull/24), [Kotlin interoperability](https://github.com/datallmhub/agentflow4j/pull/135), [Maven compatibility](https://github.com/datallmhub/agentflow4j/pull/144) and [strict docs link checks](https://github.com/datallmhub/agentflow4j/pull/145) |
-| [Agentest](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Asrpadmanabhuni&type=pullrequests) | `srpadmanabhuni` | 5 | External OSS | Agent evaluation traces for hidden instructions, rollback order and honest failure reporting |
-| [BrigadeStack](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aescoffier-labs&type=pullrequests) | `escoffier-labs` | 3 | External Org | CLI validation and JSON diagnostics |
-| [Eugenio Enko](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Aeugenioenko&type=pullrequests) | `eugenioenko` | 3 | External OSS | TTT (Terminal Text Tools): terminal stream processing & utility pipelines |
-| [Postmortem AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3ALMerikov&type=pullrequests) | `LMerikov` | 3 | External OSS | Pytest discovery cleanup, frontend release-version consistency, and browser export tests across time zones |
-| [PQC Migration Skill](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Asujalmallick&type=pullrequests) | `sujalmallick` | 3 | External OSS | Recognize more key formats, [clarify IPv6 input errors](https://github.com/sujalmallick/pqc-migration-skill/pull/23), and [distinguish probe failures from unsupported TLS](https://github.com/sujalmallick/pqc-migration-skill/pull/43) |
-| [Ethan-da-Tech-Wizard](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3AEthan-da-Tech-Wizard&type=pullrequests) | `Ethan-da-Tech-Wizard` | 2 | External OSS | Offline telemetry tests and report output |
-| [FINOS](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Afinos&type=pullrequests) | `finos` | 2 | External Org | Architecture-as-Code schema validation & model export |
-| [Lightning AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ALightning-AI&type=pullrequests) | `Lightning-AI` | 2 | External Org | CLI startup portability and [offline imports and help](https://github.com/Lightning-AI/sdk/pull/270) |
-| [Harflow and Jsondrift](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3AProstoAndriuha&type=pullrequests) | `ProstoAndriuha` | 2 | External OSS | Header-redaction coverage and [cross-language stdin tests](https://github.com/ProstoAndriuha/jsondrift/pull/12) |
-| [Side Hustle Hourly](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Ascrapertweeter3-prog&type=pullrequests) | `scrapertweeter3-prog` | 2 | External OSS | Consistent comparison reports and exit codes; reject zero total hours |
-| [MemWhale](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Awuisabel-gif&type=pullrequests) | `wuisabel-gif` | 2 | External OSS | Version consistency and integration-guide checks |
-| [Indic RAG Hallucination Benchmark](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3AYousufFFFF&type=pullrequests) | `YousufFFFF` | 2 | External OSS | GPU notebook validation and contributor research workflow |
-| [WhoBurnedMore](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Aarhxam&type=pullrequests) | `arhxam` | 1 | External OSS | Privacy documentation for sync and verification |
-| [CapSoftware](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ACapSoftware&type=pullrequests) | `CapSoftware` | 1 | External Org | Cap: open-source screen recording & cross-platform audio pipeline |
-| [Knockfirst](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3ADio77799&type=pullrequests) | `Dio77799` | 1 | External OSS | Discover translated policy files without crowding out primary policies |
-| [ESPnet](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aespnet&type=pullrequests) | `espnet` | 1 | External Org | End-to-end speech processing toolkit documentation & build tests |
-| [Sentient](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aexistence-master&type=pullrequests) | `existence-master` | 1 | External Org | Sentient autonomous agent framework coordination |
-| [Loophalt](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aloophalt&type=pullrequests) | `loophalt` | 1 | External Org | Static-analysis detection accuracy |
-| [Maester](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Amaester365&type=pullrequests) | `maester365` | 1 | External Org | Maester Microsoft 365 security test framework |
-| [Schoolseed](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Amuslimuddin-dev&type=pullrequests) | `muslimuddin-dev` | 1 | External OSS | CLI grade selection through `--grade-levels` |
-| [OceanBase](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Aoceanbase&type=pullrequests) | `oceanbase` | 1 | External Org | PowerContext distributed database context management |
-| [Railtown AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3ARailtownAI&type=pullrequests) | `RailtownAI` | 1 | External Org | Railtracks AI runtime monitoring & diagnostics |
-| [repowise](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Arepowise-dev&type=pullrequests) | `repowise-dev` | 1 | External Org | Bind Django function routes through their own URLconf imports |
-| [Money Redux](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+user%3Aseud0nym&type=pullrequests) | `seud0nym` | 1 | External OSS | Repository-root commands for schema tests |
-| [Snaglet](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Asnaglet-org&type=pullrequests) | `snaglet-org` | 1 | External Org | Consistent literal matching in table searches |
-| [Supercorp AI](https://github.com/search?q=is%3Apr+is%3Amerged+is%3Apublic+author%3Amangeshraut712+org%3Asupercorp-ai&type=pullrequests) | `supercorp-ai` | 1 | External Org | Supergateway Docker runtime upgrade to Node.js 24 |
-| **Total** | **53 owners** | **213** | **135 target · 78 other** | **78 repositories** |
-<!-- owners:end -->
+#### Microsoft · Semantic Kernel · Validate the path the HTTP client will request
+
+The URL allowlist and the HTTP client could interpret the same path differently. I aligned validation with path normalization. Runner tests check that rejected destinations trigger neither authentication nor an outbound request, and validator tests cover allowed paths. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/semantic-kernel-url-policy.html) · [Merged PR #14668](https://github.com/microsoft/semantic-kernel/pull/14668) · [Validator tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_server_url_validator.py) · [Runner tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_openapi_runner.py).
+
+#### AWS Labs · PostgreSQL MCP · Keep database connections on the serving event loop
+
+Startup succeeded but the first query could fail because the pool belonged to a closed event loop. I moved validation and cleanup into the server lifespan. Tests with database doubles check the first query after startup and shutdown when a connection stalls. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/postgres-mcp-event-loop.html) · [Merged PR #4846](https://github.com/awslabs/mcp/pull/4846) · [Regression tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_server_error_handling.py) · [Cleanup tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_db_connection_map.py).
+
+#### IBM · Alchemy Logging · Keep concurrent Go logs aligned
+
+Log columns shifted when a goroutine ID gained a digit. I padded the header to the widest ID seen so far and updated that width atomically. Tests check the emitted header as ID widths grow and shrink, and verify that resetting the logger clears the width. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/alchemy-go-log-headers.html) · [Merged PR #807](https://github.com/IBM/alchemy-logging/pull/807) · [Regression tests](https://github.com/IBM/alchemy-logging/blob/c22f4d658b2eaa96654a2508cdd0fd8b039d68ca/src/go/alog/alog_test.go).
+
+#### Salesforce · AgentScript · Preserve the handoff after an action
+
+I fixed a compiler case that dropped a topic transition after a tool action. The test checks both the next topic and the emitted handoff. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/agentscript-topic-handoff.html) · [Merged PR #106](https://github.com/salesforce/agentscript/pull/106) · [Conditionals tests](https://github.com/salesforce/agentscript/blob/22fc597122db8c0bfc5f5e5e6d1f91645080c26f/packages/compiler/test/conditionals.test.ts).
 
 </details>
 
 <details>
-<summary><b>Merge history by month and top five repositories</b></summary>
+<summary><b>Target merge history by month</b></summary>
 
 <!-- progress:start -->
 | Month (IST) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 93 |
-| 2026-11 | 76 |
-| 2026-10 | 36 |
+| 2026-12 | 36 |
+| 2026-11 | 72 |
+| 2026-10 | 19 |
 | 2026-09 | 3 |
 | 2026-08 | 3 |
 | 2026-07 | 2 |
-
-| Top five upstream repositories | Merged PRs |
-| --- | ---: |
-| [awslabs/visual-asset-management-system](https://github.com/awslabs/visual-asset-management-system/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 36 |
-| [brekkylab/backlot](https://github.com/brekkylab/backlot/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 17 |
-| [amd/gaia](https://github.com/amd/gaia/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 12 |
-| [awslabs/stickler](https://github.com/awslabs/stickler/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 10 |
-| [microsoft/physical-ai-toolchain](https://github.com/microsoft/physical-ai-toolchain/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | 8 |
 <!-- progress:end -->
 
 </details>
@@ -311,7 +229,7 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 </p>
 
 <!-- inventory:start -->
-**189 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [142 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
+**138 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [91 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
 <!-- inventory:end -->
 
 <details>

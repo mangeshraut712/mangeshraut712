@@ -116,6 +116,9 @@ def reconcile(data, records, types, today, opened):
     merged_groups = {r["company"] for r in company_rows}
     watched = {name for name, g in targets.items() if g["company"] not in merged_groups}
     data["public_open_total"] = len(opened)
+    data["target_open_prs"] = sorted(
+        url for url in opened if urlparse(url).path.split("/")[1].lower() in targets
+    )
     data["first_merge_open_prs"] = sorted(
         url for url in opened if urlparse(url).path.split("/")[1].lower() in watched
     )
@@ -133,80 +136,6 @@ def replace_block(text, name, body):
     if text.count(start) != 1 or text.count(end) != 1 or text.index(start) >= text.index(end):
         raise ValueError(f"Missing or ambiguous README section: {name}")
     return text.split(start)[0] + start + "\n" + body + "\n" + end + text.split(end)[1]
-
-
-def block(text, name):
-    return text.partition(f"<!-- {name}:start -->")[2].partition(f"<!-- {name}:end -->")[0]
-
-
-def recent_table(text, rows):
-    # Retain hand-written explanations while the corresponding PR is in the top five.
-    previous = {}
-    for line in text.splitlines():
-        match = re.match(r"^\| \[.*?\]\((https://github.com/[^)]+/pull/\d+)\) \| ", line)
-        if match:
-            previous[match[1]] = line
-    lines = ["| Recent merge | What changed |", "| --- | --- |"]
-    for row in sorted(rows, key=lambda r: (r["merged_at"], r["id"]), reverse=True)[:5]:
-        url = row["url"]
-        title = re.sub(r"[^\w .,!?-]", lambda m: f"&#{ord(m[0])};", " ".join(row["title"].split()))
-        lines.append(previous.get(url, f"| [{row['repo']} #{row['number']}]({url}) | {title} |"))
-    return "\n".join(lines)
-
-
-def owner_table(text, data, repos):
-    # Preserve curated descriptions and links, but always derive groups and counts
-    # from the evidence. An owner's first merge moves the whole group off the watchlist.
-    previous = {}
-    for line in text.splitlines():
-        if line.startswith("| ["):
-            cells = line.split(" | ")
-            names = re.findall(r"`([^`]+)`", cells[1])
-            if not names or len(cells) != 5:
-                raise ValueError("Invalid owner row")
-            for name in names:
-                previous[name.lower()] = cells
-    targets = {g["owner"]: g["company"] for g in data["organizations"]}
-    types = {o["owner"]: o["type"] for o in data["external_owner_evidence"]}
-    grouped = defaultdict(list)
-    for pr in data["external_merge_evidence"]:
-        name = pr["owner"]
-        if name in targets:
-            key = ("Target Company", targets[name])
-        else:
-            key = ("External Org" if types[name] == "Organization" else "External OSS", name)
-        grouped[key].append(pr)
-    lines = ["| Organization / Company | GitHub Owner | Merged | Scope | Repositories & Focus |",
-             "| :--- | :--- | ---: | :---: | :--- |"]
-
-    def ordering(item):
-        (scope, label), rows = item
-        return (scope != "Target Company", -len(rows), label.lower())
-
-    for (scope, label), rows in sorted(grouped.items(), key=ordering):
-        names = sorted({r["owner"] for r in rows}, key=str.lower)
-        owners = " · ".join(f"`{name}`" for name in names)
-        recent = max(rows, key=lambda r: (r["merged_at"], r["id"]))
-        old = next((previous[n.lower()] for n in names if n.lower() in previous), None)
-        # The compact table links to the latest PR. Here link to the full
-        # list of merged work, retaining curated labels and descriptions.
-        last = f"{recent['repo']} |"
-        if old and (old[3] == scope or scope == "Target Company"):
-            last = old[4]
-            if scope != "Target Company":
-                label = old[0].removeprefix("| [").partition("](")[0]
-        filters = " ".join(
-            f"org:{name}" if types[name] == "Organization" else f"user:{name}"
-            for name in names
-        )
-        query = f"is:pr is:merged is:public author:mangeshraut712 {filters}"
-        search = "https://github.com/search?" + urlencode({"q": query, "type": "pullrequests"})
-        first = f"| [{label}]({search})"
-        lines.append(" | ".join([first, owners, str(len(rows)), scope, last]))
-    total, target = data["total"], data["company_total"]
-    lines.append(f"| **Total** | **{len(types)} owners** | **{total}** | "
-                 f"**{target} target · {total-target} other** | **{repos} repositories** |")
-    return "\n".join(lines)
 
 
 def target_table(data):
@@ -263,10 +192,10 @@ def watchlist(data):
 
 def update_banner(root, data):
     """Use the same verified ledger as the README, including above-goal totals."""
-    total, target, goal = data["total"], data["company_total"], data["goal"]
-    repos = len({pr["repo"] for pr in data["external_merge_evidence"]})
+    target, goal = data["company_total"], data["goal"]
+    repos = len({pr["repo"] for pr in data["merge_evidence"]})
     root.find(".//*[@id='oss_summary']").text = (
-        f"{total:,} merged PRs · {repos:,} repos · {data['public_open_total']:,} open PRs"
+        f"{target:,} merged PRs · {repos:,} repos · {len(data['target_open_prs']):,} open PRs"
     )
     root.find(".//*[@id='oss_goal']").text = f"{target:,} / {goal:,}  ·  {target / goal:.1%}"
     bar = root.find(".//*[@id='oss_progress']")
@@ -274,36 +203,26 @@ def update_banner(root, data):
 
 
 def render(text, data, stats, today):
-    rows = data["external_merge_evidence"]
-    total, goal = data["total"], data["goal"]
+    rows = data["merge_evidence"]
+    goal = data["goal"]
     repos = len({r["repo"] for r in rows})
-    organizations = sum(o["type"] == "Organization" for o in data["external_owner_evidence"])
-    org_total = data["organization_owned_merged_total"]
-    summary = (f"**{total}** upstream PRs merged across **{repos} repositories** "
+    summary = (f"Verified contributions across **{repos} target repositories**, "
                f"as of {today:%B %d, %Y} (IST). "
-               f"Repositories owned by **{organizations} GitHub organizations** account for {org_total} merges. "
-               f"The other {total-org_total} are in individually owned repositories.")
-    text = replace_block(text, "merges", summary + "\n\n" + recent_table(block(text, "merges"), rows))
+               "Current contribution work is limited to these target groups.")
+    text = replace_block(text, "merges", summary)
     months = Counter(datetime.fromisoformat(r["merged_at"].replace("Z", "+00:00")).astimezone(IST)
                      .strftime("%Y-%m") for r in rows)
     companies = {g["company"] for g in data["organizations"]}
     landed = {r["company"] for r in data["merge_evidence"]}
     status = (f"**Target merge goal: {data['company_total']} / {goal} ({data['company_total']/goal:.1%})**. "
-              f"Merged PRs across **{len(landed)} of {len(companies)} target groups**. "
-              f"The other {total-data['company_total']} merges are in the wider open-source community.\n\n"
-              f"[{data['public_open_total']} open upstream PRs](https://github.com/search?"
-              "q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests)"
+              f"Merged PRs across **{len(landed)} of {len(companies)} target groups**.\n\n"
+              f"**{len(data['target_open_prs'])} open target PRs**"
               " · [Merge evidence and scope](data/oss-scoreboard.json)")
     text = replace_block(text, "targets", status + "\n\n" + target_table(data))
     text = replace_block(text, "watchlist", watchlist(data))
     progress = ["| Month (IST) | Merged PRs |", "| --- | ---: |"]
     progress.extend(f"| {month} | {months[month]} |" for month in sorted(months, reverse=True))
-    top = Counter(r["repo"] for r in rows)
-    progress += ["", "| Top five upstream repositories | Merged PRs |", "| --- | ---: |"]
-    for repo, count in sorted(top.items(), key=lambda item: (-item[1], item[0].lower()))[:5]:
-        progress.append(f"| [{repo}](https://github.com/{repo}/pulls?q=is%3Apr+is%3Amerged+author%3Amangeshraut712) | {count} |")
     text = replace_block(text, "progress", "\n".join(progress))
-    text = replace_block(text, "owners", owner_table(block(text, "owners"), data, repos))
     public, original = stats["public_repos"], stats["owned_non_fork"]
     inventory = (f"**{public:,} public repositories** · "
                  f"[{original:,} non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · "

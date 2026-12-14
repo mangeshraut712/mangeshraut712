@@ -3,7 +3,6 @@
 import json
 import re
 import unittest
-from urllib.parse import parse_qs, urlparse
 from xml.etree import ElementTree as ET
 
 from scripts.sync_oss import ROOT, update_banner
@@ -12,14 +11,14 @@ from scripts.sync_oss import ROOT, update_banner
 class PresentationTests(unittest.TestCase):
     def test_published_banner_matches_ledger(self):
         data = json.loads((ROOT / "data/oss-scoreboard.json").read_text())
-        repos = {row["repo"] for row in data["external_merge_evidence"]}
+        repos = {row["repo"] for row in data["merge_evidence"]}
         for theme in ("dark", "light"):
             root = ET.parse(ROOT / f"banner-{theme}.svg").getroot()
             summary = root.find(".//*[@id='oss_summary']").text
             self.assertEqual(
                 summary,
-                f"{data['total']:,} merged PRs · {len(repos):,} repos · "
-                f"{data['public_open_total']:,} open PRs",
+                f"{data['company_total']:,} merged PRs · {len(repos):,} repos · "
+                f"{len(data['target_open_prs']):,} open PRs",
             )
             before = ET.tostring(root)
             update_banner(root, data)
@@ -30,7 +29,7 @@ class PresentationTests(unittest.TestCase):
         for target, width in [(0, 0), (100, 132.5), (135, 178.88), (200, 265), (201, 265)]:
             # Wider-community merges must not advance the target-only goal.
             data = dict(total=1000 + target, company_total=target, goal=200, public_open_total=3,
-                        external_merge_evidence=[{"repo": "org/repo"}])
+                        merge_evidence=[{"repo": "org/repo"}], target_open_prs=["target/pr"])
             update_banner(root, data)
             self.assertEqual(float(root.find(".//*[@id='oss_progress']").get("width")), width)
             goal = root.find(".//*[@id='oss_goal']").text
@@ -61,20 +60,17 @@ class PresentationTests(unittest.TestCase):
         self.assertEqual(readme.count("https://img.shields.io/badge/"), 10)
         self.assertEqual(readme.count("<details>"), readme.count("</details>"))
 
-    def test_owner_rows_link_to_group_history(self):
+    def test_contribution_showcase_excludes_external_merges_and_duplicate_tables(self):
         text = (ROOT / "README.md").read_text()
-        owners = text.split("<!-- owners:start -->")[1].split("<!-- owners:end -->")[0]
-        rows = [line for line in owners.splitlines() if line.startswith("| [")]
-        self.assertTrue(rows)
-        for row in rows:
-            first, names, *_ = row.split(" | ")
-            url = urlparse(first.split("](")[1].removesuffix(")"))
-            self.assertEqual(url.path, "/search")
-            query = parse_qs(url.query)["q"][0]
-            self.assertIn("is:merged", query)
-            self.assertIn("author:mangeshraut712", query)
-            self.assertEqual(set(re.findall(r"(?:org|user):([\w-]+)", query)),
-                             set(re.findall(r"`([^`]+)`", names)))
+        data = json.loads((ROOT / "data/oss-scoreboard.json").read_text())
+        target_urls = {r["url"] for r in data["merge_evidence"]}
+        for row in data["external_merge_evidence"]:
+            if row["url"] not in target_urls:
+                self.assertNotIn(row["url"], text)
+        self.assertNotIn("<!-- owners:start -->", text)
+        self.assertNotIn("| Recent merge |", text)
+        self.assertEqual(text.count("Target merge goal:"), 1)
+        self.assertEqual(text.count("| Merged PRs per group |"), 1)
 
     def test_profile_has_one_entry_per_contact_and_project(self):
         text = (ROOT / "README.md").read_text()

@@ -46,6 +46,8 @@ class SyncTests(unittest.TestCase):
         records = {row["id"]: row for row in data["external_merge_evidence"]}
         types = {o["owner"]: o["type"] for o in data["external_owner_evidence"]}
         added, owners, opened = self.collect(page([pr(1), pr(2, "google-gemini")], 2))
+        target_open = "https://github.com/google-gemini/example/pull/101"
+        opened = {target_open, "https://github.com/new-org/example/pull/100"}
         records.update(added)
         types.update(owners)
         old = data["company_total"], data["total"], data["organization_owned_merged_total"]
@@ -57,10 +59,13 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(data["company_total"], old[0] + 1)
         self.assertEqual(data["total"], old[1] + 2)
         self.assertEqual(data["organization_owned_merged_total"], old[2] + 2)
-        self.assertIn("| `new-org` | 1 | External Org |", updated)
+        self.assertEqual(data["public_open_total"], 2)
+        self.assertEqual(data["target_open_prs"], [target_open])
+        self.assertIn("**1 open target PRs**", updated)
+        self.assertNotIn("new-org/example", updated)
         self.assertIn("[4 forks]", updated)
-        self.assertIn("| 2099-01 | 2 |", updated)
-        self.assertIn("new &#124; fix &#60;example&#62;", updated)
+        self.assertIn("| 2099-01 | 1 |", updated)
+        self.assertIn("https://github.com/google-gemini/example/pull/2", updated)
         reconcile(data, records, types, day, opened)
         self.assertEqual(render(updated, data, stats, day), updated)
 
@@ -101,14 +106,14 @@ class SyncTests(unittest.TestCase):
             reconcile(data, records, types, day, links)
             text = render(zero, data, stats, day)
             self.assertNotIn("| **Example** | 0 |", text)
-            self.assertEqual(text.count("[Example]("), 2)  # summary and detailed table
-            self.assertIn(f" | {i} | Target Company |", next(
-                line for line in text.splitlines() if line.startswith("| [Example](")))
+            self.assertEqual(text.count("[Example]("), 1)
+            self.assertIn(f"| {i} |", next(
+                line for line in text.splitlines() if "[Example](" in line))
             self.assertEqual(data["company_total"], base + i)
             self.assertFalse(data["first_merge_open_prs"])
             self.assertEqual(render(text, data, stats, day), text)
             zero = text
-        self.assertIn("`example-one` · `Example-Two`", text)
+        self.assertEqual(set(data["target_open_prs"]), links)
 
     def test_generated_tables_match_evidence_and_survive_refresh(self):
         data = self.data

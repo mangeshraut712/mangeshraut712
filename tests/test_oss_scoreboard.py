@@ -59,30 +59,14 @@ class OssScoreboardTests(unittest.TestCase):
             sum(owner["count"] for owner in owners if owner["type"] == "Organization"),
         )
 
-    def test_readme_company_table_matches_snapshot(self):
-        sections = re.findall(
-            r"^#### By company group[^\n]*\n(.*?)(?=^#{1,4} |\Z)",
-            self.readme,
-            re.MULTILINE | re.DOTALL,
-        )
-        self.assertEqual(len(sections), 1, "Expected one company scoreboard section")
-        tables = re.findall(
-            r"^\| Organization / Company \| GitHub Owner \| Merged \| Scope \| Repositories & Focus \|[ \t]*\n"
-            r"\|(?:[ \t]*:?-+:?[ \t]*\|){5}[ \t]*\n"
-            r"((?:^\|[^\n]*\|[ \t]*(?:\n|$))+)",
-            sections[0],
-            re.MULTILINE,
-        )
-        self.assertEqual(len(tables), 1, "Expected one contiguous company scoreboard table")
-        matches = re.findall(
-            r"^\| \[([^]]+)\]\([^)]+\) \| ([^|]+) \| (\d+) \| (Target Company|External Org|External OSS) \|",
-            tables[0],
-            re.MULTILINE,
-        )
-        target_dict = {m[0]: int(m[2]) for m in matches if m[3] == "Target Company"}
-        expected = Counter(record["company"] for record in self.data["merge_evidence"])
-        self.assertEqual(target_dict, dict(expected))
-        self.assertEqual(sum(int(m[2]) for m in matches), self.data["external_merged_total"])
+    def test_target_open_inventory_matches_allowlist(self):
+        owners = {g["owner"].lower() for g in self.data["organizations"]}
+        links = self.data["target_open_prs"]
+        self.assertEqual(len(links), len(set(links)))
+        self.assertLessEqual(len(links), self.data["public_open_total"])
+        self.assertTrue(all(url.split("/")[3].lower() in owners for url in links))
+        self.assertTrue(set(self.data["first_merge_open_prs"]) <= set(links))
+        self.assertIn(f"**{len(links)} open target PRs**", self.readme)
 
     def test_zero_merge_groups_and_open_links_match_their_owners(self):
         companies = {g["owner"].lower(): g["company"] for g in self.data["organizations"]}
