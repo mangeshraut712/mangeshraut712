@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/banner-dark.svg" />
   </picture>
 </p>
 
@@ -89,9 +89,9 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 ### Target organizations
 
 <!-- targets:start -->
-**130 merged PRs across 19 of 30 target groups**. The other 78 merges are in the wider open-source community.
+**130 merged PRs across 19 of 23 target groups**. The other 78 merges are in the wider open-source community.
 
-[206 open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests) · [Merge evidence and scope](data/oss-scoreboard.json)
+[192 open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests) · [Merge evidence and scope](data/oss-scoreboard.json)
 
 | Merged PRs per group | Target organizations · latest merge |
 | ---: | :--- |
@@ -110,7 +110,7 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 <!-- watchlist:start -->
 #### First-merge watchlist
 
-**11 target groups with 0 merged PRs** · **84 open PRs** across 7 of them. Each count links to a live GitHub search.
+**4 target groups with 0 merged PRs** · **65 open PRs** across 4 of them. Each count links to a live GitHub search.
 
 | Target group | Merged PRs | Open PRs | Selected open PRs |
 | :--- | ---: | ---: | :--- |
@@ -118,13 +118,6 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 | **SpaceX / xAI** | 0 | [19](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests) | [x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [priompt #31](https://github.com/anysphere/priompt/pull/31) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
 | **Anthropic** | 0 | [15](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
 | **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
-| **Firecrawl** | 0 | [8](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Afirecrawl&type=pullrequests) | [anydoc #225](https://github.com/firecrawl/anydoc/pull/225) |
-| **Tesla** | 0 | [6](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ateslamotors&type=pullrequests) | [fixed-containers #249](https://github.com/teslamotors/fixed-containers/pull/249) |
-| **Perplexity** | 0 | [5](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aperplexityai&type=pullrequests) | [numbat #100](https://github.com/perplexityai/numbat/pull/100) |
-| **Apache** | 0 | [0](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aapache&type=pullrequests) | Tracking [apache](https://github.com/apache) |
-| **DeepSeek** | 0 | [0](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Adeepseek-ai&type=pullrequests) | Tracking [deepseek-ai](https://github.com/deepseek-ai) |
-| **MiniMax** | 0 | [0](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3AMiniMax-AI&type=pullrequests) | Tracking [MiniMax-AI](https://github.com/MiniMax-AI) |
-| **UnitedHealth / Optum** | 0 | [0](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3AOptum&type=pullrequests) | Tracking [Optum](https://github.com/Optum) |
 <!-- watchlist:end -->
 
 <details>
@@ -309,9 +302,9 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/trajectory-dark.svg" />
   </picture>
 </p>
 
