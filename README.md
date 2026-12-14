@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ea460c2d2fda55d42cd2fbed214d2d989f35e1/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ea460c2d2fda55d42cd2fbed214d2d989f35e1/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ea460c2d2fda55d42cd2fbed214d2d989f35e1/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/banner-dark.svg" />
   </picture>
 </p>
 
@@ -50,7 +50,7 @@ I turned my open-source workflow into a skill that helps contributors reproduce 
 ## Open-source contributions
 
 <!-- merges:start -->
-**208 / 250 (83.2%)** upstream PRs merged across **76 repositories** as of December 13, 2026 (IST). Repositories owned by **39 GitHub organizations** account for 176 merges. The other 32 are in individually owned repositories.
+**208 / 250 (83.2%)** upstream PRs merged across **76 repositories** as of December 14, 2026 (IST). Repositories owned by **39 GitHub organizations** account for 176 merges. The other 32 are in individually owned repositories.
 
 | Recent merge | What changed |
 | --- | --- |
@@ -91,7 +91,7 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 <!-- targets:start -->
 **130 merged PRs across 19 of 30 target groups**. The other 78 merges are in the wider open-source community.
 
-[204 open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests) · [Merge evidence and scope](data/oss-scoreboard.json)
+[206 open upstream PRs](https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Aopen+is%3Apublic+-user%3Amangeshraut712&type=pullrequests) · [Merge evidence and scope](data/oss-scoreboard.json)
 
 | Merged PRs per group | Target organizations · latest merge |
 | ---: | :--- |
@@ -309,30 +309,30 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ea460c2d2fda55d42cd2fbed214d2d989f35e1/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ea460c2d2fda55d42cd2fbed214d2d989f35e1/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ea460c2d2fda55d42cd2fbed214d2d989f35e1/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0fc4548c7646dad3d5fd723e99c051c84f7a4b73/trajectory-dark.svg" />
   </picture>
 </p>
 
 <!-- inventory:start -->
-**195 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [148 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
+**196 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [149 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
 <!-- inventory:end -->
 
 <details>
 <summary><b>Contribution breakdown and data sources</b></summary>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-13 16:33 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-14 06:45 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 8,973 |
-| Rolling 1-year calendar contributions | 9,348 |
-| Commits | 4,912 |
-| Pull requests | 2,683 |
+| Contribution-calendar total (YTD) | 8,999 |
+| Rolling 1-year calendar contributions | 9,339 |
+| Commits | 4,935 |
+| Pull requests | 2,686 |
 | Reviews | 445 |
 | Issues | 283 |
-| All-time contributions | 10,620 |
+| All-time contributions | 10,646 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
