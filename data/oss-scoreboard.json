@@ -321,25 +321,11 @@
       "featured_pr": "https://github.com/cisco-open/otelify.sh/pull/17"
     },
     {
-      "owner": "firecrawl",
-      "company": "Firecrawl",
-      "count": 0,
-      "prs": [],
-      "featured_pr": "https://github.com/firecrawl/anydoc/pull/225"
-    },
-    {
       "owner": "jpmorganchase",
       "company": "JPMorgan Chase",
       "count": 0,
       "prs": [],
       "featured_pr": "https://github.com/jpmorganchase/jupyter-fs/pull/409"
-    },
-    {
-      "owner": "perplexityai",
-      "company": "Perplexity",
-      "count": 0,
-      "prs": [],
-      "featured_pr": "https://github.com/perplexityai/numbat/pull/100"
     },
     {
       "owner": "xai-org",
@@ -368,37 +354,6 @@
       "count": 0,
       "prs": [],
       "featured_pr": "https://github.com/cursor/plugins/pull/1195"
-    },
-    {
-      "owner": "teslamotors",
-      "company": "Tesla",
-      "count": 0,
-      "prs": [],
-      "featured_pr": "https://github.com/teslamotors/fixed-containers/pull/249"
-    },
-    {
-      "owner": "apache",
-      "company": "Apache",
-      "count": 0,
-      "prs": []
-    },
-    {
-      "owner": "deepseek-ai",
-      "company": "DeepSeek",
-      "count": 0,
-      "prs": []
-    },
-    {
-      "owner": "MiniMax-AI",
-      "company": "MiniMax",
-      "count": 0,
-      "prs": []
-    },
-    {
-      "owner": "Optum",
-      "company": "UnitedHealth / Optum",
-      "count": 0,
-      "prs": []
     }
   ],
   "merge_evidence": [
@@ -5015,7 +4970,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 206,
+  "public_open_total": 192,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5060,14 +5015,6 @@
     "https://github.com/cursor/plugins/pull/1196",
     "https://github.com/cursor/plugins/pull/1197",
     "https://github.com/cursor/plugins/pull/1198",
-    "https://github.com/firecrawl/anydoc/pull/225",
-    "https://github.com/firecrawl/anydoc/pull/226",
-    "https://github.com/firecrawl/firecrawl/pull/6261",
-    "https://github.com/firecrawl/pdf-inspector/pull/598",
-    "https://github.com/firecrawl/pdf-inspector/pull/599",
-    "https://github.com/firecrawl/pdf-inspector/pull/600",
-    "https://github.com/firecrawl/pdf-inspector/pull/601",
-    "https://github.com/firecrawl/pdf-inspector/pull/602",
     "https://github.com/jpmorganchase/Phantom/pull/137",
     "https://github.com/jpmorganchase/dataquery-sdk/pull/88",
     "https://github.com/jpmorganchase/jupyter-fs/pull/409",
@@ -5079,17 +5026,6 @@
     "https://github.com/jpmorganchase/mosaic/pull/963",
     "https://github.com/jpmorganchase/mosaic/pull/964",
     "https://github.com/jpmorganchase/mosaic/pull/965",
-    "https://github.com/perplexityai/bumblebee/pull/107",
-    "https://github.com/perplexityai/numbat/pull/100",
-    "https://github.com/perplexityai/numbat/pull/110",
-    "https://github.com/perplexityai/perplexity-cli/pull/6",
-    "https://github.com/perplexityai/perplexity-py/pull/164",
-    "https://github.com/teslamotors/ansible_puller/pull/64",
-    "https://github.com/teslamotors/fixed-containers/pull/249",
-    "https://github.com/teslamotors/fixed-containers/pull/251",
-    "https://github.com/teslamotors/fleet-telemetry/pull/593",
-    "https://github.com/teslamotors/kafka-helmsman/pull/101",
-    "https://github.com/teslamotors/light-show/pull/187",
     "https://github.com/xai-org/x-algorithm/pull/265",
     "https://github.com/xai-org/xai-sdk-python/pull/247",
     "https://github.com/xdevplatform/.github/pull/24",
