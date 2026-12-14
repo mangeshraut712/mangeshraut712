@@ -1,7 +1,7 @@
 {
   "login": "mangeshraut712",
   "source": "GitHub GraphQL + REST (public owned-repo inventory + all-year contribution calendars)",
-  "synced_at": "2026-12-14T17:44:25Z",
+  "synced_at": "2026-12-14T17:48:15Z",
   "created_at": "2021-11-27",
   "location": "Pune \u00b7 Philadelphia",
   "bio": "Building production systems: speech VAD \u00b7 RAG eval \u00b7 agents \u00b7 full-stack | Open to Software Engineer roles (Pune \u00b7 Philadelphia \u00b7 remote)",
@@ -12,20 +12,20 @@
   "followers": 20,
   "following": 94,
   "contributed_to_repos": 213,
-  "contributions_all_time": 10753,
-  "contributions_rolling_1yr": 9446,
+  "contributions_all_time": 10755,
+  "contributions_rolling_1yr": 9448,
   "contributions_by_year": {
     "2021": 1,
     "2022": 0,
     "2023": 3,
     "2024": 10,
     "2025": 1633,
-    "2026": 9106
+    "2026": 9108
   },
   "ytd": {
     "year": 2026,
-    "contributions": 9106,
-    "commits": 5010,
+    "contributions": 9108,
+    "commits": 5012,
     "pull_requests": 2717,
     "issues": 283,
     "reviews": 445,
