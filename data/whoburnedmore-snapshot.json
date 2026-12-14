@@ -6,7 +6,7 @@
   "weekly_rank": 6,
   "all_time_rank": 58,
   "total_users": 401,
-  "top_percentile": 15,
+  "top_percentile": 14,
   "lifetime_tokens": 40321878460.0,
   "lifetime_cost_usd": 27872.426215698193,
   "active_days": 292,
@@ -18,6 +18,6 @@
   "week_cost_usd": 4115.196267075,
   "week_start": null,
   "as_of": "2026-12-14",
-  "synced_at": "2026-12-14T17:44:25Z",
+  "synced_at": "2026-12-14T17:47:32Z",
   "source": "WhoBurnedMore public profile HTML (Next.js payload)"
 }

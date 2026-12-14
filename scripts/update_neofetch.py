@@ -288,6 +288,12 @@ def fetch_whoburnedmore(handle: str = WBM_HANDLE) -> dict:
     percentile = None
     if total_users and total_users > 0:
         percentile = math.ceil(rank / total_users * 100)
+        # Match the public dashboard's displayed percentile, rather than
+        # independently rounding it. Tie the label to this rank/population.
+        visible = re.sub(r"<[^>]*>", " ", html)
+        published = re.search(rf"top\s+(\d+)%\s*#{rank}\s+of\s+{total_users}\b", visible)
+        if published and 0 <= int(published.group(1)) <= 100:
+            percentile = int(published.group(1))
 
     if total_users and percentile is not None:
         rank_line = f"#{rank} of {total_users} (top {percentile}%)"

@@ -14,6 +14,18 @@ SPEC.loader.exec_module(sync)
 
 
 class ProfileSyncTests(unittest.TestCase):
+    def test_wbm_prefers_published_percentile_for_matching_rank(self):
+        profile = {'handle': sync.WBM_HANDLE, 'rank': 58, 'dailyRank': 4,
+                   'weeklyRank': 6, 'allTimeRank': 58, 'totals': {'tokens': 500}, 'daily': []}
+        html = ('<span>top 1%</span><span>#1 of 401</span>'
+                '<span>top 14%</span><span>#58 of 401</span><div>today</div>'
+                + json.dumps(profile, separators=(',', ':')))
+        with patch.object(sync.requests, 'get') as get:
+            get.return_value.text = html
+            snapshot = sync.fetch_whoburnedmore()
+        self.assertEqual(snapshot['top_percentile'], 14)
+        self.assertEqual(snapshot['burn_rank_data'], '#58 of 401 (top 14%)')
+
     def test_cached_periods_keep_original_dates(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory) / 'snapshot.json'

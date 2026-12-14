@@ -66,7 +66,7 @@
     <tspan x="404" y="324" fill="#555960">·</tspan><tspan x="520" y="324" text-anchor="end" fill="#0066CC" font-weight="700">Followers</tspan><tspan x="528" y="324" fill="#555960">:</tspan><tspan id="follower_data_light" x="540" fill="#1D1D1F">20</tspan><tspan fill="#555960"> · </tspan><tspan fill="#147A3D" font-weight="700">Open to work · Remote welcome</tspan>
     <tspan x="404" y="340" fill="#D2D2D7">───────────────────────────────────────────────────────────────────────────────</tspan>
     <tspan x="404" y="358" fill="#0066CC" font-weight="700">WhoBurnedMore · synced usage</tspan>
-    <tspan x="404" y="376" fill="#555960">·</tspan><tspan x="520" y="376" text-anchor="end" fill="#0066CC" font-weight="700">Global rank</tspan><tspan x="528" y="376" fill="#555960">:</tspan><tspan id="burn_rank_data_light" x="540" fill="#1D1D1F">#58 of 401 (top 15%)</tspan>
+    <tspan x="404" y="376" fill="#555960">·</tspan><tspan x="520" y="376" text-anchor="end" fill="#0066CC" font-weight="700">Global rank</tspan><tspan x="528" y="376" fill="#555960">:</tspan><tspan id="burn_rank_data_light" x="540" fill="#1D1D1F">#58 of 401 (top 14%)</tspan>
     <tspan x="404" y="394" fill="#555960">·</tspan><tspan x="520" y="394" text-anchor="end" fill="#0066CC" font-weight="700">Lifetime</tspan><tspan x="528" y="394" fill="#555960">:</tspan><tspan id="burn_lifetime_data_light" x="540" fill="#1D1D1F">40.32B tokens · est. $27,872 · 292 active days · 9d streak</tspan>
     <tspan x="404" y="412" fill="#555960">·</tspan><tspan x="520" y="412" text-anchor="end" fill="#0066CC" font-weight="700">Day</tspan><tspan x="528" y="412" fill="#555960">:</tspan><tspan id="burn_today_data_light" x="540" fill="#1D1D1F">2026-12-14 · 2.04B tokens · est. $1,063</tspan>
     <tspan x="404" y="430" fill="#555960">·</tspan><tspan x="520" y="430" text-anchor="end" fill="#0066CC" font-weight="700">Week</tspan><tspan x="528" y="430" fill="#555960">:</tspan><tspan id="burn_week_data_light" x="540" fill="#1D1D1F">dashboard week · 8.02B tokens · est. $4,115</tspan>
@@ -83,5 +83,5 @@
   <rect x="536" y="448" width="18" height="10" rx="2" fill="#64D2FF" />
   <rect x="558" y="448" width="18" height="10" rx="2" fill="#F5F5F7" stroke="#D2D2D7" />
   <text id="github_as_of" x="600" y="449" fill="#555960" font-family="monospace" font-size="10">GitHub · 2026-12-14 17:44:25Z</text>
-  <text id="wbm_as_of" x="600" y="461" fill="#555960" font-family="monospace" font-size="10">WBM · 2026-12-14 17:44:25Z</text>
+  <text id="wbm_as_of" x="600" y="461" fill="#555960" font-family="monospace" font-size="10">WBM · 2026-12-14 17:47:32Z</text>
 </svg>
