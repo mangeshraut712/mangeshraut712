@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/banner-dark.svg" />
   </picture>
 </p>
 
@@ -302,30 +302,30 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/fba502c21b9ff1c31840426c19381f4ddc0b77a4/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/975fcfb9ae947253e4113888e44ebd6739b30aed/trajectory-dark.svg" />
   </picture>
 </p>
 
 <!-- inventory:start -->
-**196 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [149 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
+**199 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [152 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
 <!-- inventory:end -->
 
 <details>
 <summary><b>Contribution breakdown and data sources</b></summary>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-14 06:45 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-14 09:52 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 8,999 |
-| Rolling 1-year calendar contributions | 9,339 |
-| Commits | 4,935 |
-| Pull requests | 2,686 |
+| Contribution-calendar total (YTD) | 9,009 |
+| Rolling 1-year calendar contributions | 9,349 |
+| Commits | 4,940 |
+| Pull requests | 2,691 |
 | Reviews | 445 |
 | Issues | 283 |
-| All-time contributions | 10,646 |
+| All-time contributions | 10,656 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
