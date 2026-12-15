@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/eb156f7c4478652a9fcba873ffb51a2515bb60b1/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/eb156f7c4478652a9fcba873ffb51a2515bb60b1/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/eb156f7c4478652a9fcba873ffb51a2515bb60b1/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/banner-dark.svg" />
   </picture>
 </p>
 
@@ -56,13 +56,13 @@ Verified contributions across **45 target repositories**, as of December 15, 202
 ### Target organizations
 
 <!-- targets:start -->
-**Target merge goal: 135 / 200 (67.5%)**. Merged PRs across **22 of 26 target groups**.
+**Target merge goal: 136 / 200 (68.0%)**. Merged PRs across **22 of 26 target groups**.
 
-**160 open target PRs** · [Merge evidence and scope](data/oss-scoreboard.json)
+**158 open target PRs** · [Merge evidence and scope](data/oss-scoreboard.json)
 
 | Merged PRs per group | Target organizations · latest merge |
 | ---: | :--- |
-| 56 | [Amazon/AWS](https://github.com/awslabs/visual-asset-management-system/pull/2441) |
+| 57 | [Amazon/AWS](https://github.com/awslabs/visual-asset-management-system/pull/2431) |
 | 15 | [Microsoft](https://github.com/microsoft/SandDance/pull/870) |
 | 12 | [AMD](https://github.com/amd/gaia/pull/9882) |
 | 8 | [Apple](https://github.com/apple/pkl-intellij/pull/294) |
@@ -77,13 +77,13 @@ Verified contributions across **45 target repositories**, as of December 15, 202
 <!-- watchlist:start -->
 #### First-merge watchlist
 
-**4 target groups with 0 merged PRs** · **65 open PRs** across 4 of them. Each count links to a live GitHub search.
+**4 target groups with 0 merged PRs** · **64 open PRs** across 4 of them. Each count links to a live GitHub search.
 
 | Target group | Merged PRs | Open PRs | Selected open PRs |
 | :--- | ---: | ---: | :--- |
 | **Cisco** | 0 | [20](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests) | [terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1010](https://github.com/CiscoTestAutomation/genieparser/pull/1010) · [mlspp #477](https://github.com/cisco/mlspp/pull/477) · [otelify.sh #17](https://github.com/cisco-open/otelify.sh/pull/17) |
 | **SpaceX / xAI** | 0 | [19](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests) | [x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [priompt #31](https://github.com/anysphere/priompt/pull/31) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
-| **Anthropic** | 0 | [15](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
+| **Anthropic** | 0 | [14](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
 | **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
 <!-- watchlist:end -->
 
@@ -118,7 +118,7 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 <!-- progress:start -->
 | Month (IST) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 36 |
+| 2026-12 | 37 |
 | 2026-11 | 72 |
 | 2026-10 | 19 |
 | 2026-09 | 3 |
@@ -222,9 +222,9 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/eb156f7c4478652a9fcba873ffb51a2515bb60b1/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/eb156f7c4478652a9fcba873ffb51a2515bb60b1/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/eb156f7c4478652a9fcba873ffb51a2515bb60b1/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/trajectory-dark.svg" />
   </picture>
 </p>
 
@@ -235,17 +235,17 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 <details>
 <summary><b>Contribution breakdown and data sources</b></summary>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-14 18:40 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-15 03:32 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 9,106 |
-| Rolling 1-year calendar contributions | 9,446 |
-| Commits | 5,012 |
+| Contribution-calendar total (YTD) | 9,108 |
+| Rolling 1-year calendar contributions | 9,448 |
+| Commits | 5,014 |
 | Pull requests | 2,715 |
 | Reviews | 445 |
 | Issues | 283 |
-| All-time contributions | 10,753 |
+| All-time contributions | 10,755 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
