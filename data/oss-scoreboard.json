@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-15",
+  "checked_on": "2026-12-16",
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 214,
-  "total": 214,
+  "external_merged_total": 213,
+  "total": 213,
   "company_total": 136,
   "goal": 200,
   "organizations": [
@@ -4784,20 +4784,6 @@
       "merged_by": "srpadmanabhuni"
     },
     {
-      "repo": "muslimuddin-dev/schoolseed",
-      "owner": "muslimuddin-dev",
-      "number": 8,
-      "url": "https://github.com/muslimuddin-dev/schoolseed/pull/8",
-      "author": "mangeshraut712",
-      "merged": true,
-      "merged_at": "2026-12-14T14:21:16Z",
-      "title": "feat(cli): expose grade selection through --grade-levels",
-      "id": 5818316042,
-      "pull_request_node_id": "PR_kwDOWSqLXc8AAAABWsx1Cg",
-      "merge_commit": "a8648349e49237e49821ed3f3a0c187a00bdf30b",
-      "merged_by": "muslimuddin-dev"
-    },
-    {
       "repo": "YousufFFFF/indic-rag-hallu",
       "owner": "YousufFFFF",
       "number": 73,
@@ -5029,12 +5015,6 @@
       "count": 1
     },
     {
-      "owner": "muslimuddin-dev",
-      "type": "User",
-      "repository": "muslimuddin-dev/schoolseed",
-      "count": 1
-    },
-    {
       "owner": "Netflix",
       "type": "Organization",
       "repository": "Netflix/dgs-codegen",
@@ -5170,7 +5150,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 165,
+  "public_open_total": 172,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5190,7 +5170,6 @@
     "https://github.com/anthropics/anthropic-sdk-python/pull/2127",
     "https://github.com/anthropics/anthropic-sdk-typescript/pull/1315",
     "https://github.com/anthropics/buffa/pull/860",
-    "https://github.com/anthropics/claude-agent-sdk-python/pull/1445",
     "https://github.com/anthropics/claude-agent-sdk-python/pull/1536",
     "https://github.com/anthropics/claude-code-action/pull/1912",
     "https://github.com/anthropics/claude-code-action/pull/1923",
@@ -5264,6 +5243,7 @@
     "https://github.com/MoonshotAI/kimi-code/pull/4185",
     "https://github.com/MoonshotAI/kimi-code/pull/4433",
     "https://github.com/NVIDIA/cuda-rust/pull/1644",
+    "https://github.com/NVIDIA/cudaq-pulse/pull/1029",
     "https://github.com/Netflix/dgs-codegen/pull/996",
     "https://github.com/Netflix/hollow/pull/876",
     "https://github.com/Netflix/metaflow-docs/pull/200",
@@ -5279,7 +5259,6 @@
     "https://github.com/anthropics/anthropic-sdk-python/pull/2127",
     "https://github.com/anthropics/anthropic-sdk-typescript/pull/1315",
     "https://github.com/anthropics/buffa/pull/860",
-    "https://github.com/anthropics/claude-agent-sdk-python/pull/1445",
     "https://github.com/anthropics/claude-agent-sdk-python/pull/1536",
     "https://github.com/anthropics/claude-code-action/pull/1912",
     "https://github.com/anthropics/claude-code-action/pull/1923",
@@ -5333,6 +5312,8 @@
     "https://github.com/fosslight/fosslight/pull/1196",
     "https://github.com/fosslight/fosslight/pull/1198",
     "https://github.com/google/adk-go/pull/1980",
+    "https://github.com/google/adk-go/pull/2972",
+    "https://github.com/google/dtoolkit/pull/207",
     "https://github.com/google/libultrahdr/pull/511",
     "https://github.com/jpmorganchase/Phantom/pull/137",
     "https://github.com/jpmorganchase/dataquery-sdk/pull/88",
@@ -5353,6 +5334,8 @@
     "https://github.com/microsoft/LakeBench/pull/151",
     "https://github.com/microsoft/LakeBench/pull/152",
     "https://github.com/microsoft/SandDance/pull/882",
+    "https://github.com/microsoft/SandDance/pull/885",
+    "https://github.com/microsoft/apm/pull/6763",
     "https://github.com/microsoft/jbpf/pull/137",
     "https://github.com/microsoft/monaco-editor/pull/5552",
     "https://github.com/microsoft/onnxruntime/pull/34075",
@@ -5397,5 +5380,24 @@
     "https://github.com/xdevplatform/xurl/pull/111",
     "https://github.com/xdevplatform/xurl/pull/112",
     "https://github.com/xdevplatform/xurl/pull/117"
+  ],
+  "unavailable_historical_merge_evidence": [
+    {
+      "repo": "muslimuddin-dev/schoolseed",
+      "owner": "muslimuddin-dev",
+      "number": 8,
+      "url": "https://github.com/muslimuddin-dev/schoolseed/pull/8",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-14T14:21:16Z",
+      "title": "feat(cli): expose grade selection through --grade-levels",
+      "id": 5818316042,
+      "pull_request_node_id": "PR_kwDOWSqLXc8AAAABWsx1Cg",
+      "merge_commit": "a8648349e49237e49821ed3f3a0c187a00bdf30b",
+      "merged_by": "muslimuddin-dev",
+      "availability_checked_on": "2026-12-16",
+      "availability_status": "repository_and_pr_return_404",
+      "note": "Retained as historical evidence; excluded from currently verifiable public merge totals. Repository deletion versus access change is unknown."
+    }
   ]
 }
