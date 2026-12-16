@@ -14,7 +14,7 @@ IST = timezone(timedelta(hours=5, minutes=30))
 QUERY = """
 query($login: String!, $cursor: String) {
   user(login: $login) {
-    pullRequests(states: [MERGED, OPEN], first: 50, after: $cursor, orderBy: {field: CREATED_AT, direction: ASC}) {
+    pullRequests(states: [MERGED, OPEN], first: 100, after: $cursor, orderBy: {field: CREATED_AT, direction: ASC}) {
       totalCount
       pageInfo { hasNextPage endCursor }
       nodes {
@@ -28,6 +28,20 @@ query($login: String!, $cursor: String) {
 """
 
 
+class InventoryChangedError(ValueError):
+    """The live connection changed while it was being paginated."""
+
+
+def collect_stable(gql, login, search_url, attempts=3):
+    for attempt in range(attempts):
+        try:
+            return collect(gql, login, search_url)
+        except InventoryChangedError:
+            if attempt == attempts - 1:
+                raise
+    raise ValueError("At least one inventory attempt is required")
+
+
 def collect(gql, login, search_url):
     scope = parse_qs(urlparse(search_url).query)["q"][0]
     excluded = {login.lower(), *re.findall(r"-(?:user|org):([\w-]+)", scope.lower())}
@@ -39,7 +53,7 @@ def collect(gql, login, search_url):
         if expected is None:
             expected = page["totalCount"]
         if page["totalCount"] != expected:
-            raise ValueError("PR inventory changed during pagination")
+            raise InventoryChangedError("PR inventory changed during pagination")
         for pr in page["nodes"]:
             key = pr["databaseId"]
             if not key or key in seen:
@@ -237,7 +251,7 @@ def main():
     readme = ROOT / "README.md"
     stats = json.loads((ROOT / "data/github-snapshot.json").read_text())
     data = json.loads(scoreboard.read_text())
-    records, types, opened = collect(gql, USER, data["search_url"])
+    records, types, opened = collect_stable(gql, USER, data["search_url"])
     today = datetime.now(IST).date()
     reconcile(data, records, types, today, opened)
     updated = render(readme.read_text(), data, stats, today)

@@ -3,7 +3,7 @@ import unittest
 from datetime import date
 from unittest.mock import Mock
 
-from scripts.sync_oss import ROOT, collect, reconcile, render
+from scripts.sync_oss import ROOT, collect, collect_stable, InventoryChangedError, reconcile, render
 
 
 def pr(key, owner="new-org", visibility="PUBLIC"):
@@ -40,6 +40,23 @@ class SyncTests(unittest.TestCase):
                 self.collect(*pages)
         with self.assertRaises(ValueError):
             reconcile(self.data, {}, {}, date.today(), set())
+
+    def test_concurrent_inventory_change_restarts_from_first_page(self):
+        api = Mock(side_effect=[page([pr(1)], 2, "next"), page([pr(2)], 3),
+                                page([pr(1), pr(2), pr(3)], 3)])
+        records, _, _ = collect_stable(api, "mangeshraut712", self.data["search_url"])
+        self.assertEqual(set(records), {1, 2, 3})
+        self.assertIsNone(api.call_args_list[2].args[1]["cursor"])
+
+    def test_retries_are_bounded_and_other_integrity_errors_are_not_retried(self):
+        api = Mock(side_effect=[page([pr(1)], 2, "next"), page([pr(2)], 3)] * 3)
+        with self.assertRaises(InventoryChangedError):
+            collect_stable(api, "mangeshraut712", self.data["search_url"])
+        self.assertEqual(api.call_count, 6)
+        api = Mock(return_value=page([pr(1), pr(1)], 2))
+        with self.assertRaisesRegex(ValueError, "repeated"):
+            collect_stable(api, "mangeshraut712", self.data["search_url"])
+        self.assertEqual(api.call_count, 1)
 
     def test_new_company_and_owner_then_replay(self):
         data = self.data
