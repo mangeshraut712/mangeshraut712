@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/13a268153eac98aef75090beef9b0003498981d9/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/13a268153eac98aef75090beef9b0003498981d9/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/13a268153eac98aef75090beef9b0003498981d9/banner-dark.svg" />
   </picture>
 </p>
 
@@ -222,30 +222,30 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9d7b761f0c901a1e063358151c1a52346d32db33/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/13a268153eac98aef75090beef9b0003498981d9/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/13a268153eac98aef75090beef9b0003498981d9/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/13a268153eac98aef75090beef9b0003498981d9/trajectory-dark.svg" />
   </picture>
 </p>
 
 <!-- inventory:start -->
-**138 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [91 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
+**144 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [97 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
 <!-- inventory:end -->
 
 <details>
 <summary><b>Contribution breakdown and data sources</b></summary>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-15 03:32 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-16 09:17 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 9,108 |
-| Rolling 1-year calendar contributions | 9,448 |
-| Commits | 5,014 |
-| Pull requests | 2,715 |
-| Reviews | 445 |
-| Issues | 283 |
-| All-time contributions | 10,755 |
+| Contribution-calendar total (YTD) | 10,133 |
+| Rolling 1-year calendar contributions | 10,473 |
+| Commits | 6,004 |
+| Pull requests | 2,738 |
+| Reviews | 471 |
+| Issues | 285 |
+| All-time contributions | 11,780 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
