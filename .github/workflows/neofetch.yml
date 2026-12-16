@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: profile-data-refresh
@@ -73,3 +74,9 @@ jobs:
           fi
           # A concurrent main update must not rewrite the pinned commit.
           git push origin HEAD:main
+
+      - name: Validate the published snapshot revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run security-coverage.yml --ref main
