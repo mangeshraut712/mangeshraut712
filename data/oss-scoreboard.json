@@ -1,24 +1,25 @@
 {
-  "checked_on": "2026-12-16",
+  "checked_on": "2026-12-17",
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 215,
-  "total": 215,
-  "company_total": 137,
+  "external_merged_total": 220,
+  "total": 220,
+  "company_total": 140,
   "goal": 200,
   "organizations": [
     {
       "owner": "adobe",
       "company": "Adobe",
-      "count": 6,
+      "count": 7,
       "prs": [
         "https://github.com/adobe/react-spectrum/pull/10842",
         "https://github.com/adobe/react-spectrum/pull/10868",
         "https://github.com/adobe/react-spectrum/pull/10860",
         "https://github.com/adobe/react-spectrum/pull/10869",
         "https://github.com/adobe/react-spectrum/pull/10863",
-        "https://github.com/adobe/react-spectrum/pull/10853"
+        "https://github.com/adobe/react-spectrum/pull/10853",
+        "https://github.com/adobe/react-spectrum/pull/10841"
       ]
     },
     {
@@ -140,10 +141,11 @@
     {
       "owner": "IBM",
       "company": "IBM",
-      "count": 2,
+      "count": 3,
       "prs": [
         "https://github.com/IBM/alchemy-logging/pull/807",
-        "https://github.com/IBM/javacore-analyser/pull/622"
+        "https://github.com/IBM/javacore-analyser/pull/622",
+        "https://github.com/IBM/contextforge-web-ui/pull/282"
       ]
     },
     {
@@ -224,11 +226,12 @@
     {
       "owner": "sarvamai",
       "company": "Sarvam AI",
-      "count": 3,
+      "count": 4,
       "prs": [
         "https://github.com/sarvamai/sarvam-ai-cookbook/pull/185",
         "https://github.com/sarvamai/sarvam-ai-cookbook/pull/116",
-        "https://github.com/sarvamai/sarvam-ai-cookbook/pull/259"
+        "https://github.com/sarvamai/sarvam-ai-cookbook/pull/259",
+        "https://github.com/sarvamai/sarvam-ai-cookbook/pull/258"
       ]
     },
     {
@@ -2165,6 +2168,45 @@
       "id": 5596549701,
       "merge_commit": "ab8cee41ed60954e1bd41cc3ba02725567ec6c9b",
       "company": "Sarvam AI"
+    },
+    {
+      "repo": "adobe/react-spectrum",
+      "owner": "adobe",
+      "number": 10841,
+      "url": "https://github.com/adobe/react-spectrum/pull/10841",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T16:44:42Z",
+      "title": "fix: stop CalendarYearPicker from looping at year 9999",
+      "id": 4978677407,
+      "merge_commit": "5f9e20c2ee5024a7e79da5687c2828022f182c6d",
+      "company": "Adobe"
+    },
+    {
+      "repo": "sarvamai/sarvam-ai-cookbook",
+      "owner": "sarvamai",
+      "number": 258,
+      "url": "https://github.com/sarvamai/sarvam-ai-cookbook/pull/258",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T11:47:19Z",
+      "title": "fix(ci): flag a NEXT_PUBLIC_ Sarvam reference in any JS/TS file (#225)",
+      "id": 5596504152,
+      "merge_commit": "35af9b2ebb15b7f414de4ec188571b1a89c2226f",
+      "company": "Sarvam AI"
+    },
+    {
+      "repo": "IBM/contextforge-web-ui",
+      "owner": "IBM",
+      "number": 282,
+      "url": "https://github.com/IBM/contextforge-web-ui/pull/282",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T16:53:19Z",
+      "title": "Show authorization guidance when component refresh lacks a valid token",
+      "id": 5678513437,
+      "merge_commit": "03c744e20b87cce6973cbd44c06c9caecb746907",
+      "company": "IBM"
     }
   ],
   "selected_case_studies": [
@@ -4862,16 +4904,79 @@
       "title": "gsheets: an A1 range takes $ and covers the same cells whichever end comes first",
       "id": 5859344554,
       "merge_commit": "f1e3c9e253e531e5965810809c8d6a0763251625"
+    },
+    {
+      "repo": "adobe/react-spectrum",
+      "owner": "adobe",
+      "number": 10841,
+      "url": "https://github.com/adobe/react-spectrum/pull/10841",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T16:44:42Z",
+      "title": "fix: stop CalendarYearPicker from looping at year 9999",
+      "id": 4978677407,
+      "merge_commit": "5f9e20c2ee5024a7e79da5687c2828022f182c6d",
+      "company": "Adobe"
+    },
+    {
+      "repo": "sarvamai/sarvam-ai-cookbook",
+      "owner": "sarvamai",
+      "number": 258,
+      "url": "https://github.com/sarvamai/sarvam-ai-cookbook/pull/258",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T11:47:19Z",
+      "title": "fix(ci): flag a NEXT_PUBLIC_ Sarvam reference in any JS/TS file (#225)",
+      "id": 5596504152,
+      "merge_commit": "35af9b2ebb15b7f414de4ec188571b1a89c2226f",
+      "company": "Sarvam AI"
+    },
+    {
+      "repo": "IBM/contextforge-web-ui",
+      "owner": "IBM",
+      "number": 282,
+      "url": "https://github.com/IBM/contextforge-web-ui/pull/282",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T16:53:19Z",
+      "title": "Show authorization guidance when component refresh lacks a valid token",
+      "id": 5678513437,
+      "merge_commit": "03c744e20b87cce6973cbd44c06c9caecb746907",
+      "company": "IBM"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1966,
+      "url": "https://github.com/brekkylab/backlot/pull/1966",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T11:48:13Z",
+      "title": "hubspot: an owner can be read by owner id or user id",
+      "id": 5859436324,
+      "merge_commit": "b761c289774b04ad76021ae96564d6b1801812ce"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1967,
+      "url": "https://github.com/brekkylab/backlot/pull/1967",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T11:56:39Z",
+      "title": "hubspot: contacts can be read by their email property",
+      "id": 5859565377,
+      "merge_commit": "14c10b58443a338ad179f7db518d9f732878cf30"
     }
   ],
-  "organization_owned_merged_total": 179,
+  "organization_owned_merged_total": 184,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
       "owner": "adobe",
       "type": "Organization",
       "repository": "adobe/react-spectrum",
-      "count": 6
+      "count": 7
     },
     {
       "owner": "amd",
@@ -4901,7 +5006,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 18
+      "count": 20
     },
     {
       "owner": "CapSoftware",
@@ -4997,7 +5102,7 @@
       "owner": "IBM",
       "type": "Organization",
       "repository": "IBM/alchemy-logging",
-      "count": 2
+      "count": 3
     },
     {
       "owner": "intel",
@@ -5111,7 +5216,7 @@
       "owner": "sarvamai",
       "type": "Organization",
       "repository": "sarvamai/sarvam-ai-cookbook",
-      "count": 3
+      "count": 4
     },
     {
       "owner": "scrapertweeter3-prog",
@@ -5222,6 +5327,9 @@
     "https://github.com/cisco-open/app-simulator/pull/226",
     "https://github.com/cisco-open/app-simulator/pull/227",
     "https://github.com/cisco-open/martian-bank-demo/pull/64",
+    "https://github.com/cisco-open/martian-bank-demo/pull/65",
+    "https://github.com/cisco-open/martian-bank-demo/pull/66",
+    "https://github.com/cisco-open/martian-bank-demo/pull/67",
     "https://github.com/cisco-open/otelify.sh/pull/17",
     "https://github.com/cisco/mlspp/pull/477",
     "https://github.com/cisco/mlspp/pull/479",
@@ -5271,17 +5379,13 @@
     "https://github.com/CiscoTestAutomation/genieparser/pull/1011",
     "https://github.com/CiscoTestAutomation/genieparser/pull/1012",
     "https://github.com/Comcast/plax/pull/179",
-    "https://github.com/IBM/contextforge-web-ui/pull/282",
     "https://github.com/IBM/javacore-analyser/pull/707",
+    "https://github.com/IBM/javacore-analyser/pull/708",
+    "https://github.com/IBM/javacore-analyser/pull/710",
+    "https://github.com/IBM/javacore-analyser/pull/712",
+    "https://github.com/IBM/javacore-analyser/pull/713",
     "https://github.com/IBM/mcp-context-forge/pull/7745",
     "https://github.com/IBM/mcp-context-forge/pull/7773",
-    "https://github.com/MoonshotAI/kimi-code/pull/2508",
-    "https://github.com/MoonshotAI/kimi-code/pull/2510",
-    "https://github.com/MoonshotAI/kimi-code/pull/2511",
-    "https://github.com/MoonshotAI/kimi-code/pull/2515",
-    "https://github.com/MoonshotAI/kimi-code/pull/2516",
-    "https://github.com/MoonshotAI/kimi-code/pull/4185",
-    "https://github.com/MoonshotAI/kimi-code/pull/4433",
     "https://github.com/NVIDIA/cuda-rust/pull/1644",
     "https://github.com/NVIDIA/cudaq-pulse/pull/1029",
     "https://github.com/NVIDIA/cudaq-pulse/pull/1033",
@@ -5292,7 +5396,6 @@
     "https://github.com/Netflix/zuul/pull/2228",
     "https://github.com/Samsung/TizenRT/pull/7670",
     "https://github.com/Samsung/TizenRT/pull/7671",
-    "https://github.com/adobe/react-spectrum/pull/10841",
     "https://github.com/adobe/react-spectrum/pull/10864",
     "https://github.com/adobe/spectrum-web-components/pull/6864",
     "https://github.com/anthropics/anthropic-sdk-go/pull/498",
@@ -5339,6 +5442,9 @@
     "https://github.com/cisco-open/app-simulator/pull/226",
     "https://github.com/cisco-open/app-simulator/pull/227",
     "https://github.com/cisco-open/martian-bank-demo/pull/64",
+    "https://github.com/cisco-open/martian-bank-demo/pull/65",
+    "https://github.com/cisco-open/martian-bank-demo/pull/66",
+    "https://github.com/cisco-open/martian-bank-demo/pull/67",
     "https://github.com/cisco-open/otelify.sh/pull/17",
     "https://github.com/cisco/mlspp/pull/477",
     "https://github.com/cisco/mlspp/pull/479",
@@ -5386,6 +5492,8 @@
     "https://github.com/microsoft/physical-ai-toolchain/pull/2291",
     "https://github.com/microsoft/pyright/pull/11924",
     "https://github.com/microsoft/pyright/pull/11935",
+    "https://github.com/microsoft/vscode-cmake-tools/pull/5207",
+    "https://github.com/microsoft/vscode-cmake-tools/pull/5208",
     "https://github.com/microsoft/winget-pkgs/pull/459052",
     "https://github.com/openai/openai-cookbook/pull/3229",
     "https://github.com/openai/openai-cookbook/pull/3246",
@@ -5397,7 +5505,6 @@
     "https://github.com/sarvamai/sarvam-ai-cookbook/pull/183",
     "https://github.com/sarvamai/sarvam-ai-cookbook/pull/184",
     "https://github.com/sarvamai/sarvam-ai-cookbook/pull/257",
-    "https://github.com/sarvamai/sarvam-ai-cookbook/pull/258",
     "https://github.com/sarvamai/skills/pull/5",
     "https://github.com/supabase/dbdev/pull/551",
     "https://github.com/supabase/dbdev/pull/552",
