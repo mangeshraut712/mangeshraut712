@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f2ce5f7580637a1447bba79494b59e5355595169/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f2ce5f7580637a1447bba79494b59e5355595169/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f2ce5f7580637a1447bba79494b59e5355595169/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5670babb45222cc496cbd74d8acf1e634bcdd60b/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5670babb45222cc496cbd74d8acf1e634bcdd60b/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5670babb45222cc496cbd74d8acf1e634bcdd60b/banner-dark.svg" />
   </picture>
 </p>
 
@@ -222,9 +222,9 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f2ce5f7580637a1447bba79494b59e5355595169/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f2ce5f7580637a1447bba79494b59e5355595169/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f2ce5f7580637a1447bba79494b59e5355595169/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5670babb45222cc496cbd74d8acf1e634bcdd60b/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5670babb45222cc496cbd74d8acf1e634bcdd60b/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5670babb45222cc496cbd74d8acf1e634bcdd60b/trajectory-dark.svg" />
   </picture>
 </p>
 
@@ -235,17 +235,17 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 <details>
 <summary><b>Contribution breakdown and data sources</b></summary>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-16 20:26 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-16 20:32 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 10,248 |
-| Rolling 1-year calendar contributions | 10,588 |
-| Commits | 6,053 |
+| Contribution-calendar total (YTD) | 10,250 |
+| Rolling 1-year calendar contributions | 10,590 |
+| Commits | 6,055 |
 | Pull requests | 2,790 |
 | Reviews | 479 |
 | Issues | 290 |
-| All-time contributions | 11,895 |
+| All-time contributions | 11,897 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
