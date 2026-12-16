@@ -50,7 +50,7 @@ I turned my open-source workflow into a skill that helps contributors reproduce 
 ## Open-source contributions
 
 <!-- merges:start -->
-Verified contributions across **45 target repositories**, as of December 15, 2026 (IST). Current contribution work is limited to these target groups.
+Verified contributions across **45 target repositories**, as of December 16, 2026 (IST). Current contribution work is limited to these target groups.
 <!-- merges:end -->
 
 ### Target organizations
@@ -58,7 +58,7 @@ Verified contributions across **45 target repositories**, as of December 15, 202
 <!-- targets:start -->
 **Target merge goal: 136 / 200 (68.0%)**. Merged PRs across **22 of 26 target groups**.
 
-**158 open target PRs** · [Merge evidence and scope](data/oss-scoreboard.json)
+**162 open target PRs** · [Merge evidence and scope](data/oss-scoreboard.json)
 
 | Merged PRs per group | Target organizations · latest merge |
 | ---: | :--- |
@@ -77,13 +77,13 @@ Verified contributions across **45 target repositories**, as of December 15, 202
 <!-- watchlist:start -->
 #### First-merge watchlist
 
-**4 target groups with 0 merged PRs** · **64 open PRs** across 4 of them. Each count links to a live GitHub search.
+**4 target groups with 0 merged PRs** · **63 open PRs** across 4 of them. Each count links to a live GitHub search.
 
 | Target group | Merged PRs | Open PRs | Selected open PRs |
 | :--- | ---: | ---: | :--- |
 | **Cisco** | 0 | [20](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests) | [terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1010](https://github.com/CiscoTestAutomation/genieparser/pull/1010) · [mlspp #477](https://github.com/cisco/mlspp/pull/477) · [otelify.sh #17](https://github.com/cisco-open/otelify.sh/pull/17) |
 | **SpaceX / xAI** | 0 | [19](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests) | [x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [priompt #31](https://github.com/anysphere/priompt/pull/31) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
-| **Anthropic** | 0 | [14](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
+| **Anthropic** | 0 | [13](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
 | **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
 <!-- watchlist:end -->
 

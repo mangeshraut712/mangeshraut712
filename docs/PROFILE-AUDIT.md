@@ -544,3 +544,9 @@ The [merge ledger](../data/oss-scoreboard.json) matched the 208 public upstream 
 The [speech model card](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/MODEL_CARD.md) supplies the mean frame F1 for clean and noisy clips. The September 11 CI figures cited above came from an earlier run. The [retrieval report](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/RESULTS.md) supplies Recall@5 and MRR for 40 questions using offline TF-IDF. These are recorded measurements. The profile refresh did not rerun either benchmark.
 
 The [Incident Desk demo](https://mangeshraut712.github.io/agent-console/) is a recorded replay with seeded telemetry. The [2×2 lab](https://mangeshraut712.github.io/ai-rubiks-cube/legacy-2x2-solver/index.html) runs the deterministic solver. The [VoteDine preview](https://mangeshraut712.github.io/VoteDine/) is a static frontend. Real-time voting requires the application server.
+
+## 16 December 2026: unavailable upstream evidence
+
+The scheduled merge refresh stopped because one previously verified record was absent from the complete authored-PR inventory: `muslimuddin-dev/schoolseed#8` (database ID `5818316042`). Both its repository and pull-request REST endpoints returned HTTP 404 during manual review. That does not establish whether the repository was deleted or made private.
+
+The prior merge evidence is retained under `unavailable_merge_evidence` with its last verification and review dates, but excluded from current publicly verifiable totals. The missing-evidence safeguard in `sync_oss.py` remains unchanged. The live inventory reconciled 213 accessible upstream merges; the 136 target-group merge count is unchanged. All 33 profile tests passed.
