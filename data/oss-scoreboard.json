@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 213,
-  "total": 213,
-  "company_total": 136,
+  "external_merged_total": 215,
+  "total": 215,
+  "company_total": 137,
   "goal": 200,
   "organizations": [
     {
@@ -224,10 +224,11 @@
     {
       "owner": "sarvamai",
       "company": "Sarvam AI",
-      "count": 2,
+      "count": 3,
       "prs": [
         "https://github.com/sarvamai/sarvam-ai-cookbook/pull/185",
-        "https://github.com/sarvamai/sarvam-ai-cookbook/pull/116"
+        "https://github.com/sarvamai/sarvam-ai-cookbook/pull/116",
+        "https://github.com/sarvamai/sarvam-ai-cookbook/pull/259"
       ]
     },
     {
@@ -2151,6 +2152,19 @@
       "id": 5677629014,
       "merge_commit": "5de3f68bc27d339c2b5c903068c3c4dba26e6ae3",
       "company": "Amazon/AWS"
+    },
+    {
+      "repo": "sarvamai/sarvam-ai-cookbook",
+      "owner": "sarvamai",
+      "number": 259,
+      "url": "https://github.com/sarvamai/sarvam-ai-cookbook/pull/259",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T11:43:16Z",
+      "title": "fix(soundbox): build the silent-WAV placeholder at Bulbul's format (#219)",
+      "id": 5596549701,
+      "merge_commit": "ab8cee41ed60954e1bd41cc3ba02725567ec6c9b",
+      "company": "Sarvam AI"
     }
   ],
   "selected_case_studies": [
@@ -4823,9 +4837,34 @@
       "id": 5677629014,
       "merge_commit": "5de3f68bc27d339c2b5c903068c3c4dba26e6ae3",
       "company": "Amazon/AWS"
+    },
+    {
+      "repo": "sarvamai/sarvam-ai-cookbook",
+      "owner": "sarvamai",
+      "number": 259,
+      "url": "https://github.com/sarvamai/sarvam-ai-cookbook/pull/259",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T11:43:16Z",
+      "title": "fix(soundbox): build the silent-WAV placeholder at Bulbul's format (#219)",
+      "id": 5596549701,
+      "merge_commit": "ab8cee41ed60954e1bd41cc3ba02725567ec6c9b",
+      "company": "Sarvam AI"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1954,
+      "url": "https://github.com/brekkylab/backlot/pull/1954",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-16T09:43:26Z",
+      "title": "gsheets: an A1 range takes $ and covers the same cells whichever end comes first",
+      "id": 5859344554,
+      "merge_commit": "f1e3c9e253e531e5965810809c8d6a0763251625"
     }
   ],
-  "organization_owned_merged_total": 177,
+  "organization_owned_merged_total": 179,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -4862,7 +4901,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 17
+      "count": 18
     },
     {
       "owner": "CapSoftware",
@@ -5072,7 +5111,7 @@
       "owner": "sarvamai",
       "type": "Organization",
       "repository": "sarvamai/sarvam-ai-cookbook",
-      "count": 2
+      "count": 3
     },
     {
       "owner": "scrapertweeter3-prog",
@@ -5233,6 +5272,7 @@
     "https://github.com/CiscoTestAutomation/genieparser/pull/1012",
     "https://github.com/Comcast/plax/pull/179",
     "https://github.com/IBM/contextforge-web-ui/pull/282",
+    "https://github.com/IBM/javacore-analyser/pull/707",
     "https://github.com/IBM/mcp-context-forge/pull/7745",
     "https://github.com/IBM/mcp-context-forge/pull/7773",
     "https://github.com/MoonshotAI/kimi-code/pull/2508",
@@ -5244,6 +5284,7 @@
     "https://github.com/MoonshotAI/kimi-code/pull/4433",
     "https://github.com/NVIDIA/cuda-rust/pull/1644",
     "https://github.com/NVIDIA/cudaq-pulse/pull/1029",
+    "https://github.com/NVIDIA/cudaq-pulse/pull/1033",
     "https://github.com/Netflix/dgs-codegen/pull/996",
     "https://github.com/Netflix/hollow/pull/876",
     "https://github.com/Netflix/metaflow-docs/pull/200",
@@ -5357,7 +5398,6 @@
     "https://github.com/sarvamai/sarvam-ai-cookbook/pull/184",
     "https://github.com/sarvamai/sarvam-ai-cookbook/pull/257",
     "https://github.com/sarvamai/sarvam-ai-cookbook/pull/258",
-    "https://github.com/sarvamai/sarvam-ai-cookbook/pull/259",
     "https://github.com/sarvamai/skills/pull/5",
     "https://github.com/supabase/dbdev/pull/551",
     "https://github.com/supabase/dbdev/pull/552",
