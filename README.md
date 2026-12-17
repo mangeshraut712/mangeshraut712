@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f601c47b83f2c3173abcdf59c95bc9951a0a078f/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f601c47b83f2c3173abcdf59c95bc9951a0a078f/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f601c47b83f2c3173abcdf59c95bc9951a0a078f/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/a56f3b3fc54e7c9fa2fbb9e9925479fd1aa89d52/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/a56f3b3fc54e7c9fa2fbb9e9925479fd1aa89d52/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/a56f3b3fc54e7c9fa2fbb9e9925479fd1aa89d52/banner-dark.svg" />
   </picture>
 </p>
 
@@ -224,9 +224,9 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f601c47b83f2c3173abcdf59c95bc9951a0a078f/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f601c47b83f2c3173abcdf59c95bc9951a0a078f/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f601c47b83f2c3173abcdf59c95bc9951a0a078f/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/a56f3b3fc54e7c9fa2fbb9e9925479fd1aa89d52/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/a56f3b3fc54e7c9fa2fbb9e9925479fd1aa89d52/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/a56f3b3fc54e7c9fa2fbb9e9925479fd1aa89d52/trajectory-dark.svg" />
   </picture>
 </p>
 
@@ -237,7 +237,7 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 <details>
 <summary><b>Contribution breakdown and data sources</b></summary>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-17 19:42 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-17 19:56 UTC**.
 
 | Activity | Count |
 | --- | ---: |
