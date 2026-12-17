@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 225,
-  "total": 225,
-  "company_total": 141,
+  "external_merged_total": 227,
+  "total": 227,
+  "company_total": 143,
   "goal": 200,
   "organizations": [
     {
@@ -199,13 +199,14 @@
     {
       "owner": "NVIDIA",
       "company": "NVIDIA",
-      "count": 5,
+      "count": 6,
       "prs": [
         "https://github.com/NVIDIA/cuda-python/pull/3240",
         "https://github.com/NVIDIA/cuda-python/pull/3241",
         "https://github.com/NVIDIA/cuda-python/pull/3224",
         "https://github.com/NVIDIA/TensorRT-Model-Connect/pull/1863",
-        "https://github.com/NVIDIA/TensorRT-Model-Connect/pull/1862"
+        "https://github.com/NVIDIA/TensorRT-Model-Connect/pull/1862",
+        "https://github.com/NVIDIA/cudaq-pulse/pull/1033"
       ]
     },
     {
@@ -269,9 +270,10 @@
     {
       "owner": "carbon-design-system",
       "company": "IBM",
-      "count": 1,
+      "count": 2,
       "prs": [
-        "https://github.com/carbon-design-system/carbon/pull/24019"
+        "https://github.com/carbon-design-system/carbon/pull/24019",
+        "https://github.com/carbon-design-system/carbon/pull/24312"
       ]
     },
     {
@@ -2221,6 +2223,32 @@
       "id": 5846622001,
       "merge_commit": "2f44f8b21362032e791cfb5e96012f01172a05d7",
       "company": "Google"
+    },
+    {
+      "repo": "carbon-design-system/carbon",
+      "owner": "carbon-design-system",
+      "number": 24312,
+      "url": "https://github.com/carbon-design-system/carbon/pull/24312",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T21:18:47Z",
+      "title": "fix(web-components): skip story-only helper files in registration-coverage",
+      "id": 5573750618,
+      "merge_commit": "f60c2c020b469edc7f4010469ba50ac21439203d",
+      "company": "IBM"
+    },
+    {
+      "repo": "NVIDIA/cudaq-pulse",
+      "owner": "NVIDIA",
+      "number": 1033,
+      "url": "https://github.com/NVIDIA/cudaq-pulse/pull/1033",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T20:34:09Z",
+      "title": "Validate lattice names and reject undersized rings",
+      "id": 5863924271,
+      "merge_commit": "10598e8b2ec64c1bf75b61b4f6eab74c99de75cf",
+      "company": "NVIDIA"
     }
   ],
   "selected_case_studies": [
@@ -5042,9 +5070,35 @@
       "title": "jira: search reads workType clauses as issue types",
       "id": 5870567358,
       "merge_commit": "65d6202fe458670aec40b6fa7ff79697c35daedf"
+    },
+    {
+      "repo": "carbon-design-system/carbon",
+      "owner": "carbon-design-system",
+      "number": 24312,
+      "url": "https://github.com/carbon-design-system/carbon/pull/24312",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T21:18:47Z",
+      "title": "fix(web-components): skip story-only helper files in registration-coverage",
+      "id": 5573750618,
+      "merge_commit": "f60c2c020b469edc7f4010469ba50ac21439203d",
+      "company": "IBM"
+    },
+    {
+      "repo": "NVIDIA/cudaq-pulse",
+      "owner": "NVIDIA",
+      "number": 1033,
+      "url": "https://github.com/NVIDIA/cudaq-pulse/pull/1033",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T20:34:09Z",
+      "title": "Validate lattice names and reject undersized rings",
+      "id": 5863924271,
+      "merge_commit": "10598e8b2ec64c1bf75b61b4f6eab74c99de75cf",
+      "company": "NVIDIA"
     }
   ],
-  "organization_owned_merged_total": 189,
+  "organization_owned_merged_total": 191,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -5093,7 +5147,7 @@
       "owner": "carbon-design-system",
       "type": "Organization",
       "repository": "carbon-design-system/carbon",
-      "count": 1
+      "count": 2
     },
     {
       "owner": "Comcast",
@@ -5243,7 +5297,7 @@
       "owner": "NVIDIA",
       "type": "Organization",
       "repository": "NVIDIA/cuda-python",
-      "count": 5
+      "count": 6
     },
     {
       "owner": "oceanbase",
@@ -5369,7 +5423,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 170,
+  "public_open_total": 168,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5464,7 +5518,6 @@
     "https://github.com/IBM/mcp-context-forge/pull/7773",
     "https://github.com/NVIDIA/cuda-rust/pull/1644",
     "https://github.com/NVIDIA/cudaq-pulse/pull/1029",
-    "https://github.com/NVIDIA/cudaq-pulse/pull/1033",
     "https://github.com/Netflix/dgs-codegen/pull/996",
     "https://github.com/Netflix/hollow/pull/876",
     "https://github.com/Netflix/metaflow-docs/pull/200",
@@ -5514,7 +5567,6 @@
     "https://github.com/awslabs/stickler/pull/713",
     "https://github.com/awslabs/stickler/pull/715",
     "https://github.com/awslabs/stickler/pull/716",
-    "https://github.com/carbon-design-system/carbon/pull/24312",
     "https://github.com/cisco-open/app-simulator/pull/226",
     "https://github.com/cisco-open/app-simulator/pull/227",
     "https://github.com/cisco-open/martian-bank-demo/pull/64",
