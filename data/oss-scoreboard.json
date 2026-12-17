@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 223,
-  "total": 223,
-  "company_total": 140,
+  "external_merged_total": 225,
+  "total": 225,
+  "company_total": 141,
   "goal": 200,
   "organizations": [
     {
@@ -123,11 +123,12 @@
     {
       "owner": "google",
       "company": "Google",
-      "count": 3,
+      "count": 4,
       "prs": [
         "https://github.com/google/adk-go/pull/1956",
         "https://github.com/google/adk-go/pull/1983",
-        "https://github.com/google/sbsim/pull/187"
+        "https://github.com/google/sbsim/pull/187",
+        "https://github.com/google/adk-go/pull/2972"
       ]
     },
     {
@@ -2207,6 +2208,19 @@
       "id": 5678513437,
       "merge_commit": "03c744e20b87cce6973cbd44c06c9caecb746907",
       "company": "IBM"
+    },
+    {
+      "repo": "google/adk-go",
+      "owner": "google",
+      "number": 2972,
+      "url": "https://github.com/google/adk-go/pull/2972",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T11:12:04Z",
+      "title": "fix(adkrest): ignore closed-socket writes during live teardown",
+      "id": 5846622001,
+      "merge_commit": "2f44f8b21362032e791cfb5e96012f01172a05d7",
+      "company": "Google"
     }
   ],
   "selected_case_studies": [
@@ -5003,9 +5017,34 @@
       "title": "Slack pagination tests restore the sample workspace after each case",
       "id": 5881200699,
       "merge_commit": "637bbdc44175e7f01d1c904e73889e88c0d6ceb8"
+    },
+    {
+      "repo": "google/adk-go",
+      "owner": "google",
+      "number": 2972,
+      "url": "https://github.com/google/adk-go/pull/2972",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T11:12:04Z",
+      "title": "fix(adkrest): ignore closed-socket writes during live teardown",
+      "id": 5846622001,
+      "merge_commit": "2f44f8b21362032e791cfb5e96012f01172a05d7",
+      "company": "Google"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1977,
+      "url": "https://github.com/brekkylab/backlot/pull/1977",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T07:49:11Z",
+      "title": "jira: search reads workType clauses as issue types",
+      "id": 5870567358,
+      "merge_commit": "65d6202fe458670aec40b6fa7ff79697c35daedf"
     }
   ],
-  "organization_owned_merged_total": 187,
+  "organization_owned_merged_total": 189,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -5042,7 +5081,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 23
+      "count": 24
     },
     {
       "owner": "CapSoftware",
@@ -5126,7 +5165,7 @@
       "owner": "google",
       "type": "Organization",
       "repository": "google/adk-go",
-      "count": 3
+      "count": 4
     },
     {
       "owner": "google-gemini",
@@ -5330,7 +5369,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 171,
+  "public_open_total": 170,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5415,6 +5454,7 @@
     "https://github.com/CiscoTestAutomation/genieparser/pull/1011",
     "https://github.com/CiscoTestAutomation/genieparser/pull/1012",
     "https://github.com/Comcast/plax/pull/179",
+    "https://github.com/Comcast/plax/pull/180",
     "https://github.com/IBM/javacore-analyser/pull/707",
     "https://github.com/IBM/javacore-analyser/pull/708",
     "https://github.com/IBM/javacore-analyser/pull/710",
@@ -5495,7 +5535,6 @@
     "https://github.com/fosslight/fosslight/pull/1196",
     "https://github.com/fosslight/fosslight/pull/1198",
     "https://github.com/google/adk-go/pull/1980",
-    "https://github.com/google/adk-go/pull/2972",
     "https://github.com/google/dtoolkit/pull/207",
     "https://github.com/google/libultrahdr/pull/511",
     "https://github.com/jpmorganchase/Phantom/pull/137",
