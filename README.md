@@ -35,6 +35,8 @@ I’m **Mangesh Raut**, a software engineer building **developer tools, real-tim
 
 ## Featured projects
 
+[Explore the project directory](docs/projects.md) for interactive demos, source repositories and local setup notes.
+
 **[Incident Desk](https://github.com/mangeshraut712/agent-console) · AI agents and real-time systems**
 
 Why did checkout slow down? [Replay the investigation](https://mangeshraut712.github.io/agent-console/) and follow the agent from its first log query to its verdict. The demo uses recorded incidents and runs without a key. I built a scorecard to check the trace and a [WebSocket console](https://github.com/mangeshraut712/agent-console/blob/main/DECISIONS.md) that puts events back in order after a reconnect.
@@ -176,7 +178,7 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 | [Agent Console](https://github.com/mangeshraut712/agent-console/blob/main/package.json) | Next.js · React · TypeScript · Turbopack · ws |
 | [HindAI](https://github.com/mangeshraut712/Hindai/blob/main/package.json) · [Worker](https://github.com/mangeshraut712/Hindai/tree/main/workers/hindai-gemma) | Next.js · React · Cloudflare Workers AI |
 | [Gravity](https://github.com/mangeshraut712/Gravity-SaaS-Agent/tree/main/apps) | Next.js dashboard · Express 4 gateway · Supabase |
-| [Portfolio](https://github.com/mangeshraut712/mangeshrautarchive/blob/main/requirements.txt) | FastAPI · Uvicorn · Pydantic · httpx |
+| [Portfolio](https://github.com/mangeshraut712/mangeshraut712.github.io/blob/main/requirements.txt) | FastAPI · Uvicorn · Pydantic · httpx |
 | [Career Agent](https://github.com/mangeshraut712/career-agent-pro/blob/main/backend/requirements.txt) | FastAPI · OpenAI SDK · Pydantic |
 | [Sarvam Cookbook](https://github.com/mangeshraut712/sarvam-ai-cookbook/blob/main/examples/Realtime_Speech_Captioning/requirements.txt) | Sarvam SDK · Flask-SocketIO · websockets |
 
