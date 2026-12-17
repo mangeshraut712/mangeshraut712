@@ -3,8 +3,8 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 220,
-  "total": 220,
+  "external_merged_total": 223,
+  "total": 223,
   "company_total": 140,
   "goal": 200,
   "organizations": [
@@ -4967,9 +4967,45 @@
       "title": "hubspot: contacts can be read by their email property",
       "id": 5859565377,
       "merge_commit": "14c10b58443a338ad179f7db518d9f732878cf30"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1978,
+      "url": "https://github.com/brekkylab/backlot/pull/1978",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T06:36:58Z",
+      "title": "notion: 2026-03-11 responses omit archived and retain in_trash",
+      "id": 5870872585,
+      "merge_commit": "56680eb435bd275792a139519603e3afccd6cbb4"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1979,
+      "url": "https://github.com/brekkylab/backlot/pull/1979",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T06:46:01Z",
+      "title": "gmail: has searches filter attachment types, user labels and star kinds",
+      "id": 5871080311,
+      "merge_commit": "a69dca536a530c52b83e96177e1a548692e715de"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 1993,
+      "url": "https://github.com/brekkylab/backlot/pull/1993",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-17T06:53:54Z",
+      "title": "Slack pagination tests restore the sample workspace after each case",
+      "id": 5881200699,
+      "merge_commit": "637bbdc44175e7f01d1c904e73889e88c0d6ceb8"
     }
   ],
-  "organization_owned_merged_total": 184,
+  "organization_owned_merged_total": 187,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -5006,7 +5042,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 20
+      "count": 23
     },
     {
       "owner": "CapSoftware",
@@ -5294,7 +5330,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 173,
+  "public_open_total": 171,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
