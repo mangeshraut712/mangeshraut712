@@ -78,17 +78,18 @@ def gql(query: str, variables: dict | None = None) -> dict:
 
 
 def age_string(start: date, end: date) -> str:
-    y = end.year - start.year
-    m = end.month - start.month
-    d = end.day - start.day
-    if d < 0:
-        m -= 1
-        prev = end.month - 1 or 12
-        year = end.year if end.month > 1 else end.year - 1
-        d += monthrange(year, prev)[1]
-    if m < 0:
-        y -= 1
-        m += 12
+    # Count whole months first, then the days left after stepping that many
+    # months from start (clamped to month end, e.g. Jan 31 + 1 month = Feb 28).
+    # Borrowing the previous month's length instead gave negative days when
+    # start fell on a day the short month does not have (Jan 31 to Mar 1).
+    months = (end.year - start.year) * 12 + end.month - start.month
+    if end.day < start.day:
+        months -= 1
+    year, month = divmod(start.year * 12 + start.month - 1 + months, 12)
+    month += 1
+    anchor = date(year, month, min(start.day, monthrange(year, month)[1]))
+    d = (end - anchor).days
+    y, m = divmod(months, 12)
     return f"{y} years, {m} months, {d} days"
 
 
