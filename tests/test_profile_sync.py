@@ -6,7 +6,6 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
-from xml.etree import ElementTree as ET
 
 SPEC = importlib.util.spec_from_file_location('sync', Path(__file__).resolve().parents[1] / 'scripts/update_neofetch.py')
 sync = importlib.util.module_from_spec(SPEC)
