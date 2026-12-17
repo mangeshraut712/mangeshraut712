@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/64063f790646257df57993e1002058aa82066b97/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/64063f790646257df57993e1002058aa82066b97/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/64063f790646257df57993e1002058aa82066b97/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8b6a35c04c7297c1884e4094455dc9bfce9b7c63/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8b6a35c04c7297c1884e4094455dc9bfce9b7c63/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8b6a35c04c7297c1884e4094455dc9bfce9b7c63/banner-dark.svg" />
   </picture>
 </p>
 
@@ -56,7 +56,7 @@ Verified contributions across **46 target repositories**, as of December 17, 202
 ### Target organizations
 
 <!-- targets:start -->
-**Target merge goal: 140 / 200 (70.0%)**. Merged PRs across **22 of 26 target groups**.
+**Target merge goal: 141 / 200 (70.5%)**. Merged PRs across **22 of 26 target groups**.
 
 **162 open target PRs** · [Merge evidence and scope](data/oss-scoreboard.json)
 
@@ -67,8 +67,8 @@ Verified contributions across **46 target repositories**, as of December 17, 202
 | 12 | [AMD](https://github.com/amd/gaia/pull/9882) |
 | 8 | [Apple](https://github.com/apple/pkl-intellij/pull/294) |
 | 7 | [Adobe](https://github.com/adobe/react-spectrum/pull/10841) |
-| 5 | [NVIDIA](https://github.com/NVIDIA/cuda-python/pull/3240) · [Salesforce](https://github.com/salesforce/zana/pull/1029) |
-| 4 | [Google](https://github.com/google/adk-go/pull/1956) · [IBM](https://github.com/IBM/contextforge-web-ui/pull/282) · [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/258) |
+| 5 | [Google](https://github.com/google/adk-go/pull/2972) · [NVIDIA](https://github.com/NVIDIA/cuda-python/pull/3240) · [Salesforce](https://github.com/salesforce/zana/pull/1029) |
+| 4 | [IBM](https://github.com/IBM/contextforge-web-ui/pull/282) · [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/258) |
 | 3 | [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
 | 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [Intel](https://github.com/intel/llvm/pull/23734) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Vercel](https://github.com/vercel/streamdown/pull/792) |
 | 1 | [GitHub](https://github.com/github/gitignore/pull/4942) · [Meta](https://github.com/meta/lexical/pull/9707) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
@@ -118,7 +118,7 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 <!-- progress:start -->
 | Month (IST) | Merged PRs |
 | --- | ---: |
-| 2026-12 | 41 |
+| 2026-12 | 42 |
 | 2026-11 | 72 |
 | 2026-10 | 19 |
 | 2026-09 | 3 |
@@ -222,30 +222,30 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/64063f790646257df57993e1002058aa82066b97/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/64063f790646257df57993e1002058aa82066b97/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/64063f790646257df57993e1002058aa82066b97/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8b6a35c04c7297c1884e4094455dc9bfce9b7c63/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8b6a35c04c7297c1884e4094455dc9bfce9b7c63/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8b6a35c04c7297c1884e4094455dc9bfce9b7c63/trajectory-dark.svg" />
   </picture>
 </p>
 
 <!-- inventory:start -->
-**148 public repositories** · [47 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [101 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
+**149 public repositories** · [48 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [101 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
 <!-- inventory:end -->
 
 <details>
 <summary><b>Contribution breakdown and data sources</b></summary>
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-17 07:45 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-17 12:06 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 10,322 |
-| Rolling 1-year calendar contributions | 10,662 |
-| Commits | 6,122 |
-| Pull requests | 2,793 |
+| Contribution-calendar total (YTD) | 10,429 |
+| Rolling 1-year calendar contributions | 10,769 |
+| Commits | 6,194 |
+| Pull requests | 2,828 |
 | Reviews | 479 |
 | Issues | 290 |
-| All-time contributions | 11,969 |
+| All-time contributions | 12,076 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
