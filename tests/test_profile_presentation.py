@@ -106,3 +106,21 @@ class PresentationTests(unittest.TestCase):
         mapping = {g["owner"].lower(): g["company"] for g in groups}
         self.assertEqual(mapping["google-deepmind"], "Google")
         self.assertEqual(mapping["webosose"], "LG")
+
+    def test_chart_geometry_matches_published_values(self):
+        for theme in ("light", "dark"):
+            def card(name):
+                return ET.parse(ROOT / f"{name}-{theme}.svg").getroot()
+
+            metrics = card("metrics")
+            for group in metrics.findall("./{*}g"):
+                values = [float(t.text) for t in group.findall("./{*}text")
+                          if re.fullmatch(r"\d+\.\d+", t.text or "")]
+                widths = [float(r.get("width")) for r in group.findall("./{*}rect")]
+                self.assertEqual(len(values), 2)
+                for value, total, bar in zip(values, widths[::2], widths[1::2]):
+                    self.assertAlmostEqual(bar, total * value, delta=0.001)
+            self.assertEqual(len(card("scaling").findall(".//{*}circle")), 72 + 9)
+            tiles = card("reviews").findall(".//{*}rect[@height='26']")
+            self.assertEqual(len(tiles), 20 + 21)
+            self.assertIn("200 messages", "".join(card("sequence").itertext()))
