@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/banner-dark.svg" />
   </picture>
 </p>
 
@@ -234,9 +234,9 @@ I test speech detection under noise and retrieval against a fixed set of questio
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/trajectory-dark.svg" />
   </picture>
 </p>
 
@@ -247,17 +247,17 @@ I test speech detection under noise and retrieval against a fixed set of questio
 **149 public repositories** · [48 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [101 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
 <!-- inventory:end -->
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-18 04:51 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-18 04:56 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 10,748 |
-| Rolling 1-year calendar contributions | 11,088 |
-| Commits | 6,438 |
+| Contribution-calendar total (YTD) | 10,750 |
+| Rolling 1-year calendar contributions | 11,090 |
+| Commits | 6,440 |
 | Pull requests | 2,901 |
 | Reviews | 479 |
 | Issues | 290 |
-| All-time contributions | 12,395 |
+| All-time contributions | 12,397 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
