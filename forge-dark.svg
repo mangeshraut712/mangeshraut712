@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 318" width="820" height="318" font-family="system-ui,sans-serif"><title>ForgeAPI · How a keyed write reaches storage</title>
+<rect x="1" y="1" width="818" height="316" rx="18" fill="#0d1117" stroke="#343d49"/>
+<text x="24" y="36" font-size="21" font-weight="700" text-anchor="start" fill="#f0f6fc">ForgeAPI   /   POST /v1/todos</text>
+<text x="796" y="36" font-size="16" font-weight="500" text-anchor="end" fill="#adb9c8">With an idempotency key</text>
+<rect x="24" y="63" width="150" height="78" rx="12" fill="#161b22" stroke="#69b4ff"/>
+<text x="99.0" y="95" font-size="19" font-weight="700" text-anchor="middle" fill="#69b4ff">Client</text>
+<text x="99.0" y="120" font-size="16" font-weight="500" text-anchor="middle" fill="#f0f6fc">Send key</text>
+<rect x="220" y="63" width="174" height="78" rx="12" fill="#161b22" stroke="#69b4ff"/>
+<text x="307.0" y="95" font-size="19" font-weight="700" text-anchor="middle" fill="#69b4ff">Fastify</text>
+<text x="307.0" y="120" font-size="16" font-weight="500" text-anchor="middle" fill="#f0f6fc">Check access</text>
+<rect x="440" y="63" width="166" height="78" rx="12" fill="#161b22" stroke="#c8a7ff"/>
+<text x="523.0" y="95" font-size="19" font-weight="700" text-anchor="middle" fill="#c8a7ff">Prisma</text>
+<text x="523.0" y="120" font-size="16" font-weight="500" text-anchor="middle" fill="#f0f6fc">Match request</text>
+<rect x="652" y="63" width="144" height="78" rx="12" fill="#161b22" stroke="#56d399"/>
+<text x="724.0" y="95" font-size="19" font-weight="700" text-anchor="middle" fill="#56d399">PostgreSQL</text>
+<text x="724.0" y="120" font-size="16" font-weight="500" text-anchor="middle" fill="#f0f6fc">Read or write</text>
+<path d="M174 102h44m-8 -6 8 6-8 6" stroke="#69b4ff" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<path d="M394 102h44m-8 -6 8 6-8 6" stroke="#69b4ff" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<path d="M606 102h44m-8 -6 8 6-8 6" stroke="#69b4ff" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<path d="M307 141v22H99v19m-6-8 6 8 6-8" stroke="#69b4ff" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<rect x="24" y="184" width="150" height="102" rx="12" fill="#161b22" stroke="#343d49"/>
+<text x="99" y="220" font-size="19" font-weight="700" text-anchor="middle" fill="#69b4ff">Redis</text>
+<text x="99" y="245" font-size="16" font-weight="500" text-anchor="middle" fill="#adb9c8">Quota per</text>
+<text x="99" y="265" font-size="16" font-weight="500" text-anchor="middle" fill="#adb9c8">UTC window</text>
+<path d="M523 141v9H350v23H230v99" stroke="#c8a7ff" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<path d="M230 192h24m-7 -5 7 5-7 5" stroke="#c8a7ff" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="269" y="198" font-size="17" font-weight="700" text-anchor="start" fill="#56d399">New key</text>
+<text x="437" y="198" font-size="17" font-weight="500" text-anchor="start" fill="#f0f6fc">Create once and save the response</text>
+<path d="M230 232h24m-7 -5 7 5-7 5" stroke="#c8a7ff" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="269" y="238" font-size="17" font-weight="700" text-anchor="start" fill="#69b4ff">Same request</text>
+<text x="437" y="238" font-size="17" font-weight="500" text-anchor="start" fill="#f0f6fc">Replay the stored response</text>
+<path d="M230 272h24m-7 -5 7 5-7 5" stroke="#c8a7ff" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="269" y="278" font-size="17" font-weight="700" text-anchor="start" fill="#c8a7ff">Body changed</text>
+<text x="437" y="278" font-size="17" font-weight="500" text-anchor="start" fill="#f0f6fc">Return 409 Conflict</text>
+</svg>

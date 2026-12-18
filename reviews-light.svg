@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 245" width="820" height="245" font-family="system-ui,sans-serif"><title>Policy replay and hand review · two different evaluation methods</title>
+<rect x="1" y="1" width="401" height="242" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<text x="22" y="36" font-size="21" font-weight="700" text-anchor="start" fill="#1f2328">Repair Proof</text>
+<text x="22" y="65" font-size="17" font-weight="500" text-anchor="start" fill="#52606d">20 authored policy cases</text>
+<rect x="22.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="40.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="58.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="76.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="94.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="112.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="130.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="148.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="166.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="184.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="202.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="220.0" y="85" width="15.0" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="23" y="134" width="11" height="11" rx="2" fill="#0969da" stroke="#0969da"/>
+<text x="45" y="146" font-size="18" font-weight="750" text-anchor="start" fill="#0969da">12</text>
+<text x="77" y="146" font-size="17" font-weight="500" text-anchor="start" fill="#1f2328">repairable cases accepted</text>
+<rect x="238.0" y="85" width="15.0" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="256.0" y="85" width="15.0" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="274.0" y="85" width="15.0" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="292.0" y="85" width="15.0" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="310.0" y="85" width="15.0" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="328.0" y="85" width="15.0" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="346.0" y="85" width="15.0" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="364.0" y="85" width="15.0" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="23" y="165" width="11" height="11" rx="2" fill="#137840" stroke="#137840"/>
+<text x="45" y="177" font-size="18" font-weight="750" text-anchor="start" fill="#137840">8</text>
+<text x="77" y="177" font-size="17" font-weight="500" text-anchor="start" fill="#1f2328">unsafe cases rejected</text>
+<rect x="418" y="1" width="401" height="242" rx="17" fill="#ffffff" stroke="#d0d7de"/>
+<text x="439" y="36" font-size="21" font-weight="700" text-anchor="start" fill="#1f2328">Asset Intelligence Copilot</text>
+<text x="439" y="65" font-size="17" font-weight="500" text-anchor="start" fill="#52606d">21 turns at submission</text>
+<rect x="439.0" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="456.14" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="473.29" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="490.43" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="507.57" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="524.71" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="541.86" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="559.0" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="576.14" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="593.29" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="610.43" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="627.57" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="644.71" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="661.86" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="679.0" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="696.14" y="85" width="14.14" height="26" rx="3" fill="#0969da" stroke="#0969da"/>
+<rect x="440" y="134" width="11" height="11" rx="2" fill="#0969da" stroke="#0969da"/>
+<text x="462" y="146" font-size="18" font-weight="750" text-anchor="start" fill="#0969da">16</text>
+<text x="494" y="146" font-size="17" font-weight="500" text-anchor="start" fill="#1f2328">correct</text>
+<rect x="713.29" y="85" width="14.14" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="730.43" y="85" width="14.14" height="26" rx="3" fill="#137840" stroke="#137840"/>
+<rect x="440" y="165" width="11" height="11" rx="2" fill="#137840" stroke="#137840"/>
+<text x="462" y="177" font-size="18" font-weight="750" text-anchor="start" fill="#137840">2</text>
+<text x="494" y="177" font-size="17" font-weight="500" text-anchor="start" fill="#1f2328">mostly correct</text>
+<rect x="747.57" y="85" width="14.14" height="26" rx="3" fill="#7847bb" stroke="#7847bb"/>
+<rect x="764.71" y="85" width="14.14" height="26" rx="3" fill="#7847bb" stroke="#7847bb"/>
+<rect x="781.86" y="85" width="14.14" height="26" rx="3" fill="#7847bb" stroke="#7847bb"/>
+<rect x="440" y="196" width="11" height="11" rx="2" fill="#7847bb" stroke="#7847bb"/>
+<text x="462" y="208" font-size="18" font-weight="750" text-anchor="start" fill="#7847bb">3</text>
+<text x="494" y="208" font-size="17" font-weight="500" text-anchor="start" fill="#1f2328">judgment calls</text>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 365" width="820" height="365" font-family="system-ui,sans-serif"><title>CS336 · Final loss by compute budget, eight model sizes per budget</title>
+<rect x="1" y="1" width="818" height="363" rx="18" fill="#0d1117" stroke="#343d49"/>
+<text x="26" y="35" font-size="21" font-weight="700" text-anchor="start" fill="#f0f6fc">Final loss by compute budget</text>
+<text x="794" y="35" font-size="16" font-weight="500" text-anchor="end" fill="#adb9c8">Lower is better</text>
+<text x="26" y="63" font-size="16" font-weight="500" text-anchor="start" fill="#adb9c8">72 observations</text>
+<text x="205" y="63" font-size="16" font-weight="650" text-anchor="start" fill="#69b4ff">●  Lowest loss at each budget</text>
+<path d="M58 259.5H789" stroke="#343d49" stroke-width="1" stroke-linejoin="round" fill="none"/>
+<text x="40" y="265.5" font-size="15" font-weight="500" text-anchor="middle" fill="#adb9c8">4</text>
+<path d="M58 210.5H789" stroke="#343d49" stroke-width="1" stroke-linejoin="round" fill="none"/>
+<text x="40" y="216.5" font-size="15" font-weight="500" text-anchor="middle" fill="#adb9c8">5</text>
+<path d="M58 161.5H789" stroke="#343d49" stroke-width="1" stroke-linejoin="round" fill="none"/>
+<text x="40" y="167.5" font-size="15" font-weight="500" text-anchor="middle" fill="#adb9c8">6</text>
+<path d="M58 112.5H789" stroke="#343d49" stroke-width="1" stroke-linejoin="round" fill="none"/>
+<text x="40" y="118.5" font-size="15" font-weight="500" text-anchor="middle" fill="#adb9c8">7</text>
+<path d="M83.0 166.4V103.05" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="83.0" cy="103.05" r="3.6" fill="#adb9c8"/>
+<circle cx="83.0" cy="124.74" r="3.6" fill="#adb9c8"/>
+<circle cx="83.0" cy="141.57" r="3.6" fill="#adb9c8"/>
+<circle cx="83.0" cy="153.94" r="3.6" fill="#adb9c8"/>
+<circle cx="83.0" cy="162.1" r="3.6" fill="#adb9c8"/>
+<circle cx="83.0" cy="166.23" r="3.6" fill="#adb9c8"/>
+<circle cx="83.0" cy="166.4" r="3.6" fill="#adb9c8"/>
+<circle cx="83.0" cy="162.58" r="3.6" fill="#adb9c8"/>
+<path d="M137.5 180.22V133.32" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="137.5" cy="133.32" r="3.6" fill="#adb9c8"/>
+<circle cx="137.5" cy="150.68" r="3.6" fill="#adb9c8"/>
+<circle cx="137.5" cy="163.8" r="3.6" fill="#adb9c8"/>
+<circle cx="137.5" cy="172.98" r="3.6" fill="#adb9c8"/>
+<circle cx="137.5" cy="178.42" r="3.6" fill="#adb9c8"/>
+<circle cx="137.5" cy="180.22" r="3.6" fill="#adb9c8"/>
+<circle cx="137.5" cy="178.39" r="3.6" fill="#adb9c8"/>
+<circle cx="137.5" cy="172.86" r="3.6" fill="#adb9c8"/>
+<path d="M254.7 205.25V183.06" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="254.7" cy="183.06" r="3.6" fill="#adb9c8"/>
+<circle cx="254.7" cy="193.31" r="3.6" fill="#adb9c8"/>
+<circle cx="254.7" cy="200.33" r="3.6" fill="#adb9c8"/>
+<circle cx="254.7" cy="204.29" r="3.6" fill="#adb9c8"/>
+<circle cx="254.7" cy="205.25" r="3.6" fill="#adb9c8"/>
+<circle cx="254.7" cy="203.21" r="3.6" fill="#adb9c8"/>
+<circle cx="254.7" cy="198.09" r="3.6" fill="#adb9c8"/>
+<circle cx="254.7" cy="189.74" r="3.6" fill="#adb9c8"/>
+<path d="M328.65 218.8V197.57" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="328.65" cy="206.12" r="3.6" fill="#adb9c8"/>
+<circle cx="328.65" cy="213.07" r="3.6" fill="#adb9c8"/>
+<circle cx="328.65" cy="217.27" r="3.6" fill="#adb9c8"/>
+<circle cx="328.65" cy="218.8" r="3.6" fill="#adb9c8"/>
+<circle cx="328.65" cy="217.69" r="3.6" fill="#adb9c8"/>
+<circle cx="328.65" cy="213.87" r="3.6" fill="#adb9c8"/>
+<circle cx="328.65" cy="207.23" r="3.6" fill="#adb9c8"/>
+<circle cx="328.65" cy="197.57" r="3.6" fill="#adb9c8"/>
+<path d="M383.15 227.51V202.26" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="383.15" cy="219.96" r="3.6" fill="#adb9c8"/>
+<circle cx="383.15" cy="224.92" r="3.6" fill="#adb9c8"/>
+<circle cx="383.15" cy="227.43" r="3.6" fill="#adb9c8"/>
+<circle cx="383.15" cy="227.51" r="3.6" fill="#adb9c8"/>
+<circle cx="383.15" cy="225.15" r="3.6" fill="#adb9c8"/>
+<circle cx="383.15" cy="220.26" r="3.6" fill="#adb9c8"/>
+<circle cx="383.15" cy="212.71" r="3.6" fill="#adb9c8"/>
+<circle cx="383.15" cy="202.26" r="3.6" fill="#adb9c8"/>
+<path d="M500.35 244.25V200.41" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="500.35" cy="200.41" r="3.6" fill="#adb9c8"/>
+<circle cx="500.35" cy="215.62" r="3.6" fill="#adb9c8"/>
+<circle cx="500.35" cy="227.29" r="3.6" fill="#adb9c8"/>
+<circle cx="500.35" cy="235.78" r="3.6" fill="#adb9c8"/>
+<circle cx="500.35" cy="241.34" r="3.6" fill="#adb9c8"/>
+<circle cx="500.35" cy="244.14" r="3.6" fill="#adb9c8"/>
+<circle cx="500.35" cy="244.25" r="3.6" fill="#adb9c8"/>
+<circle cx="500.35" cy="241.64" r="3.6" fill="#adb9c8"/>
+<path d="M574.3 253.56V223.47" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="574.3" cy="223.47" r="3.6" fill="#adb9c8"/>
+<circle cx="574.3" cy="234.9" r="3.6" fill="#adb9c8"/>
+<circle cx="574.3" cy="243.41" r="3.6" fill="#adb9c8"/>
+<circle cx="574.3" cy="249.25" r="3.6" fill="#adb9c8"/>
+<circle cx="574.3" cy="252.6" r="3.6" fill="#adb9c8"/>
+<circle cx="574.3" cy="253.56" r="3.6" fill="#adb9c8"/>
+<circle cx="574.3" cy="252.12" r="3.6" fill="#adb9c8"/>
+<circle cx="574.3" cy="248.21" r="3.6" fill="#adb9c8"/>
+<path d="M628.8 259.36V237.31" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="628.8" cy="237.31" r="3.6" fill="#adb9c8"/>
+<circle cx="628.8" cy="246.47" r="3.6" fill="#adb9c8"/>
+<circle cx="628.8" cy="253.07" r="3.6" fill="#adb9c8"/>
+<circle cx="628.8" cy="257.33" r="3.6" fill="#adb9c8"/>
+<circle cx="628.8" cy="259.36" r="3.6" fill="#adb9c8"/>
+<circle cx="628.8" cy="259.21" r="3.6" fill="#adb9c8"/>
+<circle cx="628.8" cy="256.84" r="3.6" fill="#adb9c8"/>
+<circle cx="628.8" cy="252.16" r="3.6" fill="#adb9c8"/>
+<path d="M746.0 270.61V258.65" stroke="#343d49" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="746.0" cy="260.04" r="3.6" fill="#adb9c8"/>
+<circle cx="746.0" cy="265.47" r="3.6" fill="#adb9c8"/>
+<circle cx="746.0" cy="268.96" r="3.6" fill="#adb9c8"/>
+<circle cx="746.0" cy="270.61" r="3.6" fill="#adb9c8"/>
+<circle cx="746.0" cy="270.46" r="3.6" fill="#adb9c8"/>
+<circle cx="746.0" cy="268.49" r="3.6" fill="#adb9c8"/>
+<circle cx="746.0" cy="264.6" r="3.6" fill="#adb9c8"/>
+<circle cx="746.0" cy="258.65" r="3.6" fill="#adb9c8"/>
+<path d="M83.0,166.4 L137.5,180.22 L254.7,205.25 L328.65,218.8 L383.15,227.51 L500.35,244.25 L574.3,253.56 L628.8,259.36 L746.0,270.61" stroke="#69b4ff" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<circle cx="83.0" cy="166.4" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<text x="83.0" y="190.4" font-size="16" font-weight="750" text-anchor="middle" fill="#69b4ff">5.90</text>
+<circle cx="137.5" cy="180.22" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<circle cx="254.7" cy="205.25" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<circle cx="328.65" cy="218.8" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<circle cx="383.15" cy="227.51" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<text x="383.15" y="251.51" font-size="16" font-weight="750" text-anchor="middle" fill="#69b4ff">4.65</text>
+<circle cx="500.35" cy="244.25" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<circle cx="574.3" cy="253.56" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<circle cx="628.8" cy="259.36" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<circle cx="746.0" cy="270.61" r="6" stroke="#0d1117" stroke-width="2" fill="#69b4ff"/>
+<text x="746.0" y="294.61" font-size="16" font-weight="750" text-anchor="middle" fill="#69b4ff">3.77</text>
+<text x="137.5" y="318" font-size="17" font-weight="600" text-anchor="middle" fill="#adb9c8">10¹⁹</text>
+<text x="383.15" y="318" font-size="17" font-weight="600" text-anchor="middle" fill="#adb9c8">10²⁰</text>
+<text x="628.8" y="318" font-size="17" font-weight="600" text-anchor="middle" fill="#adb9c8">10²¹</text>
+<text x="410" y="348" font-size="16" font-weight="500" text-anchor="middle" fill="#adb9c8">Training compute in FLOPs  ·  logarithmic scale</text>
+</svg>
