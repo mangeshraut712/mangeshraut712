@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/banner-dark.svg" />
   </picture>
 </p>
 
@@ -148,9 +148,9 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/merges-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/merges-light.svg" />
-    <img alt="Monthly target merges over six months. Exact counts and cumulative totals follow." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/merges-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-light.svg" />
+    <img alt="Monthly target merges over six months. Exact counts and cumulative totals follow." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-dark.svg" />
   </picture>
 </p>
 
@@ -194,9 +194,9 @@ When messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://gith
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/sequence-light.svg" />
-    <img alt="For each new sequence number, emit contiguous messages or hold future messages until the missing one arrives." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/sequence-light.svg" />
+    <img alt="For each new sequence number, emit contiguous messages or hold future messages until the missing one arrives." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -258,9 +258,9 @@ When messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://gith
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/deca5b7d2c5590b68c40f0e83c164309c6e27da1/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/trajectory-dark.svg" />
   </picture>
 </p>
 
@@ -271,17 +271,17 @@ When messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://gith
 **149 public repositories** · [48 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [101 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
 <!-- inventory:end -->
 
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-18 05:04 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-18 05:13 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 10,754 |
-| Rolling 1-year calendar contributions | 11,094 |
-| Commits | 6,444 |
+| Contribution-calendar total (YTD) | 10,755 |
+| Rolling 1-year calendar contributions | 11,095 |
+| Commits | 6,445 |
 | Pull requests | 2,901 |
 | Reviews | 479 |
 | Issues | 290 |
-| All-time contributions | 12,401 |
+| All-time contributions | 12,402 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
