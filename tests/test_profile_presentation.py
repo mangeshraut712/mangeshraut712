@@ -65,9 +65,9 @@ class PresentationTests(unittest.TestCase):
         self.assertTrue(links)
         for target in links:
             self.assertEqual(anchors.count(target), 1, target)
-        self.assertNotIn("https://img.shields.io/badge/", readme)
+        self.assertEqual(readme.count("https://img.shields.io/badge/"), 4)
         self.assertIn("[Email](mailto:mbr63drexel@gmail.com)", readme)
-        self.assertIn("<summary>Support my open-source work</summary>", readme)
+        self.assertIn('alt="GitHub Sponsors"', readme)
         for duplicate in ("https://www.linkedin.com/", "https://www.instagram.com/", "https://x.com/"):
             self.assertNotIn(duplicate, readme)
         self.assertEqual(readme.count("<details>"), readme.count("</details>"))

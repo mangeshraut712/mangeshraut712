@@ -10,12 +10,12 @@ I’m **Mangesh Raut**. I build tools for developers and study how AI systems fa
 
 [Portfolio](https://mangeshraut712.github.io/) · [Email](mailto:mbr63drexel@gmail.com) · [WhatsApp](https://wa.me/917276819090)
 
-<details>
-<summary>Support my open-source work</summary>
-
-[GitHub Sponsors](https://github.com/sponsors/mangeshraut712) · [Stripe](https://buy.stripe.com/14A3cufGUgcV5ePfuA14401) · [PayPal](https://www.paypal.com/ncp/payment/LXNHJ5SUGNP82) · [Buy Me a Coffee](https://www.buymeacoffee.com/mangeshraut)
-
-</details>
+<p align="center">
+  <a href="https://github.com/sponsors/mangeshraut712"><img src="https://img.shields.io/badge/GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
+  <a href="https://buy.stripe.com/14A3cufGUgcV5ePfuA14401"><img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" /></a>
+  <a href="https://www.paypal.com/ncp/payment/LXNHJ5SUGNP82"><img src="https://img.shields.io/badge/PayPal-0071E3?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" /></a>
+  <a href="https://www.buymeacoffee.com/mangeshraut"><img src="https://img.shields.io/badge/Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+</p>
 
 <p align="center">
   <a href="#featured-projects">Projects</a> ·
@@ -30,29 +30,13 @@ I’m **Mangesh Raut**. I build tools for developers and study how AI systems fa
 
 Open any preview to try the app. Each source link goes to its GitHub repository.
 
-### Gravity · Gateway simulator
-
-[![Open Gravity’s interactive message gateway](docs/homepages/Gravity-SaaS-Agent.jpg)](https://mangeshraut712.github.io/Gravity-SaaS-Agent/)
-
-Raise a tenant’s request rate and watch the gateway split incoming messages into admitted and rate-limited traffic. [Source](https://github.com/mangeshraut712/Gravity-SaaS-Agent)
-
-### DocScanner · Computer vision
-
-[![Open DocScanner’s perspective correction workspace](docs/homepages/document-scanner-cv.jpg)](https://mangeshraut712.github.io/document-scanner-cv/)
-
-Straighten a tilted page by moving its four corners. Try a sample or process a photo in your browser. [Source](https://github.com/mangeshraut712/document-scanner-cv)
-
-### Cubey · 3D puzzle lab
-
-[![Open Cubey’s interactive 3×3 practice board](docs/homepages/ai-rubiks-cube.jpg)](https://mangeshraut712.github.io/ai-rubiks-cube/)
-
-Scramble a 3×3 cube and practice face turns, or switch to the 2×2 lab to compare search algorithms. [Source](https://github.com/mangeshraut712/ai-rubiks-cube)
-
-### Hind AI · Reading library
-
-[![Open the Hind AI digital library](docs/homepages/Hindai.jpg)](https://mangeshraut712.github.io/Hindai/)
-
-Browse the reading shelf, open a sacred text and switch the interface to Marathi. [Source](https://github.com/mangeshraut712/Hindai)
+| **Gravity** · Gateway simulator | **DocScanner** · Computer vision |
+| :--- | :--- |
+| [![Open Gravity’s interactive message gateway](docs/homepages/Gravity-SaaS-Agent.jpg)](https://mangeshraut712.github.io/Gravity-SaaS-Agent/) | [![Open DocScanner’s perspective correction workspace](docs/homepages/document-scanner-cv.jpg)](https://mangeshraut712.github.io/document-scanner-cv/) |
+| Raise a tenant’s request rate and watch the gateway split incoming messages into admitted and rate-limited traffic. [Source](https://github.com/mangeshraut712/Gravity-SaaS-Agent) | Straighten a tilted page by moving its four corners. Try a sample or process a photo in your browser. [Source](https://github.com/mangeshraut712/document-scanner-cv) |
+| **Cubey** · 3D puzzle lab | **Hind AI** · Reading library |
+| [![Open Cubey’s interactive 3×3 practice board](docs/homepages/ai-rubiks-cube.jpg)](https://mangeshraut712.github.io/ai-rubiks-cube/) | [![Open the Hind AI digital library](docs/homepages/Hindai.jpg)](https://mangeshraut712.github.io/Hindai/) |
+| Scramble a 3×3 cube and practice face turns, or switch to the 2×2 lab to compare search algorithms. [Source](https://github.com/mangeshraut712/ai-rubiks-cube) | Browse the reading shelf, open a sacred text and switch the interface to Marathi. [Source](https://github.com/mangeshraut712/Hindai) |
 
 ### Developer tools
 
