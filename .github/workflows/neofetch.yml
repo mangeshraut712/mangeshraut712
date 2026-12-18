@@ -57,7 +57,7 @@ jobs:
           # Push both commits together. The README must reference the exact
           # snapshot commit, even if main moves or a CDN caches a branch URL.
           git add data/oss-scoreboard.json data/github-snapshot.json data/whoburnedmore-snapshot.json
-          git add merges-dark.svg merges-light.svg banner-dark.svg banner-light.svg
+          git add goals-dark.svg goals-light.svg merges-dark.svg merges-light.svg banner-dark.svg banner-light.svg
           if ! git diff --staged --quiet; then
             git commit -m "Refresh profile snapshots and rendered statistics"
           fi

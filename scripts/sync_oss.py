@@ -261,6 +261,18 @@ def render(text, data, today):
     return replace_block(text, "watchlist", watchlist(data))
 
 
+def goal_chart(merged, goal, yearly, year, dark):
+    bg, edge, ink, blue = ("#0d1117", "#30363d", "#e6edf3", "#58A9FF") if dark else ("#ffffff", "#d0d7de", "#1D1D1F", "#0066CC")
+    rows = []
+    for y, label, done, total in ((34, "Target organizations · merged PRs", merged, goal), (126, f"{year} GitHub contributions", yearly, 13000)):
+        rows.append(f'<text x="24" y="{y}" font-size="19" font-weight="700">{label}</text>')
+        rows.append(f'<text x="796" y="{y}" text-anchor="end" fill="{blue}">{done/total:.1%}</text>')
+        rows.append(f'<rect x="24" y="{y+16}" width="772" height="8" rx="4" fill="{edge}"/>')
+        rows.append(f'<rect x="24" y="{y+16}" width="{772*min(done/total,1):.2f}" height="8" rx="4" fill="{blue}"/>')
+        rows.append(f'<text x="24" y="{y+52}" font-size="17">Achieved · {done:,} / {total:,}</text>')
+        rows.append(f'<text x="796" y="{y+52}" font-size="17" text-anchor="end">Remaining · {max(0,total-done):,}</text>')
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200" font-family="system-ui,sans-serif" fill="{ink}"><title>Merge and contribution goals</title><rect x="1" y="1" width="818" height="198" rx="16" fill="{bg}" stroke="{edge}"/>' + "".join(rows) + "</svg>"
+
 def main():
     from update_neofetch import SVG_PATHS, USER, gql
     scoreboard = ROOT / "data/oss-scoreboard.json"
@@ -274,6 +286,10 @@ def main():
     for theme in ("light", "dark"):
         (ROOT / f"merges-{theme}.svg").write_text(
             merge_chart(data["merge_evidence"], today, theme == "dark"))
+    snapshot = json.loads((ROOT / "data/github-snapshot.json").read_text())["ytd"]
+    for theme in ("light", "dark"):
+        (ROOT / f"goals-{theme}.svg").write_text(goal_chart(
+            data["company_total"], data["goal"], snapshot["contributions"], snapshot["year"], theme == "dark"))
     readme.write_text(updated)
     for path in SVG_PATHS:
         tree = ET.parse(path)
