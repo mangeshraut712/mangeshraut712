@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="192" viewBox="0 0 820 192">
+<title>Incident Desk message ordering</title>
+<rect x="1" y="1" width="818" height="190" rx="16" fill="#fff" stroke="#d0d7de"/>
+<g fill="none" stroke-width="2" stroke="#0969da">
+<rect x="24" y="60" width="162" height="72" rx="12"/>
+<path d="M186 96H244m-9-7 9 7-9 7 M248 96 384 21 520 96 384 171Z"/>
+<path d="M454 59H605m-9-7 9 7-9 7" stroke="#157f3b"/>
+<path d="M454 133H605m-9-7 9 7-9 7"/>
+<rect x="610" y="29" width="186" height="60" rx="12" stroke="#157f3b"/>
+<rect x="610" y="103" width="186" height="60" rx="12"/>
+</g>
+<g text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#1f2328">
+<text x="105" y="90">New message</text><text x="105" y="114" fill="#0969da">seq = n</text>
+<text x="384" y="90">Is n the next</text><text x="384" y="114">expected ID?</text>
+<text x="548" y="50" fill="#157f3b">Yes</text><text x="548" y="157" fill="#0969da">Ahead</text>
+<text x="703" y="54">Emit in order</text><text x="703" y="76">until the next gap</text>
+<text x="703" y="128">Buffer until</text><text x="703" y="150">the gap closes</text>
+</g></svg>

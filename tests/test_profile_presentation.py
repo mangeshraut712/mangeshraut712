@@ -1,14 +1,23 @@
 """Guard the public profile against drift between themes and refreshes."""
 
+from datetime import date
 import json
 import re
 import unittest
 from xml.etree import ElementTree as ET
 
-from scripts.sync_oss import ROOT, update_banner
+from scripts.sync_oss import ROOT, merge_chart, update_banner
 
 
 class PresentationTests(unittest.TestCase):
+    def test_chart_uses_ist_and_keeps_empty_months(self):
+        rows = [{"merged_at": "2025-12-31T19:00:00Z"}]
+        for dark in (True, False):
+            root = ET.fromstring(merge_chart(rows, date(2026, 2, 1), dark))
+            labels = [node.text for node in root.findall(".//{*}text")]
+            self.assertEqual(labels[-6:], ["0", "Dec", "1", "Jan", "0", "Feb"])
+            self.assertEqual(len(labels), 14)
+
     def test_published_banner_matches_ledger(self):
         data = json.loads((ROOT / "data/oss-scoreboard.json").read_text())
         repos = {row["repo"] for row in data["merge_evidence"]}
@@ -38,7 +47,7 @@ class PresentationTests(unittest.TestCase):
 
     def test_readme_theme_pairs_have_the_same_text(self):
         readme = (ROOT / "README.md").read_text()
-        for name in ("banner", "metrics", "projects", "stack", "trajectory"):
+        for name in ("banner", "metrics", "projects", "stack", "trajectory", "merges", "sequence"):
             with self.subTest(name=name):
                 labels = []
                 for theme in ("dark", "light"):

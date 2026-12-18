@@ -214,6 +214,43 @@ def update_banner(root, data):
     bar.set("width", f"{265 * min(target / goal, 1):.2f}")
 
 
+def monthly_counts(rows):
+    return Counter(datetime.fromisoformat(r["merged_at"].replace("Z", "+00:00"))
+                   .astimezone(IST).strftime("%Y-%m") for r in rows)
+
+
+def merge_chart(rows, today, dark):
+    """Six calendar months including empty months and the partial current month."""
+    counts = monthly_counts(rows)
+    bg, edge, ink, blue, green = (
+        ("#0d1117", "#30363d", "#e6edf3", "#58a6ff", "#56d364") if dark else
+        ("#ffffff", "#d0d7de", "#1f2328", "#0969da", "#157f3b"))
+    first = today.replace(day=1)
+    dates = [first]
+    for _ in range(5):
+        dates.insert(0, (dates[0] - timedelta(days=1)).replace(day=1))
+    values = [counts[d.strftime("%Y-%m")] for d in dates]
+    peak = max(values) or 1
+    lines = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 226" width="820" height="226">',
+        '<title>Target pull requests merged by month</title>',
+        f'<rect x="1" y="1" width="818" height="224" rx="16" fill="{bg}" stroke="{edge}"/>',
+        f'<g font-family="system-ui,sans-serif" font-size="17" fill="{ink}">',
+        '<text x="28" y="35" font-weight="700">Target PRs merged per month</text>',
+        f'<text x="792" y="35" text-anchor="end" fill="{green}">Through {today:%d %b %Y} IST</text>',
+        f'<path d="M32 174H788 M32 124H788 M32 74H788" stroke="{edge}" fill="none"/>',
+        '<g text-anchor="middle">']
+    for i, (month, count) in enumerate(zip(dates, values)):
+        x = 95 + 126 * i
+        h = round(100 * count / peak, 2)
+        color = green if month == first else blue
+        lines.extend([
+            f'<rect x="{x-34}" y="{174-h}" width="68" height="{h}" rx="2" fill="{color}"/>',
+            f'<text x="{x}" y="{165-h}" font-weight="700">{count}</text>',
+            f'<text x="{x}" y="204">{month:%b}</text>'])
+    return "\n".join(lines + ["</g></g></svg>", ""])
+
+
 def render(text, data, stats, today):
     rows = data["merge_evidence"]
     goal = data["goal"]
@@ -222,8 +259,7 @@ def render(text, data, stats, today):
                f"{len({g['company'] for g in data['organizations']})} target groups**. "
                f"Each organization links to its latest merge as of {today:%d %B %Y} (IST).")
     text = replace_block(text, "merges", summary)
-    months = Counter(datetime.fromisoformat(r["merged_at"].replace("Z", "+00:00")).astimezone(IST)
-                     .strftime("%Y-%m") for r in rows)
+    months = monthly_counts(rows)
     status = ("<details>\n<summary>Counting method and merge evidence</summary>\n\n"
               f"**Target merge goal: {data['company_total']} / {goal} ({data['company_total']/goal:.1%})** "
               f"across {repos} repositories. **{len(data['target_open_prs'])} open target PRs**. "
@@ -232,9 +268,11 @@ def render(text, data, stats, today):
               "merge commits and open requests. Open requests do not advance the goal.\n\n</details>")
     text = replace_block(text, "targets", target_table(data) + "\n\n" + status)
     text = replace_block(text, "watchlist", watchlist(data))
-    peak = max(months.values(), default=1)
-    progress = ["| Month (IST) | Merged PRs | Relative to peak |", "| --- | ---: | :--- |"]
-    progress.extend(f"| {month} | {months[month]} | {'▰' * max(1, round(months[month] * 14 / peak))} |" for month in sorted(months, reverse=True))
+    progress = ["| Month (IST) | Merged PRs | Running total |", "| --- | ---: | ---: |"]
+    running = 0
+    for month in sorted(months):
+        running += months[month]
+        progress.insert(2, f"| {month} | {months[month]} | {running} |")
     text = replace_block(text, "progress", "\n".join(progress))
     public, original = stats["public_repos"], stats["owned_non_fork"]
     inventory = (f"**{public:,} public repositories** · "
@@ -255,6 +293,9 @@ def main():
     reconcile(data, records, types, today, opened)
     updated = render(readme.read_text(), data, stats, today)
     scoreboard.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+    for theme in ("light", "dark"):
+        (ROOT / f"merges-{theme}.svg").write_text(
+            merge_chart(data["merge_evidence"], today, theme == "dark"))
     readme.write_text(updated)
     for path in SVG_PATHS:
         tree = ET.parse(path)

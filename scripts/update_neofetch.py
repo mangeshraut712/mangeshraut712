@@ -395,7 +395,7 @@ def pin_images(text: str, revision: str) -> str:
     if not re.fullmatch(r"[0-9a-f]{40}", revision):
         raise ValueError("Expected a full Git commit SHA")
     base = f"https://raw.githubusercontent.com/{USER}/{USER}/"
-    for card in ("banner", "trajectory"):
+    for card in ("banner", "trajectory", "merges", "sequence"):
         for theme in ("light", "dark"):
             name = f"{card}-{theme}.svg"
             pattern = re.escape(base) + r"(?:main|[0-9a-f]{40})/" + re.escape(name) + r'(?:\?v=[^"\s]+)?'

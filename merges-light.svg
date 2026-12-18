@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 226" width="820" height="226">
+<title>Target pull requests merged by month</title>
+<rect x="1" y="1" width="818" height="224" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<g font-family="system-ui,sans-serif" font-size="17" fill="#1f2328">
+<text x="28" y="35" font-weight="700">Target PRs merged per month</text>
+<text x="792" y="35" text-anchor="end" fill="#157f3b">Through 18 Dec 2026 IST</text>
+<path d="M32 174H788 M32 124H788 M32 74H788" stroke="#d0d7de" fill="none"/>
+<g text-anchor="middle">
+<rect x="61" y="171.22" width="68" height="2.78" rx="2" fill="#0969da"/>
+<text x="95" y="162.22" font-weight="700">2</text>
+<text x="95" y="204">Jul</text>
+<rect x="187" y="169.83" width="68" height="4.17" rx="2" fill="#0969da"/>
+<text x="221" y="160.83" font-weight="700">3</text>
+<text x="221" y="204">Aug</text>
+<rect x="313" y="169.83" width="68" height="4.17" rx="2" fill="#0969da"/>
+<text x="347" y="160.83" font-weight="700">3</text>
+<text x="347" y="204">Sep</text>
+<rect x="439" y="147.61" width="68" height="26.39" rx="2" fill="#0969da"/>
+<text x="473" y="138.61" font-weight="700">19</text>
+<text x="473" y="204">Oct</text>
+<rect x="565" y="74.0" width="68" height="100.0" rx="2" fill="#0969da"/>
+<text x="599" y="65.0" font-weight="700">72</text>
+<text x="599" y="204">Nov</text>
+<rect x="691" y="112.89" width="68" height="61.11" rx="2" fill="#157f3b"/>
+<text x="725" y="103.89" font-weight="700">44</text>
+<text x="725" y="204">Dec</text>
+</g></g></svg>
