@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/banner-dark.svg" />
   </picture>
 </p>
 
@@ -146,18 +146,26 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 | **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
 <!-- watchlist:end -->
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/merges-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/merges-light.svg" />
+    <img alt="Monthly target merges over six months. Exact counts and cumulative totals follow." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/merges-dark.svg" />
+  </picture>
+</p>
+
 <details>
-<summary><b>Target merge history by month</b></summary>
+<summary><b>Monthly counts and cumulative totals</b></summary>
 
 <!-- progress:start -->
-| Month (IST) | Merged PRs | Relative to peak |
-| --- | ---: | :--- |
-| 2026-12 | 44 | ▰▰▰▰▰▰▰▰▰ |
-| 2026-11 | 72 | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
-| 2026-10 | 19 | ▰▰▰▰ |
-| 2026-09 | 3 | ▰ |
-| 2026-08 | 3 | ▰ |
-| 2026-07 | 2 | ▰ |
+| Month (IST) | Merged PRs | Running total |
+| --- | ---: | ---: |
+| 2026-12 | 44 | 143 |
+| 2026-11 | 72 | 99 |
+| 2026-10 | 19 | 27 |
+| 2026-09 | 3 | 8 |
+| 2026-08 | 3 | 5 |
+| 2026-07 | 2 | 2 |
 <!-- progress:end -->
 
 </details>
@@ -180,6 +188,21 @@ I test speech detection under noise and retrieval against a fixed set of questio
 
 ## Engineering
 
+**How Incident Desk keeps a conversation in order**
+
+When messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/reorderBuffer.ts) emits `1`, holds `3` once, then releases `2` and `3` together. [See the tests](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/__tests__/reorderBuffer.test.ts).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/sequence-light.svg" />
+    <img alt="For each new sequence number, emit contiguous messages or hold future messages until the missing one arrives." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/sequence-dark.svg" />
+  </picture>
+</p>
+
+<details>
+<summary><b>Tools by layer</b></summary>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-dark.svg?v=20261213a" />
@@ -188,12 +211,13 @@ I test speech detection under noise and retrieval against a fixed set of questio
   </picture>
 </p>
 
+</details>
+
 <details>
 <summary><b>Architecture and implementation</b> · streaming, storage and testing</summary>
 
 | Pattern | Where it lives | Evidence |
 | --- | --- | --- |
-| Ordered, deduplicated streaming + `RESUME` | agent-console | [reorderBuffer.ts](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/reorderBuffer.ts) · [tests](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/__tests__/reorderBuffer.test.ts) |
 | Rate limits + circuit breaker | Gravity-SaaS-Agent gateway | [rate-limiter.ts](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/apps/gateway/src/services/rate-limiter.ts) · [circuit-breaker.ts](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/apps/gateway/src/services/circuit-breaker.ts) · [unit tests](https://github.com/mangeshraut712/Gravity-SaaS-Agent/tree/main/tests/unit/gateway) |
 | Tenant isolation (RLS) | Gravity-SaaS-Agent | [supabase/schema.sql](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/supabase/schema.sql) |
 | MCP-style tools (**simulated**) | Gravity-SaaS-Agent | [mcp-client](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/packages/mcp-client/src/index.ts) |
@@ -234,9 +258,9 @@ I test speech detection under noise and retrieval against a fixed set of questio
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4df3c15ede0c633a3a20f0f21c5d2f6be6b59d6a/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2e61345d6d4a12eaec1712c4ebb6fb219a329bf3/trajectory-dark.svg" />
   </picture>
 </p>
 
@@ -267,8 +291,10 @@ The banner uses [WhoBurnedMore](https://whoburnedmore.com/u/mrcommando712) for s
 
 ## Writing
 
-- [Nue Health and the design of uncertainty in health data](https://mangeshraut712.github.io/mangeshrautarchive/blog/nue-health-data-ux-trust-2026.html)
-- [Building a continuous world in GTA VI](https://mangeshraut712.github.io/mangeshrautarchive/blog/gta-vi-launch-engineering-2026.html)
-- [What touch input changes for the MacBook Pro](https://mangeshraut712.github.io/mangeshrautarchive/blog/macbook-pro-touchscreen-proled-xdr-2026.html)
+| Topic | Essay |
+| --- | --- |
+| Data visualization | [Nue Health and the design of uncertainty in health data](https://mangeshraut712.github.io/mangeshrautarchive/blog/nue-health-data-ux-trust-2026.html) |
+| Game systems | [Building a continuous world in GTA VI](https://mangeshraut712.github.io/mangeshrautarchive/blog/gta-vi-launch-engineering-2026.html) |
+| Interaction design | [What touch input changes for the MacBook Pro](https://mangeshraut712.github.io/mangeshrautarchive/blog/macbook-pro-touchscreen-proled-xdr-2026.html) |
 
 [All posts via RSS](https://mangeshraut712.github.io/mangeshrautarchive/rss.xml)
