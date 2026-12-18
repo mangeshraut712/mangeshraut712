@@ -6,14 +6,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/goals-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/goals-light.svg" />
-    <img width="820" alt="Target organization merges and yearly contribution goals, achieved and remaining" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/goals-dark.svg" />
-  </picture>
-</p>
-
 I’m **Mangesh Raut**. I build tools for developers and study how AI systems fail. I like bug reports that come with a trace, a sample input or a recording I can turn into a regression test.
 
 <p align="center">
@@ -152,6 +144,13 @@ At the smallest budget, the **762M** model had lower loss than the **1.2B** mode
 
 <!-- merges:start -->
 PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 18 December 2026 (IST).
+
+| Progress | Achieved | Goal | Remaining |
+| :--- | ---: | ---: | ---: |
+| Target organizations · merged PRs | 143 | 200 | 57 |
+| 2026 GitHub contributions | 10,773 | 13,000 | 2,227 |
+
+GitHub contributions are calendar activity, not merged PRs. [Contribution snapshot](data/github-snapshot.json) (2026-12-18 UTC) · [Merge evidence](data/oss-scoreboard.json).
 <!-- merges:end -->
 
 ### Five fixes that reached upstream

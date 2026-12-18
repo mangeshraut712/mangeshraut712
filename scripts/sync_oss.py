@@ -256,6 +256,19 @@ def render(text, data, today):
     summary = (f"PRs have landed in **{len({r['company'] for r in rows})} of "
                f"{len({g['company'] for g in data['organizations']})} target groups**. "
                f"Each organization links to its latest merge as of {today:%d %B %Y} (IST).")
+    snapshot = json.loads((ROOT / "data/github-snapshot.json").read_text())
+    yearly = snapshot["ytd"]
+    merged, goal = data["company_total"], data["goal"]
+    contributions = yearly["contributions"]
+    summary += (
+        "\n\n| Progress | Achieved | Goal | Remaining |\n"
+        "| :--- | ---: | ---: | ---: |\n"
+        f"| Target organizations · merged PRs | {merged:,} | {goal:,} | {max(0, goal - merged):,} |\n"
+        f"| {yearly['year']} GitHub contributions | {contributions:,} | 13,000 | {max(0, 13000 - contributions):,} |\n\n"
+        f"GitHub contributions are calendar activity, not merged PRs. "
+        f"[Contribution snapshot](data/github-snapshot.json) ({snapshot['synced_at'][:10]} UTC) · "
+        "[Merge evidence](data/oss-scoreboard.json)."
+    )
     text = replace_block(text, "merges", summary)
     text = replace_block(text, "targets", target_table(data))
     return replace_block(text, "watchlist", watchlist(data))
@@ -286,10 +299,6 @@ def main():
     for theme in ("light", "dark"):
         (ROOT / f"merges-{theme}.svg").write_text(
             merge_chart(data["merge_evidence"], today, theme == "dark"))
-    snapshot = json.loads((ROOT / "data/github-snapshot.json").read_text())["ytd"]
-    for theme in ("light", "dark"):
-        (ROOT / f"goals-{theme}.svg").write_text(goal_chart(
-            data["company_total"], data["goal"], snapshot["contributions"], snapshot["year"], theme == "dark"))
     readme.write_text(updated)
     for path in SVG_PATHS:
         tree = ET.parse(path)
