@@ -194,14 +194,6 @@ GitHub contributions are calendar activity, not merged PRs. [Contribution snapsh
 | **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
 <!-- watchlist:end -->
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/merges-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/merges-light.svg" />
-    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/merges-dark.svg" />
-  </picture>
-</p>
-
 ## Writing
 
 | Topic | Essay |

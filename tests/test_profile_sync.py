@@ -140,7 +140,7 @@ class ProfileSyncTests(unittest.TestCase):
         second = sync.pin_images(first, "b" * 40)
         self.assertEqual(second, sync.pin_images(second, "b" * 40))
         self.assertNotIn(base + "a" * 40, second)
-        for card in ("banner", "merges", "sequence"):
+        for card in ("banner", "sequence"):
             for theme, count in (("light", 1), ("dark", 2)):
                 name = f"{card}-{theme}.svg"
                 url = base + "b" * 40 + "/" + name

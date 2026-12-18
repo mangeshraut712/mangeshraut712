@@ -296,9 +296,6 @@ def main():
     reconcile(data, records, types, today, opened)
     updated = render(readme.read_text(), data, today)
     scoreboard.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-    for theme in ("light", "dark"):
-        (ROOT / f"merges-{theme}.svg").write_text(
-            merge_chart(data["merge_evidence"], today, theme == "dark"))
     readme.write_text(updated)
     for path in SVG_PATHS:
         tree = ET.parse(path)
