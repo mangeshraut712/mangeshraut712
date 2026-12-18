@@ -243,3 +243,5 @@ Self-owned repositories and PRs outside the configured target owners do not coun
 | Data visualization | [Nue Health and the design of uncertainty in health data](https://mangeshraut712.github.io/mangeshrautarchive/blog/nue-health-data-ux-trust-2026.html) |
 | Game systems | [Building a continuous world in GTA VI](https://mangeshraut712.github.io/mangeshrautarchive/blog/gta-vi-launch-engineering-2026.html) |
 | Interaction design | [What touch input changes for the MacBook Pro](https://mangeshraut712.github.io/mangeshrautarchive/blog/macbook-pro-touchscreen-proled-xdr-2026.html) |
+
+[Repository guide](REPOSITORY_GUIDE.md) · [Contributing](CONTRIBUTING.md) · [Agent instructions](AGENTS.md)
