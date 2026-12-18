@@ -118,7 +118,7 @@ class ProfileSyncTests(unittest.TestCase):
         rendered = {call.args[1].name: call.args[0].getroot() for call in write.call_args_list}
         self.assertEqual(set(rendered), {"banner-dark.svg", "banner-light.svg"})
         for root in rendered.values():
-            self.assertEqual(root.find(".//*[@id='ytd_label']").text, "2027 YTD")
+            self.assertIsNone(root.find(".//*[@id='ytd_label']"))
 
     def test_cached_banner_preserves_source_time(self):
         with tempfile.TemporaryDirectory() as directory:

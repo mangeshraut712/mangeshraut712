@@ -26,24 +26,23 @@ class PresentationTests(unittest.TestCase):
             summary = root.find(".//*[@id='oss_summary']").text
             self.assertEqual(
                 summary,
-                f"{data['company_total']:,} merged PRs · {len(repos):,} repos · "
+                f"{len(repos):,} repos with merges · "
                 f"{len(data['target_open_prs']):,} open PRs",
             )
             before = ET.tostring(root)
             update_banner(root, data)
             self.assertEqual(ET.tostring(root), before)
 
-    def test_progress_caps_the_bar_but_keeps_the_actual_count(self):
-        root = ET.parse(ROOT / "banner-light.svg").getroot()
-        for target, width in [(0, 0), (100, 132.5), (135, 178.88), (200, 265), (201, 265)]:
-            # Wider-community merges must not advance the target-only goal.
-            data = dict(total=1000 + target, company_total=target, goal=200, public_open_total=3,
+    def test_banner_refresh_keeps_progress_in_readme_only(self):
+        for theme in ("light", "dark"):
+            root = ET.parse(ROOT / f"banner-{theme}.svg").getroot()
+            data = dict(company_total=201, goal=200,
                         merge_evidence=[{"repo": "org/repo"}], target_open_prs=["target/pr"])
             update_banner(root, data)
-            self.assertEqual(float(root.find(".//*[@id='oss_progress']").get("width")), width)
-            goal = root.find(".//*[@id='oss_goal']").text
-            self.assertIn(f"{target} / 200", goal)
-            self.assertIn(f"{target / 200:.1%}", goal)
+            self.assertEqual(root.find(".//*[@id='oss_summary']").text,
+                             "1 repos with merges · 1 open PRs")
+            for key in ("oss_goal", "oss_progress", "ytd_label", "ytd_data", "ytd_data_light"):
+                self.assertIsNone(root.find(f".//*[@id='{key}']"))
 
     def test_readme_theme_pairs_have_the_same_text(self):
         readme = (ROOT / "README.md").read_text()

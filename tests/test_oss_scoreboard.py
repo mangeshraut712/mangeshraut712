@@ -104,16 +104,13 @@ class OssScoreboardTests(unittest.TestCase):
                 self.assertEqual(url, latest["url"])
         self.assertEqual(visible, {name: len(rows) for name, rows in expected.items()})
 
-    def test_banner_goal_matches_snapshot(self):
-        total, target, goal = self.data["total"], self.data["company_total"], self.data["goal"]
+    def test_goal_is_in_readme_instead_of_banner(self):
+        target, goal = self.data["company_total"], self.data["goal"]
         self.assertEqual(self.data["goal_scope"], "target_groups")
+        self.assertIn(f"| Target organizations · merged PRs | {target:,} | {goal:,} |", self.readme)
         for theme in ("dark", "light"):
             root = ET.parse(ROOT / f"banner-{theme}.svg").getroot()
-            label = root.find(".//*[@id='oss_goal']").text
-            self.assertIn(f"{target} / {goal}", label)
-            self.assertIn(f"{100 * target / goal:.1f}%", label)
-        external_total = self.data["external_merged_total"]
-        self.assertGreaterEqual(external_total, total)
+            self.assertIsNone(root.find(".//*[@id='oss_goal']"))
 
     def test_five_cases_are_backed_by_merged_prs_and_tests(self):
         heading = "### Five fixes that reached upstream"

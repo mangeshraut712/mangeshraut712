@@ -203,15 +203,11 @@ def watchlist(data):
 
 
 def update_banner(root, data):
-    """Use the same verified ledger as the README, including above-goal totals."""
-    target, goal = data["company_total"], data["goal"]
+    """Keep unique target scope in the banner; progress belongs in README tables."""
     repos = len({pr["repo"] for pr in data["merge_evidence"]})
     root.find(".//*[@id='oss_summary']").text = (
-        f"{target:,} merged PRs · {repos:,} repos · {len(data['target_open_prs']):,} open PRs"
+        f"{repos:,} repos with merges · {len(data['target_open_prs']):,} open PRs"
     )
-    root.find(".//*[@id='oss_goal']").text = f"{target:,} / {goal:,}  ·  {target / goal:.1%}"
-    bar = root.find(".//*[@id='oss_progress']")
-    bar.set("width", f"{265 * min(target / goal, 1):.2f}")
 
 
 def monthly_counts(rows):
