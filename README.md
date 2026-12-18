@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/banner-dark.svg" />
   </picture>
 </p>
 
@@ -119,9 +119,9 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-light.svg" />
-    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/merges-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/merges-light.svg" />
+    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/merges-dark.svg" />
   </picture>
 </p>
 
@@ -149,9 +149,9 @@ When messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://gith
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/sequence-light.svg" />
-    <img alt="For each new sequence number, emit contiguous messages or hold future messages until the missing one arrives." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-light.svg" />
+    <img alt="For each new sequence number, emit contiguous messages or hold future messages until the missing one arrives." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-dark.svg" />
   </picture>
 </p>
 
