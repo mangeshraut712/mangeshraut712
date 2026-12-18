@@ -67,9 +67,9 @@
     <tspan x="404" y="340" fill="#3A3A3C">───────────────────────────────────────────────────────────────────────────────</tspan>
     <tspan x="404" y="358" fill="#58A9FF" font-weight="700">WhoBurnedMore · synced usage</tspan>
     <tspan x="404" y="376" fill="#B4B4BD">·</tspan><tspan x="520" y="376" text-anchor="end" fill="#58A9FF" font-weight="700">Global rank</tspan><tspan x="528" y="376" fill="#B4B4BD">:</tspan><tspan id="burn_rank_data" x="540" fill="#F5F5F7">#57 of 419 (top 14%)</tspan>
-    <tspan x="404" y="394" fill="#B4B4BD">·</tspan><tspan x="520" y="394" text-anchor="end" fill="#58A9FF" font-weight="700">Lifetime</tspan><tspan x="528" y="394" fill="#B4B4BD">:</tspan><tspan id="burn_lifetime_data" x="540" fill="#F5F5F7">45.01B tokens · est. $30,273 · 296 active days · 13d streak</tspan>
-    <tspan x="404" y="412" fill="#B4B4BD">·</tspan><tspan x="520" y="412" text-anchor="end" fill="#58A9FF" font-weight="700">Day</tspan><tspan x="528" y="412" fill="#B4B4BD">:</tspan><tspan id="burn_today_data" x="540" fill="#F5F5F7">2026-12-18 · 334.6M tokens · est. $181</tspan>
-    <tspan x="404" y="430" fill="#B4B4BD">·</tspan><tspan x="520" y="430" text-anchor="end" fill="#58A9FF" font-weight="700">Week</tspan><tspan x="528" y="430" fill="#B4B4BD">:</tspan><tspan id="burn_week_data" x="540" fill="#F5F5F7">dashboard week · 9.95B tokens · est. $5,246</tspan>
+    <tspan x="404" y="394" fill="#B4B4BD">·</tspan><tspan x="520" y="394" text-anchor="end" fill="#58A9FF" font-weight="700">Lifetime</tspan><tspan x="528" y="394" fill="#B4B4BD">:</tspan><tspan id="burn_lifetime_data" x="540" fill="#F5F5F7">45.04B tokens · est. $30,297 · 296 active days · 13d streak</tspan>
+    <tspan x="404" y="412" fill="#B4B4BD">·</tspan><tspan x="520" y="412" text-anchor="end" fill="#58A9FF" font-weight="700">Day</tspan><tspan x="528" y="412" fill="#B4B4BD">:</tspan><tspan id="burn_today_data" x="540" fill="#F5F5F7">2026-12-18 · 364.6M tokens · est. $206</tspan>
+    <tspan x="404" y="430" fill="#B4B4BD">·</tspan><tspan x="520" y="430" text-anchor="end" fill="#58A9FF" font-weight="700">Week</tspan><tspan x="528" y="430" fill="#B4B4BD">:</tspan><tspan id="burn_week_data" x="540" fill="#F5F5F7">dashboard week · 9.97B tokens · est. $5,271</tspan>
   </text>
 
   <rect x="770" y="157" width="265" height="8" rx="4" fill="#34343A" />
@@ -82,6 +82,6 @@
   <rect x="514" y="448" width="18" height="10" rx="2" fill="#BF5AF2" />
   <rect x="536" y="448" width="18" height="10" rx="2" fill="#64D2FF" />
   <rect x="558" y="448" width="18" height="10" rx="2" fill="#1C1C1E" stroke="#3A3A3C" />
-  <text id="github_as_of" x="600" y="449" fill="#B4B4BD" font-family="monospace" font-size="10">GitHub · 2026-12-18 06:26:45Z</text>
-  <text id="wbm_as_of" x="600" y="461" fill="#B4B4BD" font-family="monospace" font-size="10">WBM · 2026-12-18 06:26:45Z</text>
+  <text id="github_as_of" x="600" y="449" fill="#B4B4BD" font-family="monospace" font-size="10">GitHub · 2026-12-18 06:42:39Z</text>
+  <text id="wbm_as_of" x="600" y="461" fill="#B4B4BD" font-family="monospace" font-size="10">WBM · 2026-12-18 06:42:39Z</text>
 </svg>
