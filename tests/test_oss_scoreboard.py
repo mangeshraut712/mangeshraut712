@@ -79,7 +79,7 @@ class OssScoreboardTests(unittest.TestCase):
         totals = Counter(companies[url.split("/")[3].lower()] for url in links)
         self.assertTrue(set(totals) <= pending)
         section = self.readme.split("<!-- watchlist:start -->")[1].split("<!-- watchlist:end -->")[0]
-        rows = re.findall(r"^\| \*\*(.+?)\*\* \| 0 \| \[(\d+)\].*? \| (.+) \|$", section, re.M)
+        rows = re.findall(r"^\| \*\*(.+?)\*\* \| \[(\d+) open\].*?<br>(.+) \|$", section, re.M)
         self.assertEqual(len(rows), len(pending))
         self.assertEqual({name for name, _, _ in rows}, pending)
         for name, count, examples in rows:

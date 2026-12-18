@@ -111,7 +111,7 @@ class SyncTests(unittest.TestCase):
         links = {pr(1, "example-one")["url"], pr(2, "Example-Two")["url"]}
         reconcile(data, records, types, day, links)
         zero = render(text, data, day)
-        self.assertIn("| **Example** | 0 | [2]", zero)
+        self.assertIn("| **Example** | [2 open]", zero)
         self.assertIn("example-one/example/pull/1", zero)
         for i, owner in enumerate(("Example-Two", "example-one"), 1):
             added, owners, _ = self.collect(page([pr(3+i, owner)], 1))

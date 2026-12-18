@@ -37,13 +37,29 @@ I’m **Mangesh Raut**. I build tools for developers and study how AI systems fa
 
 Open any preview to try the app. Each source link goes to its GitHub repository.
 
-| **Gravity** · Gateway simulator | **DocScanner** · Computer vision |
-| :--- | :--- |
-| [![Open Gravity’s interactive message gateway](docs/homepages/Gravity-SaaS-Agent.jpg)](https://mangeshraut712.github.io/Gravity-SaaS-Agent/) | [![Open DocScanner’s perspective correction workspace](docs/homepages/document-scanner-cv.jpg)](https://mangeshraut712.github.io/document-scanner-cv/) |
-| Raise a tenant’s request rate and watch the gateway split incoming messages into admitted and rate-limited traffic. [Source](https://github.com/mangeshraut712/Gravity-SaaS-Agent) | Straighten a tilted page by moving its four corners. Try a sample or process a photo in your browser. [Source](https://github.com/mangeshraut712/document-scanner-cv) |
-| **Cubey** · 3D puzzle lab | **Hind AI** · Reading library |
-| [![Open Cubey’s interactive 3×3 practice board](docs/homepages/ai-rubiks-cube.jpg)](https://mangeshraut712.github.io/ai-rubiks-cube/) | [![Open the Hind AI digital library](docs/homepages/Hindai.jpg)](https://mangeshraut712.github.io/Hindai/) |
-| Scramble a 3×3 cube and practice face turns, or switch to the 2×2 lab to compare search algorithms. [Source](https://github.com/mangeshraut712/ai-rubiks-cube) | Browse the reading shelf, open a sacred text and switch the interface to Marathi. [Source](https://github.com/mangeshraut712/Hindai) |
+### Gravity · Gateway simulator
+
+[![Open Gravity’s interactive message gateway](docs/homepages/Gravity-SaaS-Agent.jpg)](https://mangeshraut712.github.io/Gravity-SaaS-Agent/)
+
+Raise a tenant’s request rate and watch the gateway split incoming messages into admitted and rate-limited traffic. [Source](https://github.com/mangeshraut712/Gravity-SaaS-Agent)
+
+### DocScanner · Computer vision
+
+[![Open DocScanner’s perspective correction workspace](docs/homepages/document-scanner-cv.jpg)](https://mangeshraut712.github.io/document-scanner-cv/)
+
+Straighten a tilted page by moving its four corners. Try a sample or process a photo in your browser. [Source](https://github.com/mangeshraut712/document-scanner-cv)
+
+### Cubey · 3D puzzle lab
+
+[![Open Cubey’s interactive 3×3 practice board](docs/homepages/ai-rubiks-cube.jpg)](https://mangeshraut712.github.io/ai-rubiks-cube/)
+
+Scramble a 3×3 cube and practice face turns, or switch to the 2×2 lab to compare search algorithms. [Source](https://github.com/mangeshraut712/ai-rubiks-cube)
+
+### Hind AI · Reading library
+
+[![Open the Hind AI digital library](docs/homepages/Hindai.jpg)](https://mangeshraut712.github.io/Hindai/)
+
+Browse the reading shelf, open a sacred text and switch the interface to Marathi. [Source](https://github.com/mangeshraut712/Hindai)
 
 ### Developer tools
 
@@ -145,23 +161,23 @@ At the smallest budget, the **762M** model had lower loss than the **1.2B** mode
 <!-- merges:start -->
 PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 18 December 2026 (IST).
 
-| Progress | Achieved | Goal | Remaining |
-| :--- | ---: | ---: | ---: |
-| Target organizations · merged PRs | 143 | 200 | 57 |
-| 2026 GitHub contributions | 10,780 | 13,000 | 2,220 |
+| Progress | Achieved | Goal |
+| :--- | ---: | ---: |
+| Target organizations · merged PRs | 143 | 200 |
+| 2026 GitHub contributions | 10,780 | 13,000 |
 
 GitHub contributions are calendar activity, not merged PRs. [Contribution snapshot](data/github-snapshot.json) (2026-12-18 UTC) · [Merge evidence](data/oss-scoreboard.json).
 <!-- merges:end -->
 
 ### Five fixes that reached upstream
 
-| Project | What broke | What I changed |
-| :--- | :--- | :--- |
-| [Google · ADK-Go](https://github.com/google/adk-go/pull/1956) | Code disappeared when replaying model history. | [Preserved code and output in their original order.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/adk-go-history.html)  [Chat Completions tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/completions/request_test.go) · [Responses tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/responses/request_test.go) |
-| [Microsoft · Semantic Kernel](https://github.com/microsoft/semantic-kernel/pull/14668) | The URL check and HTTP client interpreted paths differently. | [Aligned validation with the path the client sends.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/semantic-kernel-url-policy.html)  [Validator tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_server_url_validator.py) · [Runner tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_openapi_runner.py) |
-| [AWS Labs · PostgreSQL MCP](https://github.com/awslabs/mcp/pull/4846) | The first query could use a closed event loop. | [Moved connection checks and cleanup into the server lifespan.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/postgres-mcp-event-loop.html)  [Regression tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_server_error_handling.py) · [Cleanup tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_db_connection_map.py) |
-| [IBM · Alchemy Logging](https://github.com/IBM/alchemy-logging/pull/807) | Wider goroutine IDs shifted log columns. | [Tracked the widest ID atomically.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/alchemy-go-log-headers.html)  [Regression tests](https://github.com/IBM/alchemy-logging/blob/c22f4d658b2eaa96654a2508cdd0fd8b039d68ca/src/go/alog/alog_test.go) |
-| [Salesforce · AgentScript](https://github.com/salesforce/agentscript/pull/106) | A tool action could swallow the next topic transition. | [Preserved the handoff in compiler output.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/agentscript-topic-handoff.html)  [Conditionals tests](https://github.com/salesforce/agentscript/blob/22fc597122db8c0bfc5f5e5e6d1f91645080c26f/packages/compiler/test/conditionals.test.ts) |
+| Project | Failure and fix |
+| :--- | :--- |
+| [Google · ADK-Go](https://github.com/google/adk-go/pull/1956) | Code disappeared when replaying model history. [Preserved code and output in their original order.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/adk-go-history.html)  [Chat Completions tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/completions/request_test.go) · [Responses tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/responses/request_test.go) |
+| [Microsoft · Semantic Kernel](https://github.com/microsoft/semantic-kernel/pull/14668) | The URL check and HTTP client interpreted paths differently. [Aligned validation with the path the client sends.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/semantic-kernel-url-policy.html)  [Validator tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_server_url_validator.py) · [Runner tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_openapi_runner.py) |
+| [AWS Labs · PostgreSQL MCP](https://github.com/awslabs/mcp/pull/4846) | The first query could use a closed event loop. [Moved connection checks and cleanup into the server lifespan.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/postgres-mcp-event-loop.html)  [Regression tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_server_error_handling.py) · [Cleanup tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_db_connection_map.py) |
+| [IBM · Alchemy Logging](https://github.com/IBM/alchemy-logging/pull/807) | Wider goroutine IDs shifted log columns. [Tracked the widest ID atomically.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/alchemy-go-log-headers.html)  [Regression tests](https://github.com/IBM/alchemy-logging/blob/c22f4d658b2eaa96654a2508cdd0fd8b039d68ca/src/go/alog/alog_test.go) |
+| [Salesforce · AgentScript](https://github.com/salesforce/agentscript/pull/106) | A tool action could swallow the next topic transition. [Preserved the handoff in compiler output.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/agentscript-topic-handoff.html)  [Conditionals tests](https://github.com/salesforce/agentscript/blob/22fc597122db8c0bfc5f5e5e6d1f91645080c26f/packages/compiler/test/conditionals.test.ts) |
 
 ### Target organizations
 
@@ -186,12 +202,12 @@ GitHub contributions are calendar activity, not merged PRs. [Contribution snapsh
 
 **66 open PRs** across groups awaiting their first merge. Select a count to see the live list.
 
-| Target group | Merged PRs | Open PRs | Selected open PRs |
-| :--- | ---: | ---: | :--- |
-| **Cisco** | 0 | [23](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests) | [terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1010](https://github.com/CiscoTestAutomation/genieparser/pull/1010) · [mlspp #477](https://github.com/cisco/mlspp/pull/477) · [otelify.sh #17](https://github.com/cisco-open/otelify.sh/pull/17) |
-| **SpaceX / xAI** | 0 | [19](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests) | [x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [priompt #31](https://github.com/anysphere/priompt/pull/31) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
-| **Anthropic** | 0 | [13](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
-| **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
+| Target group | Open PRs and examples |
+| :--- | :--- |
+| **Cisco** | [23 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests)<br>[terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1010](https://github.com/CiscoTestAutomation/genieparser/pull/1010) · [mlspp #477](https://github.com/cisco/mlspp/pull/477) · [otelify.sh #17](https://github.com/cisco-open/otelify.sh/pull/17) |
+| **SpaceX / xAI** | [19 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests)<br>[x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [priompt #31](https://github.com/anysphere/priompt/pull/31) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
+| **Anthropic** | [13 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests)<br>[claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
+| **JPMorgan Chase** | [11 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests)<br>[jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
 <!-- watchlist:end -->
 
 ## Writing

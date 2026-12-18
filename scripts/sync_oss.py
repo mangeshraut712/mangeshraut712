@@ -178,8 +178,8 @@ def watchlist(data):
     lines = ["#### First-merge watchlist", "",
              f"**{len(data['first_merge_open_prs'])} open PRs** across groups awaiting their first merge. "
              "Select a count to see the live list.", "",
-             "| Target group | Merged PRs | Open PRs | Selected open PRs |",
-             "| :--- | ---: | ---: | :--- |"]
+             "| Target group | Open PRs and examples |",
+             "| :--- | :--- |"]
     if not pending:
         return "#### First-merge watchlist\n\nEvery target group has a verified merge."
 
@@ -198,7 +198,7 @@ def watchlist(data):
                 _, owner, repo, _, number = urlparse(url).path.split("/")
                 examples.append(f"[{repo} #{number}]({url})")
         evidence = " · ".join(examples) or f"Tracking [{owners[0]}](https://github.com/{owners[0]})"
-        lines.append(f"| **{name}** | 0 | [{count(groups)}]({search}) | {evidence} |")
+        lines.append(f"| **{name}** | [{count(groups)} open]({search})<br>{evidence} |")
     return "\n".join(lines)
 
 
@@ -257,10 +257,10 @@ def render(text, data, today):
     merged, goal = data["company_total"], data["goal"]
     contributions = yearly["contributions"]
     summary += (
-        "\n\n| Progress | Achieved | Goal | Remaining |\n"
-        "| :--- | ---: | ---: | ---: |\n"
-        f"| Target organizations · merged PRs | {merged:,} | {goal:,} | {max(0, goal - merged):,} |\n"
-        f"| {yearly['year']} GitHub contributions | {contributions:,} | 13,000 | {max(0, 13000 - contributions):,} |\n\n"
+        "\n\n| Progress | Achieved | Goal |\n"
+        "| :--- | ---: | ---: |\n"
+        f"| Target organizations · merged PRs | {merged:,} | {goal:,} |\n"
+        f"| {yearly['year']} GitHub contributions | {contributions:,} | 13,000 |\n\n"
         f"GitHub contributions are calendar activity, not merged PRs. "
         f"[Contribution snapshot](data/github-snapshot.json) ({snapshot['synced_at'][:10]} UTC) · "
         "[Merge evidence](data/oss-scoreboard.json)."
