@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/banner-dark.svg" />
   </picture>
 </p>
 
@@ -79,9 +79,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -148,7 +148,7 @@ PRs have landed in **22 of 26 target groups**. Each organization links to its la
 | Progress | Achieved | Goal | Remaining |
 | :--- | ---: | ---: | ---: |
 | Target organizations · merged PRs | 143 | 200 | 57 |
-| 2026 GitHub contributions | 10,773 | 13,000 | 2,227 |
+| 2026 GitHub contributions | 10,777 | 13,000 | 2,223 |
 
 GitHub contributions are calendar activity, not merged PRs. [Contribution snapshot](data/github-snapshot.json) (2026-12-18 UTC) · [Merge evidence](data/oss-scoreboard.json).
 <!-- merges:end -->
@@ -196,9 +196,9 @@ GitHub contributions are calendar activity, not merged PRs. [Contribution snapsh
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/merges-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/merges-light.svg" />
-    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/f8505f92fcc359a3e531d03d706b311313a4c019/merges-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/merges-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/merges-light.svg" />
+    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/62a75e5df0300ce92c48fa876d85741c9fa992e5/merges-dark.svg" />
   </picture>
 </p>
 
