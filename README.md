@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4e796424dac26c6da6b7f9656c74cee2465d602f/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4e796424dac26c6da6b7f9656c74cee2465d602f/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4e796424dac26c6da6b7f9656c74cee2465d602f/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/44e987f1f1c6665aee04c4406d2ef19d91682a38/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/44e987f1f1c6665aee04c4406d2ef19d91682a38/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/44e987f1f1c6665aee04c4406d2ef19d91682a38/banner-dark.svg" />
   </picture>
 </p>
 
@@ -72,9 +72,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4e796424dac26c6da6b7f9656c74cee2465d602f/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4e796424dac26c6da6b7f9656c74cee2465d602f/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/4e796424dac26c6da6b7f9656c74cee2465d602f/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/44e987f1f1c6665aee04c4406d2ef19d91682a38/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/44e987f1f1c6665aee04c4406d2ef19d91682a38/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/44e987f1f1c6665aee04c4406d2ef19d91682a38/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -141,7 +141,7 @@ PRs have landed in **22 of 26 target groups**. Each organization links to its la
 | Progress | Achieved | Goal |
 | :--- | ---: | ---: |
 | Target organizations · merged PRs | 143 | 200 |
-| 2026 GitHub contributions | 10,781 | 13,000 |
+| 2026 GitHub contributions | 10,785 | 13,000 |
 
 GitHub contributions are calendar activity, not merged PRs. [Contribution snapshot](data/github-snapshot.json) (2026-12-18 UTC) · [Merge evidence](data/oss-scoreboard.json).
 <!-- merges:end -->
