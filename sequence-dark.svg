@@ -1,18 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="192" viewBox="0 0 820 192">
-<title>Incident Desk message ordering</title>
-<rect x="1" y="1" width="818" height="190" rx="16" fill="#0d1117" stroke="#30363d"/>
-<g fill="none" stroke-width="2" stroke="#58a6ff">
-<rect x="24" y="60" width="162" height="72" rx="12"/>
-<path d="M186 96H244m-9-7 9 7-9 7 M248 96 384 21 520 96 384 171Z"/>
-<path d="M454 59H605m-9-7 9 7-9 7" stroke="#56d364"/>
-<path d="M454 133H605m-9-7 9 7-9 7"/>
-<rect x="610" y="29" width="186" height="60" rx="12" stroke="#56d364"/>
-<rect x="610" y="103" width="186" height="60" rx="12"/>
-</g>
-<g text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" fill="#e6edf3">
-<text x="105" y="90">New message</text><text x="105" y="114" fill="#58a6ff">seq = n</text>
-<text x="384" y="90">Is n the next</text><text x="384" y="114">expected ID?</text>
-<text x="548" y="50" fill="#56d364">Yes</text><text x="548" y="157" fill="#58a6ff">Ahead</text>
-<text x="703" y="54">Emit in order</text><text x="703" y="76">until the next gap</text>
-<text x="703" y="128">Buffer until</text><text x="703" y="150">the gap closes</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="312" viewBox="0 0 820 312" font-family="system-ui,sans-serif" font-size="17" fill="#e6edf3">
+<title>Incident Desk · Decisions for an incoming sequence number</title>
+<rect x="1" y="1" width="818" height="310" rx="16" fill="#0d1117" stroke="#343d49"/>
+<text x="25" y="36" font-size="21" font-weight="700">Incident Desk   /   Message ordering</text>
+<text x="795" y="36" text-anchor="end" fill="#69b4ff">Default capacity · 200 messages</text>
+<rect x="24" y="113" width="148" height="84" rx="12" stroke="#69b4ff" fill="none"/>
+<text x="98" y="148" text-anchor="middle">Incoming</text>
+<text x="98" y="173" text-anchor="middle" font-weight="700" fill="#69b4ff">sequence n</text>
+<path d="M172 155H201M201 77V233" fill="none" stroke="#69b4ff" stroke-width="2"/>
+<path d="M201 77h23m-6 -5 6 5-6 5" stroke="#69b4ff" fill="none" stroke-width="2"/>
+<rect x="230" y="56" width="565" height="42" rx="9" fill="#ffbc6e" fill-opacity=".08"/>
+<text x="245" y="83" font-weight="650" fill="#ffbc6e">Old or buffered</text>
+<text x="444" y="83">Ignore the duplicate</text>
+<path d="M201 129h23m-6 -5 6 5-6 5" stroke="#69b4ff" fill="none" stroke-width="2"/>
+<rect x="230" y="108" width="565" height="42" rx="9" fill="#56d399" fill-opacity=".08"/>
+<text x="245" y="135" font-weight="650" fill="#56d399">Next expected</text>
+<text x="444" y="135">Emit it and any consecutive messages</text>
+<path d="M201 181h23m-6 -5 6 5-6 5" stroke="#69b4ff" fill="none" stroke-width="2"/>
+<rect x="230" y="160" width="565" height="42" rx="9" fill="#69b4ff" fill-opacity=".08"/>
+<text x="245" y="187" font-weight="650" fill="#69b4ff">Ahead · space left</text>
+<text x="444" y="187">Buffer until the gap closes</text>
+<path d="M201 233h23m-6 -5 6 5-6 5" stroke="#69b4ff" fill="none" stroke-width="2"/>
+<rect x="230" y="212" width="565" height="42" rx="9" fill="#ffbc6e" fill-opacity=".08"/>
+<text x="245" y="239" font-weight="650" fill="#ffbc6e">Ahead · buffer full</text>
+<text x="444" y="239">Apply the overflow rule below</text>
+<text x="25" y="289" font-size="16">If n exceeds every buffered ID, replace the lowest ID with n. Otherwise, discard n.</text>
+</svg>
