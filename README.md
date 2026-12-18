@@ -51,7 +51,7 @@ Open any preview to try the app. Each source link goes to its GitHub repository.
 
 | Task | Tool |
 | :--- | :--- |
-| Turn a reviewer’s comment into a regression test and a patch. | [Merge Guide walkthrough](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) |
+| Turn a reviewer’s comment into a regression test and a patch. | [Merge Guide walkthrough](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) · [Install](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/a28cd0bdccbd0f45b06f81f6a9ab2505905d989e/docs/installer.md) |
 | Find recurring patterns in local Codex sessions and choose what to share. | [Install Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) |
 | Trace a failed CI job back to the annotation that explains it. | [Replay a failure with Actions Nurse](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) |
 
@@ -85,6 +85,19 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
   </picture>
 </p>
 
+<details>
+<summary>More implementation evidence</summary>
+
+Gravity’s gateway and database code provide three examples. These links show the implementation and its unit tests; they do not establish the configuration of a deployed service.
+
+| Behavior | Code and evidence |
+| :--- | :--- |
+| Per-user, per-tier token buckets | [Rate limiter](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/30819582cc5a26509f2d9b719d9fb5a777a94f2b/apps/gateway/src/services/rate-limiter.ts) · [Limit and refill tests](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/30819582cc5a26509f2d9b719d9fb5a777a94f2b/tests/unit/gateway/rate-limiter.test.ts) |
+| Stop calls after repeated failures; probe recovery | [Circuit breaker](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/30819582cc5a26509f2d9b719d9fb5a777a94f2b/apps/gateway/src/services/circuit-breaker.ts) · [State and timeout tests](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/30819582cc5a26509f2d9b719d9fb5a777a94f2b/tests/unit/gateway/circuit-breaker.test.ts) |
+| Restrict database rows to their owners | [Row-level policies](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/30819582cc5a26509f2d9b719d9fb5a777a94f2b/supabase/schema.sql) use the authenticated user and ownership relationships. |
+
+</details>
+
 ## Benchmarks
 
 ### Speech and retrieval
@@ -103,6 +116,24 @@ I test speech detection under noise and retrieval against a fixed set of questio
 
 **Retrieval.** In my [offline TF-IDF evaluation](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/RESULTS.md), a relevant document appeared in the top five for all 40 questions across 10 FAQ documents. The ranking scored **0.986** on nDCG@5. I used stub providers and kept the 15 abstention cases separate. [Dataset](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/DATA_CARD.md) · [Evaluation code](https://github.com/mangeshraut712/ai-ml-portfolio/tree/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval)
 
+<details>
+<summary>Reproduce the AI-lab checks</summary>
+
+Requires Git, Make and Python 3.11. Installation downloads dependencies; the VAD check fetches public audio samples if they are absent. The evaluation uses stub providers and needs no model API key.
+
+```sh
+git clone https://github.com/mangeshraut712/ai-ml-portfolio.git
+cd ai-ml-portfolio
+git checkout 1e8285d812cdfdb5c2695e43043c73f299a46813
+python3.11 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+make verify-all
+```
+
+The [Makefile](https://github.com/mangeshraut712/ai-ml-portfolio/blob/1e8285d812cdfdb5c2695e43043c73f299a46813/Makefile) runs NumPy ML tests, evaluation smoke tests, the VAD acceptance gate and offline retrieval evaluation. This checks that revision locally; it does not test live model providers or establish an upstream merge.
+
+</details>
+
 ### How I evaluate decisions
 
 <p align="center">
@@ -113,7 +144,7 @@ I test speech detection under noise and retrieval against a fixed set of questio
   </picture>
 </p>
 
-**[Repair Proof](https://mangeshraut712.github.io/repair-proof/)** checks whether a proposed change meets a review policy. The [replay report](https://github.com/mangeshraut712/repair-proof/blob/fd8a9fa7825dd4ac299d2ebf159e0bad7d30c5b5/docs/evaluation-all.json) uses synthetic cases, including visible holdouts. It runs neither a model nor the proposed code, so it can’t establish whether a patch fixes the bug.
+**[Repair Proof](https://mangeshraut712.github.io/repair-proof/)** checks whether a proposed change meets a review policy. The [replay report](https://github.com/mangeshraut712/repair-proof/blob/fd8a9fa7825dd4ac299d2ebf159e0bad7d30c5b5/docs/evaluation-all.json) uses synthetic cases, including visible holdouts. It runs neither a model nor the proposed code, so it can’t establish whether a patch fixes the bug. [Watch the 62-second recorded demo](https://github.com/mangeshraut712/repair-proof/releases/tag/v0.2.0-recorded-evidence-demo): it replays historical evidence for named synthetic fixtures and labels current execution **NOT RUN**.
 
 **[Asset Intelligence Copilot](https://mangeshraut712.github.io/asset-intelligence-copilot/)** answers questions about well records. When asked which well produced the most oil, it declined because the records showed production status without volumes. The card uses my [original submission review](https://github.com/mangeshraut712/asset-intelligence-copilot/blob/c78da43888a280e3a72a8a889142cf1555b9c408/docs/results.md#post-submission-changes), before I revised five answers.
 
@@ -152,6 +183,17 @@ PRs have landed in **22 of 26 target groups**. Each organization links to its la
 
 GitHub contributions are calendar activity, not merged PRs. [Contribution snapshot](data/github-snapshot.json) (2026-12-18 UTC) · [Merge evidence](data/oss-scoreboard.json).
 <!-- merges:end -->
+
+<details>
+<summary>How contributions are counted</summary>
+
+The target table counts distinct public PRs authored by me and merged into repositories owned by the GitHub owners in the [target-group ledger](data/oss-scoreboard.json). Owners are grouped under one organization label; for example, Google includes `google-deepmind` and LG includes `webosose`. Each PR counts once, using its ID, canonical URL, merge timestamp and merge commit.
+
+Self-owned repositories and PRs outside the configured target owners do not count toward this target goal. Open, approved and closed-unmerged PRs do not count as merges. The ledger also holds a broader upstream inventory with its own exclusions; that total is separate from the target table. These are authored merged PRs, not a separate audit of who clicked Merge. GitHub calendar contributions measure activity and are a different metric.
+
+[Counting and reconciliation code](scripts/sync_oss.py) · [Scope and evidence checks](tests/test_oss_scoreboard.py)
+
+</details>
 
 ### Five fixes that reached upstream
 
