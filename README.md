@@ -1,15 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/40fbdf1ac9ef6aeaf628c47b561e721ab0639c2c/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/40fbdf1ac9ef6aeaf628c47b561e721ab0639c2c/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/40fbdf1ac9ef6aeaf628c47b561e721ab0639c2c/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/banner-dark.svg" />
   </picture>
 </p>
 
-I’m **Mangesh Raut**, a software engineer building **developer tools, real-time apps and AI evaluations**. When something breaks, I look for the smallest test that explains why.
+I’m **Mangesh Raut**. I build developer tools, real-time applications and AI evaluations. My favorite starting point is a bug report I can turn into a small, repeatable test.
 
 <p align="center">
-  <a href="https://mangeshraut712.github.io/mangeshrautarchive/"><img src="https://img.shields.io/badge/Portfolio-0071E3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://mangeshraut712.github.io/"><img src="https://img.shields.io/badge/Portfolio-0071E3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mangeshraut71298/"><img src="https://img.shields.io/badge/LinkedIn-0071E3?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/mangesh_d_charming_guy/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://wa.me/917276819090"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
@@ -27,68 +27,61 @@ I’m **Mangesh Raut**, a software engineer building **developer tools, real-tim
 <p align="center">
   <a href="#featured-projects">Projects</a> ·
   <a href="#open-source-contributions">Open source</a> ·
-  <a href="#target-organizations">Targets</a> ·
   <a href="#benchmarks">Benchmarks</a> ·
+  <a href="#engineering">Engineering</a> ·
+  <a href="#research-and-learning">Research</a> ·
   <a href="#github-activity">Activity</a> ·
   <a href="#writing">Writing</a>
 </p>
 
 ## Featured projects
 
-[Explore the project directory](docs/projects.md) for interactive demos, source repositories and local setup notes.
+| [Incident Desk](https://github.com/mangeshraut712/agent-console) | [Cubey Core](https://github.com/mangeshraut712/ai-rubiks-cube) |
+| :--- | :--- |
+| ![Incident investigation trace](https://raw.githubusercontent.com/mangeshraut712/agent-console/669bdc8ef9eaeb690cdb905d77286b1bf21e5898/docs/screenshots/03-trace.webp) | ![Interactive cube solver](https://raw.githubusercontent.com/mangeshraut712/ai-rubiks-cube/e8405740f35005bbebcb2fbc418fc83b702715b4/docs/screenshots/03-solver.webp) |
+| **Why did checkout slow down?** Follow the agent’s queries through a recorded incident, then inspect the evidence for its verdict. | **Which solver finds the shortest path?** Give BFS, A* and IDA* the same 2×2 scramble and step through each solution. |
+| [Replay the incident](https://mangeshraut712.github.io/agent-console/) · [Design notes](https://github.com/mangeshraut712/agent-console/blob/main/DECISIONS.md) | [Try the cube lab](https://mangeshraut712.github.io/ai-rubiks-cube/legacy-2x2-solver/index.html) |
 
-**[Incident Desk](https://github.com/mangeshraut712/agent-console) · AI agents and real-time systems**
+### Developer tools
 
-Why did checkout slow down? [Replay the investigation](https://mangeshraut712.github.io/agent-console/) and follow the agent from its first log query to its verdict. The demo uses recorded incidents and runs without a key. I built a scorecard to check the trace and a [WebSocket console](https://github.com/mangeshraut712/agent-console/blob/main/DECISIONS.md) that puts events back in order after a reconnect.
+| Tool | What you can try |
+| :--- | :--- |
+| [Mangesh’s Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide) | Trace a review request to a failing test, then prepare a patch and a reviewer handoff. [Walkthrough](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) · [Installation](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/installer.md) |
+| [Repair Proof](https://github.com/mangeshraut712/repair-proof) | Inspect a proposed fix, compare recorded before-and-after results and export the review. [Watch the 62-second demo](https://github.com/mangeshraut712/repair-proof/releases/tag/v0.2.0-recorded-evidence-demo). |
+| [Actions Nurse](https://github.com/mangeshraut712/actions-nurse) | [Replay a CI failure](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) and follow the diagnosis back to the original annotation. |
 
-**[Mangesh’s Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide) · Developer tools**
+<details>
+<summary>More tools and applications</summary>
 
-I turned my open-source workflow into a skill that helps contributors reproduce a bug, test a fix and respond to review. It also flags blocked PRs and outdated threads. [Try the walkthrough](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) · [Install from npm](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/v0.1.9/docs/installer.md)
+| Project | What you can try |
+| :--- | :--- |
+| [Fleet Desk](https://github.com/mangeshraut712/fleet-desk) | Filter open PRs and preview actions offline with sample data. |
+| [Document Scanner](https://github.com/mangeshraut712/document-scanner-cv#readme) | Straighten a photographed document in a browser or run the Python scanner locally. |
+| [Forge API Platform](https://github.com/mangeshraut712/forge-api-platform#readme) | Run a self-hosted API with scoped keys, quotas, and idempotent writes. |
+| [Gravekeeper](https://github.com/mangeshraut712/gravekeeper#readme) | Trace what survives of an abandoned repository or website using archived snapshots. |
 
-**[Cubey Core](https://github.com/mangeshraut712/ai-rubiks-cube) · Algorithms and visualization**
+**Applications**
 
-[Open the 2×2 cube lab](https://mangeshraut712.github.io/ai-rubiks-cube/legacy-2x2-solver/index.html) and compare how BFS, A* and IDA* solve a scramble. The lab shares one cube engine across the solvers so you can step through each solution move by move.
+| Project | What you can do |
+| --- | --- |
+| [VoteDine](https://github.com/mangeshraut712/VoteDine) | Choose a restaurant together. [Preview the static frontend](https://mangeshraut712.github.io/VoteDine/) or run the full stack locally for voting. |
+| [Asset Intelligence Copilot](https://github.com/mangeshraut712/asset-intelligence-copilot) | Ask about an oil well. Local tools compute the figures and the answer cites the records and procedures behind them. |
+| [Gravity](https://github.com/mangeshraut712/Gravity-SaaS-Agent) | Run a multi-tenant agent gateway with rate limits, Supabase row policies and simulated tools and channels. |
+| [Support agent](https://github.com/mangeshraut712/hiver-spotify-support-agent) | Retrieve similar tickets, draft a reply and inspect the escalation decision in an offline prototype. |
+| [Apply Lens](https://github.com/mangeshraut712/apply-lens) | Compare a job posting with captured product pages and turn differences into interview questions. |
+| [ThreadPulse Daily](https://github.com/mangeshraut712/ThreadPulse-Daily) | Play a daily word puzzle built for Reddit communities. |
+| [Bug Reporting System](https://github.com/mangeshraut712/Bug-Reporting-System) | Track bugs through a React interface backed by Django REST Framework. |
+| [Maharashtra Sachet](https://github.com/mangeshraut712/maharashtra-sachet) | Follow Maharashtra alerts drawn from official weather and disaster management feeds. |
+
+</details>
+
+[Browse the project directory](docs/projects.md) for demos, source code and setup instructions.
 
 ## Open-source contributions
 
 <!-- merges:start -->
-Verified contributions across **47 target repositories**, as of December 18, 2026 (IST). Current contribution work is limited to these target groups.
+PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 18 December 2026 (IST).
 <!-- merges:end -->
-
-### Target organizations
-
-<!-- targets:start -->
-**Target merge goal: 143 / 200 (71.5%)**. Merged PRs across **22 of 26 target groups**.
-
-**160 open target PRs** · [Merge evidence and scope](data/oss-scoreboard.json)
-
-| Merged PRs per group | Target organizations · latest merge |
-| ---: | :--- |
-| 57 | [Amazon/AWS](https://github.com/awslabs/visual-asset-management-system/pull/2431) |
-| 15 | [Microsoft](https://github.com/microsoft/SandDance/pull/870) |
-| 12 | [AMD](https://github.com/amd/gaia/pull/9882) |
-| 8 | [Apple](https://github.com/apple/pkl-intellij/pull/294) |
-| 7 | [Adobe](https://github.com/adobe/react-spectrum/pull/10841) |
-| 6 | [NVIDIA](https://github.com/NVIDIA/cudaq-pulse/pull/1033) |
-| 5 | [Google](https://github.com/google/adk-go/pull/2972) · [IBM](https://github.com/carbon-design-system/carbon/pull/24312) · [Salesforce](https://github.com/salesforce/zana/pull/1029) |
-| 4 | [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/258) |
-| 3 | [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
-| 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [Intel](https://github.com/intel/llvm/pull/23734) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Vercel](https://github.com/vercel/streamdown/pull/792) |
-| 1 | [GitHub](https://github.com/github/gitignore/pull/4942) · [Meta](https://github.com/meta/lexical/pull/9707) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
-<!-- targets:end -->
-
-<!-- watchlist:start -->
-#### First-merge watchlist
-
-**4 target groups with 0 merged PRs** · **66 open PRs** across 4 of them. Each count links to a live GitHub search.
-
-| Target group | Merged PRs | Open PRs | Selected open PRs |
-| :--- | ---: | ---: | :--- |
-| **Cisco** | 0 | [23](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests) | [terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1010](https://github.com/CiscoTestAutomation/genieparser/pull/1010) · [mlspp #477](https://github.com/cisco/mlspp/pull/477) · [otelify.sh #17](https://github.com/cisco-open/otelify.sh/pull/17) |
-| **SpaceX / xAI** | 0 | [19](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests) | [x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [priompt #31](https://github.com/anysphere/priompt/pull/31) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
-| **Anthropic** | 0 | [13](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
-| **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
-<!-- watchlist:end -->
 
 <details>
 <summary><b>Selected engineering impact</b></summary>
@@ -115,25 +108,63 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 
 </details>
 
+### Target organizations
+
+<!-- targets:start -->
+| Merged PRs per group | Target organizations · latest merge |
+| ---: | :--- |
+| 57 | [Amazon/AWS](https://github.com/awslabs/visual-asset-management-system/pull/2431) |
+| 15 | [Microsoft](https://github.com/microsoft/SandDance/pull/870) |
+| 12 | [AMD](https://github.com/amd/gaia/pull/9882) |
+| 8 | [Apple](https://github.com/apple/pkl-intellij/pull/294) |
+| 7 | [Adobe](https://github.com/adobe/react-spectrum/pull/10841) |
+| 6 | [NVIDIA](https://github.com/NVIDIA/cudaq-pulse/pull/1033) |
+| 5 | [Google](https://github.com/google/adk-go/pull/2972) · [IBM](https://github.com/carbon-design-system/carbon/pull/24312) · [Salesforce](https://github.com/salesforce/zana/pull/1029) |
+| 4 | [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/258) |
+| 3 | [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
+| 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [Intel](https://github.com/intel/llvm/pull/23734) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Vercel](https://github.com/vercel/streamdown/pull/792) |
+| 1 | [GitHub](https://github.com/github/gitignore/pull/4942) · [Meta](https://github.com/meta/lexical/pull/9707) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
+
+<details>
+<summary>Counting method and merge evidence</summary>
+
+**Target merge goal: 143 / 200 (71.5%)** across 47 repositories. **164 open target PRs**. I count each public pull request once by repository and number. The [ledger](data/oss-scoreboard.json) lists the GitHub owners in each group, merge commits and open requests. Open requests do not advance the goal.
+
+</details>
+<!-- targets:end -->
+
+<!-- watchlist:start -->
+#### First-merge watchlist
+
+**66 open PRs** across groups awaiting their first merge. Select a count to see the live list.
+
+| Target group | Merged PRs | Open PRs | Selected open PRs |
+| :--- | ---: | ---: | :--- |
+| **Cisco** | 0 | [23](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests) | [terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1010](https://github.com/CiscoTestAutomation/genieparser/pull/1010) · [mlspp #477](https://github.com/cisco/mlspp/pull/477) · [otelify.sh #17](https://github.com/cisco-open/otelify.sh/pull/17) |
+| **SpaceX / xAI** | 0 | [19](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests) | [x-algorithm #265](https://github.com/xai-org/x-algorithm/pull/265) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [priompt #31](https://github.com/anysphere/priompt/pull/31) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
+| **Anthropic** | 0 | [13](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests) | [claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
+| **JPMorgan Chase** | 0 | [11](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests) | [jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
+<!-- watchlist:end -->
+
 <details>
 <summary><b>Target merge history by month</b></summary>
 
 <!-- progress:start -->
-| Month (IST) | Merged PRs |
-| --- | ---: |
-| 2026-12 | 44 |
-| 2026-11 | 72 |
-| 2026-10 | 19 |
-| 2026-09 | 3 |
-| 2026-08 | 3 |
-| 2026-07 | 2 |
+| Month (IST) | Merged PRs | Relative to peak |
+| --- | ---: | :--- |
+| 2026-12 | 44 | ▰▰▰▰▰▰▰▰▰ |
+| 2026-11 | 72 | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰ |
+| 2026-10 | 19 | ▰▰▰▰ |
+| 2026-09 | 3 | ▰ |
+| 2026-08 | 3 | ▰ |
+| 2026-07 | 2 | ▰ |
 <!-- progress:end -->
 
 </details>
 
 ## Benchmarks
 
-These are two recorded experiments from my [AI and machine learning labs](https://github.com/mangeshraut712/ai-ml-portfolio).
+I test speech detection under noise and retrieval against a fixed set of questions in my [AI and machine learning labs](https://github.com/mangeshraut712/ai-ml-portfolio).
 
 <p align="center">
   <picture>
@@ -146,6 +177,16 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 **Speech detection.** I combined speech and silence to label 20 clips frame by frame. The noisy clips cleared the F1 threshold of **0.75** by just **0.0239**. I check that split separately so clean audio can’t mask a regression. [Model card](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/MODEL_CARD.md) · [CI checks](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/challenge_pass.py)
 
 **Retrieval.** In my [offline TF-IDF evaluation](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/RESULTS.md), a relevant document appeared in the top five for all 40 questions across 10 FAQ documents. The ranking scored **0.986** on nDCG@5. I used stub providers and kept the 15 abstention cases separate. [Dataset](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/DATA_CARD.md) · [Evaluation code](https://github.com/mangeshraut712/ai-ml-portfolio/tree/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval)
+
+## Engineering
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-dark.svg?v=20261213a" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-light.svg?v=20261213a" />
+    <img alt="Models, speech processing, retrieval, streaming and web development tools" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-dark.svg?v=20261213a" />
+  </picture>
+</p>
 
 <details>
 <summary><b>Architecture and implementation</b> · streaming, storage and testing</summary>
@@ -163,15 +204,7 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 </details>
 
 <details>
-<summary><b>Engineering stack</b> · tools and dependency manifests</summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-dark.svg?v=20261213a" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-light.svg?v=20261213a" />
-    <img alt="Models, speech processing, retrieval, streaming and web development tools" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-dark.svg?v=20261213a" />
-  </picture>
-</p>
+<summary>Dependencies by project</summary>
 
 | Project and manifest | Declared dependencies |
 | --- | --- |
@@ -185,31 +218,7 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 </details>
 
-## More projects
-
-### Developer tools
-
-| Project | What you can try |
-| --- | --- |
-| [Repair Proof](https://github.com/mangeshraut712/repair-proof) | Inspect a proposed fix, compare recorded before-and-after results and export the review. [Watch the 62-second demo](https://github.com/mangeshraut712/repair-proof/releases/tag/v0.2.0-recorded-evidence-demo). |
-| [Actions Nurse](https://github.com/mangeshraut712/actions-nurse) | [Replay a CI failure](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) and follow the diagnosis back to the original annotation. |
-| [Fleet Desk](https://github.com/mangeshraut712/fleet-desk) | Filter open PRs and preview actions offline with sample data. |
-| [Document Scanner](https://github.com/mangeshraut712/document-scanner-cv#readme) | Straighten a photographed document in a browser or run the Python scanner locally. |
-| [Forge API Platform](https://github.com/mangeshraut712/forge-api-platform#readme) | Run a self-hosted API with scoped keys, quotas, and idempotent writes. |
-| [Gravekeeper](https://github.com/mangeshraut712/gravekeeper#readme) | Trace what survives of an abandoned repository or website using archived snapshots. |
-
-### Applications
-
-| Project | What you can do |
-| --- | --- |
-| [VoteDine](https://github.com/mangeshraut712/VoteDine) | Choose a restaurant together. [Preview the static frontend](https://mangeshraut712.github.io/VoteDine/) or run the full stack locally for voting. |
-| [Asset Intelligence Copilot](https://github.com/mangeshraut712/asset-intelligence-copilot) | Ask about an oil well. Local tools compute the figures and the answer cites the records and procedures behind them. |
-| [Gravity](https://github.com/mangeshraut712/Gravity-SaaS-Agent) | Run a multi-tenant agent gateway with rate limits, Supabase row policies and simulated tools and channels. |
-| [Support agent](https://github.com/mangeshraut712/hiver-spotify-support-agent) | Retrieve similar tickets, draft a reply and inspect the escalation decision in an offline prototype. |
-| [Apply Lens](https://github.com/mangeshraut712/apply-lens) | Compare a job posting with captured product pages and turn differences into interview questions. |
-| [ThreadPulse Daily](https://github.com/mangeshraut712/ThreadPulse-Daily) | Play a daily word puzzle built for Reddit communities. |
-| [Bug Reporting System](https://github.com/mangeshraut712/Bug-Reporting-System) | Track bugs through a React interface backed by Django REST Framework. |
-| [Maharashtra Sachet](https://github.com/mangeshraut712/maharashtra-sachet) | Follow Maharashtra alerts drawn from official weather and disaster management feeds. |
+## Research and learning
 
 <p align="center">
   <picture>
@@ -225,34 +234,34 @@ These are two recorded experiments from my [AI and machine learning labs](https:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/40fbdf1ac9ef6aeaf628c47b561e721ab0639c2c/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/40fbdf1ac9ef6aeaf628c47b561e721ab0639c2c/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/40fbdf1ac9ef6aeaf628c47b561e721ab0639c2c/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/trajectory-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/trajectory-light.svg" />
+    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/dd2f58e92fd9870851c634b40dedd582c97648e3/trajectory-dark.svg" />
   </picture>
 </p>
+
+<details>
+<summary><b>Contribution breakdown and data sources</b></summary>
 
 <!-- inventory:start -->
 **149 public repositories** · [48 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [101 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
 <!-- inventory:end -->
 
-<details>
-<summary><b>Contribution breakdown and data sources</b></summary>
-
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-18 02:12 UTC**.
+Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-18 04:51 UTC**.
 
 | Activity | Count |
 | --- | ---: |
-| Contribution-calendar total (YTD) | 10,730 |
-| Rolling 1-year calendar contributions | 11,070 |
-| Commits | 6,420 |
+| Contribution-calendar total (YTD) | 10,748 |
+| Rolling 1-year calendar contributions | 11,088 |
+| Commits | 6,438 |
 | Pull requests | 2,901 |
 | Reviews | 479 |
 | Issues | 290 |
-| All-time contributions | 12,377 |
+| All-time contributions | 12,395 |
 
 Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
 
-The banner uses [WhoBurnedMore](https://whoburnedmore.com/u/mrcommando712) for synced token usage and estimated costs. [Usage snapshot](data/whoburnedmore-snapshot.json) · [Refresh workflow](https://github.com/mangeshraut712/mangeshraut712/actions/workflows/neofetch.yml) · [Source notes](docs/PROFILE-AUDIT.md)
+The banner uses [WhoBurnedMore](https://whoburnedmore.com/u/mrcommando712) for synced usage. Daily totals reset at 00:00 UTC. Costs are estimates. [Usage snapshot](data/whoburnedmore-snapshot.json) · [Refresh workflow](https://github.com/mangeshraut712/mangeshraut712/actions/workflows/neofetch.yml)
 
 </details>
 
