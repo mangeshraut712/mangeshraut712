@@ -175,11 +175,9 @@ def watchlist(data):
     opened = defaultdict(list)
     for url in data["first_merge_open_prs"]:
         opened[urlparse(url).path.split("/")[1].lower()].append(url)
-    active = sum(any(opened[g["owner"].lower()] for g in groups) for groups in pending.values())
     lines = ["#### First-merge watchlist", "",
-             f"**{len(pending)} target groups with 0 merged PRs** · "
-             f"**{len(data['first_merge_open_prs'])} open PRs** across {active} of them. "
-             "Each count links to a live GitHub search.", "",
+             f"**{len(data['first_merge_open_prs'])} open PRs** across groups awaiting their first merge. "
+             "Select a count to see the live list.", "",
              "| Target group | Merged PRs | Open PRs | Selected open PRs |",
              "| :--- | ---: | ---: | :--- |"]
     if not pending:
@@ -220,22 +218,23 @@ def render(text, data, stats, today):
     rows = data["merge_evidence"]
     goal = data["goal"]
     repos = len({r["repo"] for r in rows})
-    summary = (f"Verified contributions across **{repos} target repositories**, "
-               f"as of {today:%B %d, %Y} (IST). "
-               "Current contribution work is limited to these target groups.")
+    summary = (f"PRs have landed in **{len({r['company'] for r in rows})} of "
+               f"{len({g['company'] for g in data['organizations']})} target groups**. "
+               f"Each organization links to its latest merge as of {today:%d %B %Y} (IST).")
     text = replace_block(text, "merges", summary)
     months = Counter(datetime.fromisoformat(r["merged_at"].replace("Z", "+00:00")).astimezone(IST)
                      .strftime("%Y-%m") for r in rows)
-    companies = {g["company"] for g in data["organizations"]}
-    landed = {r["company"] for r in data["merge_evidence"]}
-    status = (f"**Target merge goal: {data['company_total']} / {goal} ({data['company_total']/goal:.1%})**. "
-              f"Merged PRs across **{len(landed)} of {len(companies)} target groups**.\n\n"
-              f"**{len(data['target_open_prs'])} open target PRs**"
-              " · [Merge evidence and scope](data/oss-scoreboard.json)")
-    text = replace_block(text, "targets", status + "\n\n" + target_table(data))
+    status = ("<details>\n<summary>Counting method and merge evidence</summary>\n\n"
+              f"**Target merge goal: {data['company_total']} / {goal} ({data['company_total']/goal:.1%})** "
+              f"across {repos} repositories. **{len(data['target_open_prs'])} open target PRs**. "
+              "I count each public pull request once by repository and number. "
+              "The [ledger](data/oss-scoreboard.json) lists the GitHub owners in each group, "
+              "merge commits and open requests. Open requests do not advance the goal.\n\n</details>")
+    text = replace_block(text, "targets", target_table(data) + "\n\n" + status)
     text = replace_block(text, "watchlist", watchlist(data))
-    progress = ["| Month (IST) | Merged PRs |", "| --- | ---: |"]
-    progress.extend(f"| {month} | {months[month]} |" for month in sorted(months, reverse=True))
+    peak = max(months.values(), default=1)
+    progress = ["| Month (IST) | Merged PRs | Relative to peak |", "| --- | ---: | :--- |"]
+    progress.extend(f"| {month} | {months[month]} | {'▰' * max(1, round(months[month] * 14 / peak))} |" for month in sorted(months, reverse=True))
     text = replace_block(text, "progress", "\n".join(progress))
     public, original = stats["public_repos"], stats["owned_non_fork"]
     inventory = (f"**{public:,} public repositories** · "

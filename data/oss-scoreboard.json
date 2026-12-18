@@ -388,6 +388,18 @@
         "https://github.com/vercel/streamdown/pull/786",
         "https://github.com/vercel/streamdown/pull/792"
       ]
+    },
+    {
+      "owner": "google-deepmind",
+      "company": "Google",
+      "count": 0,
+      "prs": []
+    },
+    {
+      "owner": "webosose",
+      "company": "LG",
+      "count": 0,
+      "prs": []
     }
   ],
   "merge_evidence": [
@@ -5586,6 +5598,9 @@
     "https://github.com/fosslight/fosslight/pull/1193",
     "https://github.com/fosslight/fosslight/pull/1196",
     "https://github.com/fosslight/fosslight/pull/1198",
+    "https://github.com/google-deepmind/formal-conjectures/pull/10467",
+    "https://github.com/google-deepmind/mujoco/pull/3801",
+    "https://github.com/google-deepmind/mujoco/pull/3804",
     "https://github.com/google/adk-go/pull/1980",
     "https://github.com/google/dtoolkit/pull/207",
     "https://github.com/google/libultrahdr/pull/511",
@@ -5643,6 +5658,7 @@
     "https://github.com/supabase/supabase/pull/55090",
     "https://github.com/vercel/email-prompt/pull/43",
     "https://github.com/walmartlabs/concord/pull/1427",
+    "https://github.com/webosose/ares-cli/pull/110",
     "https://github.com/xai-org/x-algorithm/pull/265",
     "https://github.com/xai-org/xai-sdk-python/pull/247",
     "https://github.com/xdevplatform/.github/pull/24",

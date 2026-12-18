@@ -79,3 +79,15 @@ class PresentationTests(unittest.TestCase):
                   or url.startswith("https://mangeshraut712.github.io/")
                   or re.fullmatch(r"https://github.com/mangeshraut712/[^/#]+(?:#.*)?", url)]
         self.assertEqual(len(unique), len(set(unique)))
+
+    def test_profile_layout_and_target_aliases(self):
+        text = (ROOT / "README.md").read_text()
+        self.assertLess(text.index("banner-light.svg"), text.index("## Featured projects"))
+        headings = re.findall(r"^## (.+)$", text, re.M)
+        self.assertEqual(len(headings), len(set(headings)))
+        for image in ("03-trace.webp", "03-solver.webp"):
+            self.assertEqual(text.count(image), 1)
+        groups = json.loads((ROOT / "data/oss-scoreboard.json").read_text())["organizations"]
+        mapping = {g["owner"].lower(): g["company"] for g in groups}
+        self.assertEqual(mapping["google-deepmind"], "Google")
+        self.assertEqual(mapping["webosose"], "LG")
