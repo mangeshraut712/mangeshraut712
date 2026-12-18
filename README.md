@@ -1,16 +1,16 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/banner-dark.svg" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/goals-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/goals-light.svg" />
-    <img width="820" alt="Target organization merges and yearly contribution goals, achieved and remaining" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/goals-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/goals-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/goals-light.svg" />
+    <img width="820" alt="Target organization merges and yearly contribution goals, achieved and remaining" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/goals-dark.svg" />
   </picture>
 </p>
 
@@ -87,9 +87,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -197,9 +197,9 @@ PRs have landed in **22 of 26 target groups**. Each organization links to its la
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/merges-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/merges-light.svg" />
-    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3ab6d69304f381856d2dfda2fe7022153c073b80/merges-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/merges-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/merges-light.svg" />
+    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/2541a7f17d4a50817f2dbea506bfce17250a722b/merges-dark.svg" />
   </picture>
 </p>
 
