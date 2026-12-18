@@ -26,16 +26,16 @@ I’m **Mangesh Raut**. I build tools for developers and study how AI systems fa
 
 <p align="center">
   <a href="#featured-projects">Projects</a> ·
-  <a href="#open-source-contributions">Open source</a> ·
-  <a href="#benchmarks">Benchmarks</a> ·
   <a href="#engineering">Engineering</a> ·
+  <a href="#benchmarks">Benchmarks</a> ·
   <a href="#research-and-learning">Research</a> ·
+  <a href="#open-source-contributions">Open source</a> ·
   <a href="#writing">Writing</a>
 </p>
 
 ## Featured projects
 
-Select a preview to open the live app.
+Open any preview to try the app. Each source link goes to its GitHub repository.
 
 | **Gravity** · Gateway simulator | **DocScanner** · Computer vision |
 | :--- | :--- |
@@ -55,36 +55,106 @@ Select a preview to open the live app.
 | Find recurring patterns in local Codex sessions and choose what to share. | [Install Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) |
 | Trace a failed CI job back to the annotation that explains it. | [Replay a failure with Actions Nurse](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) |
 
+## Engineering
+
+### What happens when a client retries a write?
+
+I built [ForgeAPI](https://mangeshraut712.github.io/forge-api-platform/) around a common failure. The server creates a task, but the connection drops before the client receives the response. A retry with the same key and payload should return the original task.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/forge-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/forge-light.svg" />
+    <img alt="Fastify checks access and Redis quotas. Prisma checks the project and key in PostgreSQL. A new request creates a task, a retry replays it and a changed body returns 409." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/forge-light.svg" />
+  </picture>
+</p>
+
+The tricky case is two requests arriving together. If both try to save the same key, the losing transaction rolls back and reads the winner’s response. The key belongs to a project, so two projects can use the same value independently.
+
+[Transaction logic](https://github.com/mangeshraut712/forge-api-platform/blob/37cf008e7eb3d2d25101f02b4b738206d0b79d64/apps/api/src/services/idempotency-service.ts#L39) · [Replay and conflict tests](https://github.com/mangeshraut712/forge-api-platform/blob/37cf008e7eb3d2d25101f02b4b738206d0b79d64/apps/api/src/routes/v1/todos.test.ts#L385-L416) · [System design](https://github.com/mangeshraut712/forge-api-platform/blob/37cf008e7eb3d2d25101f02b4b738206d0b79d64/docs/architecture.md)
+
+### What if messages arrive out of order?
+
+In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/reorderBuffer.ts) emits `1`, holds `3` once, then releases `2` and `3` together. [See the tests](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/__tests__/reorderBuffer.test.ts).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-light.svg" />
+    <img alt="For each new sequence number, emit contiguous messages or hold future messages until the missing one arrives." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-dark.svg" />
+  </picture>
+</p>
+
+## Benchmarks
+
+### Speech and retrieval
+
+I test speech detection under noise and retrieval against a fixed set of questions in my [AI and machine learning labs](https://github.com/mangeshraut712/ai-ml-portfolio).
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-dark.svg?v=20261213a" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-light.svg?v=20261213a" />
+    <img alt="Speech F1 of 0.9538 clean and 0.7739 noisy. FAQ retrieval Recall@5 of 1.000 and MRR of 0.981." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-dark.svg?v=20261213a" />
+  </picture>
+</p>
+
+**Speech detection.** I combined speech and silence to label 20 clips frame by frame. The noisy clips cleared the F1 threshold of **0.75** by just **0.0239**. I check that split separately so clean audio can’t mask a regression. [Model card](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/MODEL_CARD.md) · [CI checks](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/challenge_pass.py)
+
+**Retrieval.** In my [offline TF-IDF evaluation](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/RESULTS.md), a relevant document appeared in the top five for all 40 questions across 10 FAQ documents. The ranking scored **0.986** on nDCG@5. I used stub providers and kept the 15 abstention cases separate. [Dataset](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/DATA_CARD.md) · [Evaluation code](https://github.com/mangeshraut712/ai-ml-portfolio/tree/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval)
+
+### How I evaluate decisions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/reviews-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/reviews-light.svg" />
+    <img alt="Repair Proof accepted 12 repairable cases and rejected 8 unsafe cases. In a separate hand review of 21 Copilot turns, 16 were correct, 2 mostly correct and 3 required judgment." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/reviews-light.svg" />
+  </picture>
+</p>
+
+**[Repair Proof](https://mangeshraut712.github.io/repair-proof/)** checks whether a proposed change meets a review policy. The [replay report](https://github.com/mangeshraut712/repair-proof/blob/fd8a9fa7825dd4ac299d2ebf159e0bad7d30c5b5/docs/evaluation-all.json) uses synthetic cases, including visible holdouts. It runs neither a model nor the proposed code, so it can’t establish whether a patch fixes the bug.
+
+**[Asset Intelligence Copilot](https://mangeshraut712.github.io/asset-intelligence-copilot/)** answers questions about well records. When asked which well produced the most oil, it declined because the records showed production status without volumes. The card uses my [original submission review](https://github.com/mangeshraut712/asset-intelligence-copilot/blob/c78da43888a280e3a72a8a889142cf1555b9c408/docs/results.md#post-submission-changes), before I revised five answers.
+
+## Research and learning
+
+### Does a bigger model always help at a fixed compute budget?
+
+In my [CS336 self-study](https://github.com/mangeshraut712/Stanford-CS336/blob/37fcad8c3b8b5a6a24fa09259648207196bdb51e/assignments/assignment3-scaling/artifacts/experiment_log.md), I compared eight model sizes at each of nine compute budgets. Each column shows one budget. The blue line connects the lowest observed loss in each column.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/scaling-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/scaling-light.svg" />
+    <img alt="Across nine compute budgets, the lowest observed final loss falls from 5.90 at 6 × 10¹⁸ FLOPs to 3.77 at 3 × 10²¹ FLOPs. Each column contains eight observations." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/ae830a60acb26588ea7f85c4fef141aa0140a8b4/scaling-light.svg" />
+  </picture>
+</p>
+
+At the smallest budget, the **762M** model had lower loss than the **1.2B** model (5.90 versus 5.98). The experiment uses the assignment’s supplied curves. I recomputed the minima from those observations without running hosted training.
+
+[72 observations](https://github.com/mangeshraut712/Stanford-CS336/blob/37fcad8c3b8b5a6a24fa09259648207196bdb51e/assignments/assignment3-scaling/data/isoflops_curves.json) · [Analysis script](https://github.com/mangeshraut712/Stanford-CS336/blob/37fcad8c3b8b5a6a24fa09259648207196bdb51e/assignments/assignment3-scaling/scripts/analyze_isoflops.py) · [Selected models](https://github.com/mangeshraut712/Stanford-CS336/blob/37fcad8c3b8b5a6a24fa09259648207196bdb51e/assignments/assignment3-scaling/artifacts/isoflops_compute_optimal.json)
+
+| Question | Experiment |
+| :--- | :--- |
+| How many numbers from 1 to 9 can you choose without forming a three-term arithmetic progression? | [Erdős #142](https://mangeshraut712.github.io/erdos142/) · Try the nine-number experiment and see why the general question remains open. |
+| Did an image edit follow the prompt while preserving the rest of the scene? | [PicoTuri EditJudge](https://mangeshraut712.github.io/PicoTuri-EditJudge/) · Compare the source, the edit and the scoring metrics. |
+
 ## Open-source contributions
 
 <!-- merges:start -->
 PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 18 December 2026 (IST).
 <!-- merges:end -->
 
-<details>
-<summary><b>Selected engineering impact</b></summary>
+### Five fixes that reached upstream
 
-#### Google · ADK-Go · Replay code and output across model providers
-
-I preserved code and output as labeled text when converting Gemini history to OpenAI requests. Tests check the order of text, images and code in both request formats, including empty code blocks. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/adk-go-history.html) · [Merged PR #1956](https://github.com/google/adk-go/pull/1956) · [Chat Completions tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/completions/request_test.go) · [Responses tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/responses/request_test.go).
-
-#### Microsoft · Semantic Kernel · Validate the path the HTTP client will request
-
-The URL allowlist and the HTTP client could interpret the same path differently. I aligned validation with path normalization. Runner tests check that rejected destinations trigger neither authentication nor an outbound request, and validator tests cover allowed paths. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/semantic-kernel-url-policy.html) · [Merged PR #14668](https://github.com/microsoft/semantic-kernel/pull/14668) · [Validator tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_server_url_validator.py) · [Runner tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_openapi_runner.py).
-
-#### AWS Labs · PostgreSQL MCP · Keep database connections on the serving event loop
-
-Startup succeeded but the first query could fail because the pool belonged to a closed event loop. I moved validation and cleanup into the server lifespan. Tests with database doubles check the first query after startup and shutdown when a connection stalls. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/postgres-mcp-event-loop.html) · [Merged PR #4846](https://github.com/awslabs/mcp/pull/4846) · [Regression tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_server_error_handling.py) · [Cleanup tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_db_connection_map.py).
-
-#### IBM · Alchemy Logging · Keep concurrent Go logs aligned
-
-Log columns shifted when a goroutine ID gained a digit. I padded the header to the widest ID seen so far and updated that width atomically. Tests check the emitted header as ID widths grow and shrink, and verify that resetting the logger clears the width. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/alchemy-go-log-headers.html) · [Merged PR #807](https://github.com/IBM/alchemy-logging/pull/807) · [Regression tests](https://github.com/IBM/alchemy-logging/blob/c22f4d658b2eaa96654a2508cdd0fd8b039d68ca/src/go/alog/alog_test.go).
-
-#### Salesforce · AgentScript · Preserve the handoff after an action
-
-I fixed a compiler case that dropped a topic transition after a tool action. The test checks both the next topic and the emitted handoff. [Portfolio case study](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/agentscript-topic-handoff.html) · [Merged PR #106](https://github.com/salesforce/agentscript/pull/106) · [Conditionals tests](https://github.com/salesforce/agentscript/blob/22fc597122db8c0bfc5f5e5e6d1f91645080c26f/packages/compiler/test/conditionals.test.ts).
-
-</details>
+| Project | What broke | What I changed |
+| :--- | :--- | :--- |
+| [Google · ADK-Go](https://github.com/google/adk-go/pull/1956) | Code disappeared when replaying model history. | [Preserved code and output in their original order.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/adk-go-history.html)  [Chat Completions tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/completions/request_test.go) · [Responses tests](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/responses/request_test.go) |
+| [Microsoft · Semantic Kernel](https://github.com/microsoft/semantic-kernel/pull/14668) | The URL check and HTTP client interpreted paths differently. | [Aligned validation with the path the client sends.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/semantic-kernel-url-policy.html)  [Validator tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_server_url_validator.py) · [Runner tests](https://github.com/microsoft/semantic-kernel/blob/356acb66538a3f0f701a15105304c5c95428e51d/python/tests/unit/connectors/openapi_plugin/test_openapi_runner.py) |
+| [AWS Labs · PostgreSQL MCP](https://github.com/awslabs/mcp/pull/4846) | The first query could use a closed event loop. | [Moved connection checks and cleanup into the server lifespan.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/postgres-mcp-event-loop.html)  [Regression tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_server_error_handling.py) · [Cleanup tests](https://github.com/awslabs/mcp/blob/730add86aba3bec19f820ae501462059d25af33a/src/postgres-mcp-server/tests/test_db_connection_map.py) |
+| [IBM · Alchemy Logging](https://github.com/IBM/alchemy-logging/pull/807) | Wider goroutine IDs shifted log columns. | [Tracked the widest ID atomically.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/alchemy-go-log-headers.html)  [Regression tests](https://github.com/IBM/alchemy-logging/blob/c22f4d658b2eaa96654a2508cdd0fd8b039d68ca/src/go/alog/alog_test.go) |
+| [Salesforce · AgentScript](https://github.com/salesforce/agentscript/pull/106) | A tool action could swallow the next topic transition. | [Preserved the handoff in compiler output.](https://mangeshraut712.github.io/mangeshrautarchive/case-studies/agentscript-topic-handoff.html)  [Conditionals tests](https://github.com/salesforce/agentscript/blob/22fc597122db8c0bfc5f5e5e6d1f91645080c26f/packages/compiler/test/conditionals.test.ts) |
 
 ### Target organizations
 
@@ -124,44 +194,6 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
     <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/merges-dark.svg" />
   </picture>
 </p>
-
-## Benchmarks
-
-I test speech detection under noise and retrieval against a fixed set of questions in my [AI and machine learning labs](https://github.com/mangeshraut712/ai-ml-portfolio).
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-dark.svg?v=20261213a" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-light.svg?v=20261213a" />
-    <img alt="Speech F1 of 0.9538 clean and 0.7739 noisy. FAQ retrieval Recall@5 of 1.000 and MRR of 0.981." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/metrics-dark.svg?v=20261213a" />
-  </picture>
-</p>
-
-**Speech detection.** I combined speech and silence to label 20 clips frame by frame. The noisy clips cleared the F1 threshold of **0.75** by just **0.0239**. I check that split separately so clean audio can’t mask a regression. [Model card](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/MODEL_CARD.md) · [CI checks](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/challenge_pass.py)
-
-**Retrieval.** In my [offline TF-IDF evaluation](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/RESULTS.md), a relevant document appeared in the top five for all 40 questions across 10 FAQ documents. The ranking scored **0.986** on nDCG@5. I used stub providers and kept the 15 abstention cases separate. [Dataset](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/DATA_CARD.md) · [Evaluation code](https://github.com/mangeshraut712/ai-ml-portfolio/tree/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval)
-
-## Engineering
-
-**How [Incident Desk](https://mangeshraut712.github.io/agent-console/) keeps a conversation in order**
-
-When messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/reorderBuffer.ts) emits `1`, holds `3` once, then releases `2` and `3` together. [See the tests](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/__tests__/reorderBuffer.test.ts).
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-light.svg" />
-    <img alt="For each new sequence number, emit contiguous messages or hold future messages until the missing one arrives." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/21723154ee1619973c7fb5bb72e8cce7b680fa09/sequence-dark.svg" />
-  </picture>
-</p>
-
-## Research and learning
-
-| Question | Experiment |
-| :--- | :--- |
-| How many numbers from 1 to 9 can you choose without forming a three-term arithmetic progression? | [Erdős #142](https://mangeshraut712.github.io/erdos142/) · Try the nine-number experiment and see why the general question remains open. |
-| What happens between raw text and a trained language model? | [CS336 self-study](https://github.com/mangeshraut712/Stanford-CS336) · Follow my implementations from Stanford’s public coursework. |
-| Did an image edit follow the prompt while preserving the rest of the scene? | [PicoTuri EditJudge](https://mangeshraut712.github.io/PicoTuri-EditJudge/) · Compare the source, the edit and the scoring metrics. |
 
 ## Writing
 

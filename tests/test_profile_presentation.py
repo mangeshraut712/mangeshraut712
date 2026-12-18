@@ -47,7 +47,7 @@ class PresentationTests(unittest.TestCase):
 
     def test_readme_theme_pairs_have_the_same_text(self):
         readme = (ROOT / "README.md").read_text()
-        for name in ("banner", "metrics", "merges", "sequence"):
+        for name in ("banner", "metrics", "merges", "sequence", "forge", "reviews", "scaling"):
             with self.subTest(name=name):
                 labels = []
                 for theme in ("dark", "light"):

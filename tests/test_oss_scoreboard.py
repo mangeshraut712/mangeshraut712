@@ -116,13 +116,10 @@ class OssScoreboardTests(unittest.TestCase):
         self.assertGreaterEqual(external_total, total)
 
     def test_five_cases_are_backed_by_merged_prs_and_tests(self):
-        sections = re.findall(
-            r"^<summary><b>Selected engineering impact</b></summary>[ \t]*\n(.*?)(?=^</details>)",
-            self.readme,
-            re.MULTILINE | re.DOTALL,
-        )
-        self.assertEqual(len(sections), 1, "Expected one selected engineering impact section")
-        entries = re.split(r"^#### +[^\n]+$", sections[0], flags=re.MULTILINE)[1:]
+        heading = "### Five fixes that reached upstream"
+        self.assertEqual(self.readme.count(heading), 1)
+        section = self.readme.split(heading)[1].split("### Target organizations")[0]
+        entries = [line for line in section.splitlines() if line.startswith("| [")]
         cases = self.data["selected_case_studies"]
         records = {record["url"]: record for record in self.data["merge_evidence"]}
         self.assertEqual(len(cases), 5)
