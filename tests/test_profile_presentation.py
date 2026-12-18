@@ -47,7 +47,7 @@ class PresentationTests(unittest.TestCase):
 
     def test_readme_theme_pairs_have_the_same_text(self):
         readme = (ROOT / "README.md").read_text()
-        for name in ("banner", "metrics", "projects", "stack", "trajectory", "merges", "sequence"):
+        for name in ("banner", "metrics", "merges", "sequence"):
             with self.subTest(name=name):
                 labels = []
                 for theme in ("dark", "light"):
@@ -78,7 +78,7 @@ class PresentationTests(unittest.TestCase):
                 self.assertNotIn(row["url"], text)
         self.assertNotIn("<!-- owners:start -->", text)
         self.assertNotIn("| Recent merge |", text)
-        self.assertEqual(text.count("Target merge goal:"), 1)
+        self.assertNotIn("Target merge goal:", text)
         self.assertEqual(text.count("| Merged PRs per group |"), 1)
 
     def test_profile_has_one_entry_per_contact_and_project(self):
@@ -94,8 +94,14 @@ class PresentationTests(unittest.TestCase):
         self.assertLess(text.index("banner-light.svg"), text.index("## Featured projects"))
         headings = re.findall(r"^## (.+)$", text, re.M)
         self.assertEqual(len(headings), len(set(headings)))
-        for image in ("03-trace.webp", "03-solver.webp"):
+        for theme in ("dark", "light"):
+            self.assertNotIn(f"projects-{theme}.svg", text)
+        for name in ("Gravity-SaaS-Agent", "document-scanner-cv", "ai-rubiks-cube", "Hindai"):
+            image = f"docs/homepages/{name}.jpg"
+            self.assertTrue((ROOT / image).is_file(), image)
             self.assertEqual(text.count(image), 1)
+            destination = f"https://mangeshraut712.github.io/{name}/"
+            self.assertRegex(text, r"\[!\[[^\]\n]+\]" + re.escape(f"({image})]({destination})"))
         groups = json.loads((ROOT / "data/oss-scoreboard.json").read_text())["organizations"]
         mapping = {g["owner"].lower(): g["company"] for g in groups}
         self.assertEqual(mapping["google-deepmind"], "Google")

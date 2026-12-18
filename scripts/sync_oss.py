@@ -251,47 +251,25 @@ def merge_chart(rows, today, dark):
     return "\n".join(lines + ["</g></g></svg>", ""])
 
 
-def render(text, data, stats, today):
+def render(text, data, today):
     rows = data["merge_evidence"]
-    goal = data["goal"]
-    repos = len({r["repo"] for r in rows})
     summary = (f"PRs have landed in **{len({r['company'] for r in rows})} of "
                f"{len({g['company'] for g in data['organizations']})} target groups**. "
                f"Each organization links to its latest merge as of {today:%d %B %Y} (IST).")
     text = replace_block(text, "merges", summary)
-    months = monthly_counts(rows)
-    status = ("<details>\n<summary>Counting method and merge evidence</summary>\n\n"
-              f"**Target merge goal: {data['company_total']} / {goal} ({data['company_total']/goal:.1%})** "
-              f"across {repos} repositories. **{len(data['target_open_prs'])} open target PRs**. "
-              "I count each public pull request once by repository and number. "
-              "The [ledger](data/oss-scoreboard.json) lists the GitHub owners in each group, "
-              "merge commits and open requests. Open requests do not advance the goal.\n\n</details>")
-    text = replace_block(text, "targets", target_table(data) + "\n\n" + status)
-    text = replace_block(text, "watchlist", watchlist(data))
-    progress = ["| Month (IST) | Merged PRs | Running total |", "| --- | ---: | ---: |"]
-    running = 0
-    for month in sorted(months):
-        running += months[month]
-        progress.insert(2, f"| {month} | {months[month]} | {running} |")
-    text = replace_block(text, "progress", "\n".join(progress))
-    public, original = stats["public_repos"], stats["owned_non_fork"]
-    inventory = (f"**{public:,} public repositories** · "
-                 f"[{original:,} non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · "
-                 f"[{public-original:,} forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)")
-    text = replace_block(text, "inventory", inventory)
-    return re.sub(r"issues cover \d{4} to date", f"issues cover {stats['ytd']['year']} to date", text)
+    text = replace_block(text, "targets", target_table(data))
+    return replace_block(text, "watchlist", watchlist(data))
 
 
 def main():
     from update_neofetch import SVG_PATHS, USER, gql
     scoreboard = ROOT / "data/oss-scoreboard.json"
     readme = ROOT / "README.md"
-    stats = json.loads((ROOT / "data/github-snapshot.json").read_text())
     data = json.loads(scoreboard.read_text())
     records, types, opened = collect_stable(gql, USER, data["search_url"])
     today = datetime.now(IST).date()
     reconcile(data, records, types, today, opened)
-    updated = render(readme.read_text(), data, stats, today)
+    updated = render(readme.read_text(), data, today)
     scoreboard.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
     for theme in ("light", "dark"):
         (ROOT / f"merges-{theme}.svg").write_text(

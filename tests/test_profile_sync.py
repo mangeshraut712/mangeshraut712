@@ -1,4 +1,6 @@
 """Accuracy regressions for public inventory and cached usage display."""
+from collections import defaultdict
+from xml.etree import ElementTree as ET
 from datetime import datetime, timezone
 import importlib.util
 import json
@@ -109,21 +111,14 @@ class ProfileSyncTests(unittest.TestCase):
         self.assertEqual([repo['name'] for repo in repos], ['public', 'public-fork'])
         self.assertEqual(gql.call_args_list[1].args[1]['after'], 'cursor')
 
-    def test_refresh_preserves_authored_benchmark_card(self):
-        with tempfile.TemporaryDirectory() as directory:
-            root = Path(directory)
-            readme = root / 'README.md'
-            readme.write_text('### Engineering metrics\n\n### Open-source contributions\n')
-            card = root / 'metrics-dark.svg'
-            card.write_text('<svg><text id="vad_latency_gate">≤100ms</text></svg>')
-            original = card.read_text()
-            with patch.object(sync, 'ROOT', root), patch.object(sync, 'README_PATH', readme):
-                sync.update_readme({'stack_icons': 'py', 'lifetime_raw': 9999,
-                                    'synced_at': '2026-11-02T00:00:00Z'})
-            self.assertEqual(card.read_text(), original)
-            self.assertNotIn('9,999', readme.read_text())
-            self.assertNotIn('contribution-calendar totals', readme.read_text())
-            self.assertNotIn('personal 50-PR goal', readme.read_text())
+    def test_year_rollover_updates_only_the_two_banners(self):
+        stats = defaultdict(str, year=2027, yearly_contributions={"2026": 400, "2027": 12})
+        with patch.object(ET.ElementTree, "write", autospec=True) as write:
+            sync.update_svgs(stats=stats)
+        rendered = {call.args[1].name: call.args[0].getroot() for call in write.call_args_list}
+        self.assertEqual(set(rendered), {"banner-dark.svg", "banner-light.svg"})
+        for root in rendered.values():
+            self.assertEqual(root.find(".//*[@id='ytd_label']").text, "2027 YTD")
 
     def test_cached_banner_preserves_source_time(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -145,55 +140,18 @@ class ProfileSyncTests(unittest.TestCase):
         second = sync.pin_images(first, "b" * 40)
         self.assertEqual(second, sync.pin_images(second, "b" * 40))
         self.assertNotIn(base + "a" * 40, second)
-        for card in ("banner", "trajectory"):
+        for card in ("banner", "merges", "sequence"):
             for theme, count in (("light", 1), ("dark", 2)):
                 name = f"{card}-{theme}.svg"
                 url = base + "b" * 40 + "/" + name
                 self.assertEqual(second.count(url + '"'), count)
                 legacy = first.replace(base + "a" * 40 + "/" + name, base + "main/" + name + "?v=old")
                 self.assertEqual(sync.pin_images(legacy, "b" * 40), second)
-        self.assertIn("/main/projects-light.svg", second)
+        self.assertIn("/main/metrics-light.svg", second)
         with self.assertRaises(ValueError):
             sync.pin_images(text, "main")
         with self.assertRaises(ValueError):
             sync.pin_images(text.replace("banner-light.svg", "missing.svg"), "b" * 40)
-
-    def test_update_readme_refreshes_trajectory_table(self):
-        with tempfile.TemporaryDirectory() as directory:
-            readme = Path(directory) / 'README.md'
-            readme.write_text(
-                "Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-11-17 16:30 IST**:\n\n"
-                '| 2026 activity | Count |\n'
-                '| --- | ---: |\n'
-                '| Contribution-calendar total (YTD) | 6,524 |\n'
-                '| Rolling 1-year calendar contributions | 7,056 |\n'
-                '| Commits | 4,077 |\n'
-                '| Pull requests | 1,731 |\n'
-                '| Reviews | 349 |\n'
-                '| Issues | 265 |\n'
-                '| All-time contributions | 8,171 |\n'
-            )
-            stats = {
-                'stack_icons': 'py',
-                'ytd_raw': 6554,
-                'rolling_1yr_raw': 7087,
-                'commits_raw': 4094,
-                'prs_raw': 1744,
-                'reviews_raw': 351,
-                'issues_raw': 265,
-                'lifetime_raw': 8201,
-                'synced_at': '2026-11-17T19:00:00Z',
-            }
-            with patch.object(sync, 'README_PATH', readme):
-                sync.update_readme(stats)
-            updated = readme.read_text()
-        self.assertIn('collected **2026-11-17 19:00 UTC**', updated)
-        self.assertIn('| Contribution-calendar total (YTD) | 6,554 |', updated)
-        self.assertIn('| Rolling 1-year calendar contributions | 7,087 |', updated)
-        self.assertIn('| Commits | 4,094 |', updated)
-        self.assertIn('| Pull requests | 1,744 |', updated)
-        self.assertIn('| Reviews | 351 |', updated)
-        self.assertIn('| All-time contributions | 8,201 |', updated)
 
 
 if __name__ == '__main__':

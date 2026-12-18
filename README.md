@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-I’m **Mangesh Raut**. I build developer tools, real-time applications and AI evaluations. My favorite starting point is a bug report I can turn into a small, repeatable test.
+I’m **Mangesh Raut**. I build tools for developers and study how AI systems fail. I like bug reports that come with a trace, a sample input or a recording I can turn into a regression test.
 
 <p align="center">
   <a href="https://mangeshraut712.github.io/"><img src="https://img.shields.io/badge/Portfolio-0071E3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
@@ -30,52 +30,30 @@ I’m **Mangesh Raut**. I build developer tools, real-time applications and AI e
   <a href="#benchmarks">Benchmarks</a> ·
   <a href="#engineering">Engineering</a> ·
   <a href="#research-and-learning">Research</a> ·
-  <a href="#github-activity">Activity</a> ·
   <a href="#writing">Writing</a>
 </p>
 
 ## Featured projects
 
-| [Incident Desk](https://github.com/mangeshraut712/agent-console) | [Cubey Core](https://github.com/mangeshraut712/ai-rubiks-cube) |
+Select a preview to open the live app.
+
+| **Gravity** · Gateway simulator | **DocScanner** · Computer vision |
 | :--- | :--- |
-| ![Incident investigation trace](https://raw.githubusercontent.com/mangeshraut712/agent-console/669bdc8ef9eaeb690cdb905d77286b1bf21e5898/docs/screenshots/03-trace.webp) | ![Interactive cube solver](https://raw.githubusercontent.com/mangeshraut712/ai-rubiks-cube/e8405740f35005bbebcb2fbc418fc83b702715b4/docs/screenshots/03-solver.webp) |
-| **Why did checkout slow down?** Follow the agent’s queries through a recorded incident, then inspect the evidence for its verdict. | **Which solver finds the shortest path?** Give BFS, A* and IDA* the same 2×2 scramble and step through each solution. |
-| [Replay the incident](https://mangeshraut712.github.io/agent-console/) · [Design notes](https://github.com/mangeshraut712/agent-console/blob/main/DECISIONS.md) | [Try the cube lab](https://mangeshraut712.github.io/ai-rubiks-cube/legacy-2x2-solver/index.html) |
+| [![Open Gravity’s interactive message gateway](docs/homepages/Gravity-SaaS-Agent.jpg)](https://mangeshraut712.github.io/Gravity-SaaS-Agent/) | [![Open DocScanner’s perspective correction workspace](docs/homepages/document-scanner-cv.jpg)](https://mangeshraut712.github.io/document-scanner-cv/) |
+| Raise a tenant’s request rate and watch the gateway split incoming messages into admitted and rate-limited traffic. [Source](https://github.com/mangeshraut712/Gravity-SaaS-Agent) | Straighten a tilted page by moving its four corners. Try a sample or process a photo in your browser. [Source](https://github.com/mangeshraut712/document-scanner-cv) |
+| **Cubey** · 3D puzzle lab | **Hind AI** · Reading library |
+| [![Open Cubey’s interactive 3×3 practice board](docs/homepages/ai-rubiks-cube.jpg)](https://mangeshraut712.github.io/ai-rubiks-cube/) | [![Open the Hind AI digital library](docs/homepages/Hindai.jpg)](https://mangeshraut712.github.io/Hindai/) |
+| Scramble a 3×3 cube and practice face turns, or switch to the 2×2 lab to compare search algorithms. [Source](https://github.com/mangeshraut712/ai-rubiks-cube) | Browse the reading shelf, open a sacred text and switch the interface to Marathi. [Source](https://github.com/mangeshraut712/Hindai) |
 
 ### Developer tools
 
-| Tool | What you can try |
+[Explore the three skills](https://mangeshraut712.github.io/mangeshs-merge-guide/) or start with a task.
+
+| Task | Tool |
 | :--- | :--- |
-| [Mangesh’s Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide) | Trace a review request to a failing test, then prepare a patch and a reviewer handoff. [Walkthrough](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) · [Installation](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/installer.md) |
-| [Repair Proof](https://github.com/mangeshraut712/repair-proof) | Inspect a proposed fix, compare recorded before-and-after results and export the review. [Watch the 62-second demo](https://github.com/mangeshraut712/repair-proof/releases/tag/v0.2.0-recorded-evidence-demo). |
-| [Actions Nurse](https://github.com/mangeshraut712/actions-nurse) | [Replay a CI failure](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) and follow the diagnosis back to the original annotation. |
-
-<details>
-<summary>More tools and applications</summary>
-
-| Project | What you can try |
-| :--- | :--- |
-| [Fleet Desk](https://github.com/mangeshraut712/fleet-desk) | Filter open PRs and preview actions offline with sample data. |
-| [Document Scanner](https://github.com/mangeshraut712/document-scanner-cv#readme) | Straighten a photographed document in a browser or run the Python scanner locally. |
-| [Forge API Platform](https://github.com/mangeshraut712/forge-api-platform#readme) | Run a self-hosted API with scoped keys, quotas, and idempotent writes. |
-| [Gravekeeper](https://github.com/mangeshraut712/gravekeeper#readme) | Trace what survives of an abandoned repository or website using archived snapshots. |
-
-**Applications**
-
-| Project | What you can do |
-| --- | --- |
-| [VoteDine](https://github.com/mangeshraut712/VoteDine) | Choose a restaurant together. [Preview the static frontend](https://mangeshraut712.github.io/VoteDine/) or run the full stack locally for voting. |
-| [Asset Intelligence Copilot](https://github.com/mangeshraut712/asset-intelligence-copilot) | Ask about an oil well. Local tools compute the figures and the answer cites the records and procedures behind them. |
-| [Gravity](https://github.com/mangeshraut712/Gravity-SaaS-Agent) | Run a multi-tenant agent gateway with rate limits, Supabase row policies and simulated tools and channels. |
-| [Support agent](https://github.com/mangeshraut712/hiver-spotify-support-agent) | Retrieve similar tickets, draft a reply and inspect the escalation decision in an offline prototype. |
-| [Apply Lens](https://github.com/mangeshraut712/apply-lens) | Compare a job posting with captured product pages and turn differences into interview questions. |
-| [ThreadPulse Daily](https://github.com/mangeshraut712/ThreadPulse-Daily) | Play a daily word puzzle built for Reddit communities. |
-| [Bug Reporting System](https://github.com/mangeshraut712/Bug-Reporting-System) | Track bugs through a React interface backed by Django REST Framework. |
-| [Maharashtra Sachet](https://github.com/mangeshraut712/maharashtra-sachet) | Follow Maharashtra alerts drawn from official weather and disaster management feeds. |
-
-</details>
-
-[Browse the project directory](docs/projects.md) for demos, source code and setup instructions.
+| Turn a reviewer’s comment into a regression test and a patch. | [Merge Guide walkthrough](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) |
+| Find recurring patterns in local Codex sessions and choose what to share. | [Install Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) |
+| Trace a failed CI job back to the annotation that explains it. | [Replay a failure with Actions Nurse](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) |
 
 ## Open-source contributions
 
@@ -124,13 +102,6 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
 | 3 | [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
 | 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [Intel](https://github.com/intel/llvm/pull/23734) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Vercel](https://github.com/vercel/streamdown/pull/792) |
 | 1 | [GitHub](https://github.com/github/gitignore/pull/4942) · [Meta](https://github.com/meta/lexical/pull/9707) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
-
-<details>
-<summary>Counting method and merge evidence</summary>
-
-**Target merge goal: 143 / 200 (71.5%)** across 47 repositories. **164 open target PRs**. I count each public pull request once by repository and number. The [ledger](data/oss-scoreboard.json) lists the GitHub owners in each group, merge commits and open requests. Open requests do not advance the goal.
-
-</details>
 <!-- targets:end -->
 
 <!-- watchlist:start -->
@@ -150,25 +121,9 @@ I fixed a compiler case that dropped a topic transition after a tool action. The
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-light.svg" />
-    <img alt="Monthly target merges over six months. Exact counts and cumulative totals follow." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-dark.svg" />
+    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/merges-dark.svg" />
   </picture>
 </p>
-
-<details>
-<summary><b>Monthly counts and cumulative totals</b></summary>
-
-<!-- progress:start -->
-| Month (IST) | Merged PRs | Running total |
-| --- | ---: | ---: |
-| 2026-12 | 44 | 143 |
-| 2026-11 | 72 | 99 |
-| 2026-10 | 19 | 27 |
-| 2026-09 | 3 | 8 |
-| 2026-08 | 3 | 5 |
-| 2026-07 | 2 | 2 |
-<!-- progress:end -->
-
-</details>
 
 ## Benchmarks
 
@@ -188,7 +143,7 @@ I test speech detection under noise and retrieval against a fixed set of questio
 
 ## Engineering
 
-**How Incident Desk keeps a conversation in order**
+**How [Incident Desk](https://mangeshraut712.github.io/agent-console/) keeps a conversation in order**
 
 When messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/reorderBuffer.ts) emits `1`, holds `3` once, then releases `2` and `3` together. [See the tests](https://github.com/mangeshraut712/agent-console/blob/main/src/lib/__tests__/reorderBuffer.test.ts).
 
@@ -200,94 +155,13 @@ When messages arrive as `1 → 3 → 3 → 2`, the [reorder buffer](https://gith
   </picture>
 </p>
 
-<details>
-<summary><b>Tools by layer</b></summary>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-dark.svg?v=20261213a" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-light.svg?v=20261213a" />
-    <img alt="Models, speech processing, retrieval, streaming and web development tools" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/stack-dark.svg?v=20261213a" />
-  </picture>
-</p>
-
-</details>
-
-<details>
-<summary><b>Architecture and implementation</b> · streaming, storage and testing</summary>
-
-| Pattern | Where it lives | Evidence |
-| --- | --- | --- |
-| Rate limits + circuit breaker | Gravity-SaaS-Agent gateway | [rate-limiter.ts](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/apps/gateway/src/services/rate-limiter.ts) · [circuit-breaker.ts](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/apps/gateway/src/services/circuit-breaker.ts) · [unit tests](https://github.com/mangeshraut712/Gravity-SaaS-Agent/tree/main/tests/unit/gateway) |
-| Tenant isolation (RLS) | Gravity-SaaS-Agent | [supabase/schema.sql](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/supabase/schema.sql) |
-| MCP-style tools (**simulated**) | Gravity-SaaS-Agent | [mcp-client](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/packages/mcp-client/src/index.ts) |
-| Workers AI + optional OpenRouter | Hindai | [hindai-gemma worker](https://github.com/mangeshraut712/Hindai/blob/main/workers/hindai-gemma/src/index.ts) |
-| CI gates, live APIs off | ai-ml-portfolio | [ci.yml](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/.github/workflows/ci.yml) (`EVAL_LIVE: "0"`, VAD `challenge_pass.py`) |
-| Containers | agent-console · Gravity-SaaS-Agent | [Console](https://github.com/mangeshraut712/agent-console/blob/main/docker-compose.yml) · [Gravity](https://github.com/mangeshraut712/Gravity-SaaS-Agent/blob/main/docker-compose.yml) |
-
-</details>
-
-<details>
-<summary>Dependencies by project</summary>
-
-| Project and manifest | Declared dependencies |
-| --- | --- |
-| [AI labs](https://github.com/mangeshraut712/ai-ml-portfolio/blob/main/pyproject.toml) | NumPy · webrtcvad · librosa · rank-bm25 · scikit-learn |
-| [Agent Console](https://github.com/mangeshraut712/agent-console/blob/main/package.json) | Next.js · React · TypeScript · Turbopack · ws |
-| [HindAI](https://github.com/mangeshraut712/Hindai/blob/main/package.json) · [Worker](https://github.com/mangeshraut712/Hindai/tree/main/workers/hindai-gemma) | Next.js · React · Cloudflare Workers AI |
-| [Gravity](https://github.com/mangeshraut712/Gravity-SaaS-Agent/tree/main/apps) | Next.js dashboard · Express 4 gateway · Supabase |
-| [Portfolio](https://github.com/mangeshraut712/mangeshraut712.github.io/blob/main/requirements.txt) | FastAPI · Uvicorn · Pydantic · httpx |
-| [Career Agent](https://github.com/mangeshraut712/career-agent-pro/blob/main/backend/requirements.txt) | FastAPI · OpenAI SDK · Pydantic |
-| [Sarvam Cookbook](https://github.com/mangeshraut712/sarvam-ai-cookbook/blob/main/examples/Realtime_Speech_Captioning/requirements.txt) | Sarvam SDK · Flask-SocketIO · websockets |
-
-</details>
-
 ## Research and learning
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/projects-dark.svg?v=20261213b" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/projects-light.svg?v=20261213b" />
-    <img alt="Research and experiments in mathematics, language models, speech, analytics and health data" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/main/projects-dark.svg?v=20261213b" />
-  </picture>
-</p>
-
-[Erdős 142](https://github.com/mangeshraut712/erdos142) · [HindAI](https://github.com/mangeshraut712/Hindai) · [CS336 self-study](https://github.com/mangeshraut712/Stanford-CS336) · [Sarvam Cookbook](https://github.com/mangeshraut712/sarvam-ai-cookbook) · [Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) · [Vitals.AI](https://github.com/mangeshraut712/Vitals.AI)
-
-## GitHub activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/trajectory-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/trajectory-light.svg" />
-    <img alt="GitHub contributions by calendar year since November 2021" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/0459050cbcaa814ce05be46f8eecda0d90e93f19/trajectory-dark.svg" />
-  </picture>
-</p>
-
-<details>
-<summary><b>Contribution breakdown and data sources</b></summary>
-
-<!-- inventory:start -->
-**149 public repositories** · [48 non-forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Afalse&type=repositories) · [101 forks](https://github.com/search?q=user%3Amangeshraut712+is%3Apublic+fork%3Aonly&type=repositories)
-<!-- inventory:end -->
-
-Figures from the [repository's GitHub snapshot](data/github-snapshot.json), collected **2026-12-18 05:13 UTC**.
-
-| Activity | Count |
-| --- | ---: |
-| Contribution-calendar total (YTD) | 10,755 |
-| Rolling 1-year calendar contributions | 11,095 |
-| Commits | 6,445 |
-| Pull requests | 2,901 |
-| Reviews | 479 |
-| Issues | 290 |
-| All-time contributions | 12,402 |
-
-Commits, pull requests, reviews, and issues cover 2026 to date. GitHub measures calendar contributions separately.
-
-The banner uses [WhoBurnedMore](https://whoburnedmore.com/u/mrcommando712) for synced usage. Daily totals reset at 00:00 UTC. Costs are estimates. [Usage snapshot](data/whoburnedmore-snapshot.json) · [Refresh workflow](https://github.com/mangeshraut712/mangeshraut712/actions/workflows/neofetch.yml)
-
-</details>
+| Question | Experiment |
+| :--- | :--- |
+| How many numbers from 1 to 9 can you choose without forming a three-term arithmetic progression? | [Erdős #142](https://mangeshraut712.github.io/erdos142/) · Try the nine-number experiment and see why the general question remains open. |
+| What happens between raw text and a trained language model? | [CS336 self-study](https://github.com/mangeshraut712/Stanford-CS336) · Follow my implementations from Stanford’s public coursework. |
+| Did an image edit follow the prompt while preserving the rest of the scene? | [PicoTuri EditJudge](https://mangeshraut712.github.io/PicoTuri-EditJudge/) · Compare the source, the edit and the scoring metrics. |
 
 ## Writing
 
@@ -296,5 +170,3 @@ The banner uses [WhoBurnedMore](https://whoburnedmore.com/u/mrcommando712) for s
 | Data visualization | [Nue Health and the design of uncertainty in health data](https://mangeshraut712.github.io/mangeshrautarchive/blog/nue-health-data-ux-trust-2026.html) |
 | Game systems | [Building a continuous world in GTA VI](https://mangeshraut712.github.io/mangeshrautarchive/blog/gta-vi-launch-engineering-2026.html) |
 | Interaction design | [What touch input changes for the MacBook Pro](https://mangeshraut712.github.io/mangeshrautarchive/blog/macbook-pro-touchscreen-proled-xdr-2026.html) |
-
-[All posts via RSS](https://mangeshraut712.github.io/mangeshrautarchive/rss.xml)

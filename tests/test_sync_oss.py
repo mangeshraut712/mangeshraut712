@@ -68,23 +68,21 @@ class SyncTests(unittest.TestCase):
         records.update(added)
         types.update(owners)
         old = data["company_total"], data["total"], data["organization_owned_merged_total"]
-        stats = {"public_repos": 11, "owned_non_fork": 7, "ytd": {"year": 2099}}
         text = (ROOT / "README.md").read_text()
         day = date(2099, 1, 1)
         reconcile(data, records, types, day, opened)
-        updated = render(text, data, stats, day)
+        updated = render(text, data, day)
         self.assertEqual(data["company_total"], old[0] + 1)
         self.assertEqual(data["total"], old[1] + 2)
         self.assertEqual(data["organization_owned_merged_total"], old[2] + 2)
         self.assertEqual(data["public_open_total"], 2)
         self.assertEqual(data["target_open_prs"], [target_open])
-        self.assertIn("**1 open target PRs**", updated)
+        self.assertIn("01 January 2099", updated)
         self.assertNotIn("new-org/example", updated)
-        self.assertIn("[4 forks]", updated)
-        self.assertIn("| 2099-01 | 1 |", updated)
+        self.assertNotIn("| 2099-01 | 1 |", updated)
         self.assertIn("https://github.com/google-gemini/example/pull/2", updated)
         reconcile(data, records, types, day, opened)
-        self.assertEqual(render(updated, data, stats, day), updated)
+        self.assertEqual(render(updated, data, day), updated)
 
     def test_open_prs_are_public_external_and_separate_from_merges(self):
         def opened(key, owner, visibility="PUBLIC"):
@@ -105,7 +103,6 @@ class SyncTests(unittest.TestCase):
         data = self.data
         records = {row["id"]: row for row in data["external_merge_evidence"]}
         types = {o["owner"]: o["type"] for o in data["external_owner_evidence"]}
-        stats = json.loads((ROOT / "data/github-snapshot.json").read_text())
         text = (ROOT / "README.md").read_text()
         day = date(2099, 1, 1)
         base = data["company_total"]
@@ -113,7 +110,7 @@ class SyncTests(unittest.TestCase):
             data["organizations"].append(dict(owner=owner, company="Example", count=0, prs=[]))
         links = {pr(1, "example-one")["url"], pr(2, "Example-Two")["url"]}
         reconcile(data, records, types, day, links)
-        zero = render(text, data, stats, day)
+        zero = render(text, data, day)
         self.assertIn("| **Example** | 0 | [2]", zero)
         self.assertIn("example-one/example/pull/1", zero)
         for i, owner in enumerate(("Example-Two", "example-one"), 1):
@@ -121,22 +118,30 @@ class SyncTests(unittest.TestCase):
             records.update(added)
             types.update(owners)
             reconcile(data, records, types, day, links)
-            text = render(zero, data, stats, day)
+            text = render(zero, data, day)
             self.assertNotIn("| **Example** | 0 |", text)
             self.assertEqual(text.count("[Example]("), 1)
             self.assertIn(f"| {i} |", next(
                 line for line in text.splitlines() if "[Example](" in line))
             self.assertEqual(data["company_total"], base + i)
             self.assertFalse(data["first_merge_open_prs"])
-            self.assertEqual(render(text, data, stats, day), text)
+            self.assertEqual(render(text, data, day), text)
             zero = text
         self.assertEqual(set(data["target_open_prs"]), links)
 
     def test_generated_tables_match_evidence_and_survive_refresh(self):
         data = self.data
         text = (ROOT / "README.md").read_text()
-        stats = json.loads((ROOT / "data/github-snapshot.json").read_text())
         day = date.fromisoformat(data["checked_on"])
-        self.assertEqual(render(text, data, stats, day), text)
+        refreshed = render(text, data, day)
+        self.assertEqual(refreshed, text)
+        for removed in (
+            "<!-- progress:", "<!-- inventory:", "Monthly counts and cumulative totals",
+            "GitHub activity", "trajectory-", "Contribution-calendar total (YTD)",
+            "Contribution breakdown and data sources", "Counting method and merge evidence",
+            "More tools and applications", "docs/projects.md", "rss.xml",
+            "Dependencies by project", "stack-dark.svg", "stack-light.svg",
+        ):
+            self.assertNotIn(removed, refreshed)
         with self.assertRaisesRegex(ValueError, "watchlist"):
-            render(text.replace("<!-- watchlist:start -->", ""), data, stats, day)
+            render(text.replace("<!-- watchlist:start -->", ""), data, day)

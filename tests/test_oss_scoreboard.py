@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import re
 import unittest
+from xml.etree import ElementTree as ET
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,7 +67,6 @@ class OssScoreboardTests(unittest.TestCase):
         self.assertLessEqual(len(links), self.data["public_open_total"])
         self.assertTrue(all(url.split("/")[3].lower() in owners for url in links))
         self.assertTrue(set(self.data["first_merge_open_prs"]) <= set(links))
-        self.assertIn(f"**{len(links)} open target PRs**", self.readme)
 
     def test_zero_merge_groups_and_open_links_match_their_owners(self):
         companies = {g["owner"].lower(): g["company"] for g in self.data["organizations"]}
@@ -104,11 +104,14 @@ class OssScoreboardTests(unittest.TestCase):
                 self.assertEqual(url, latest["url"])
         self.assertEqual(visible, {name: len(rows) for name, rows in expected.items()})
 
-    def test_readme_goal_matches_snapshot(self):
+    def test_banner_goal_matches_snapshot(self):
         total, target, goal = self.data["total"], self.data["company_total"], self.data["goal"]
         self.assertEqual(self.data["goal_scope"], "target_groups")
-        self.assertIn(f"Target merge goal: {target} / {goal}", self.readme)
-        self.assertIn(f"{100 * target / goal:.1f}%", self.readme)
+        for theme in ("dark", "light"):
+            root = ET.parse(ROOT / f"banner-{theme}.svg").getroot()
+            label = root.find(".//*[@id='oss_goal']").text
+            self.assertIn(f"{target} / {goal}", label)
+            self.assertIn(f"{100 * target / goal:.1f}%", label)
         external_total = self.data["external_merged_total"]
         self.assertGreaterEqual(external_total, total)
 

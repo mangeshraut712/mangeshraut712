@@ -23,10 +23,6 @@ SVG_PATHS = [
     ROOT / "banner-dark.svg",
     ROOT / "banner-light.svg",
 ]
-TRAJECTORY_PATHS = [
-    ROOT / "trajectory-dark.svg",
-    ROOT / "trajectory-light.svg",
-]
 SNAPSHOT_PATH = ROOT / "data" / "github-snapshot.json"
 WBM_SNAPSHOT_PATH = ROOT / "data" / "whoburnedmore-snapshot.json"
 README_PATH = ROOT / "README.md"
@@ -395,7 +391,7 @@ def pin_images(text: str, revision: str) -> str:
     if not re.fullmatch(r"[0-9a-f]{40}", revision):
         raise ValueError("Expected a full Git commit SHA")
     base = f"https://raw.githubusercontent.com/{USER}/{USER}/"
-    for card in ("banner", "trajectory", "merges", "sequence"):
+    for card in ("banner", "merges", "sequence"):
         for theme in ("light", "dark"):
             name = f"{card}-{theme}.svg"
             pattern = re.escape(base) + r"(?:main|[0-9a-f]{40})/" + re.escape(name) + r'(?:\?v=[^"\s]+)?'
@@ -644,39 +640,6 @@ def set_text(root: ET.Element, element_id: str, value: str) -> None:
             return
 
 
-def update_trajectory(root: ET.Element, yearly: dict[str, int], *, light: bool) -> None:
-    """Draw annual totals on one linear scale, including new years as they appear."""
-    chart = root.find("./{*}g[@id='years']")
-    if chart is None:
-        raise ValueError("Missing trajectory chart group")
-    if not yearly:
-        return
-    chart[:] = []
-    svg = "{http://www.w3.org/2000/svg}"
-    peak = max(yearly.values()) or 1
-    step = 960 / len(yearly)
-    width = min(100, step * 0.625)
-    color = "#0071E3" if light else "#2997FF"
-    suffix = "_light" if light else ""
-    descriptions = []
-
-    def coord(value):
-        return f"{value:.3f}".rstrip("0").rstrip(".")
-
-    for i, (year, count) in enumerate(sorted(yearly.items())):
-        center = 72 + (i + 0.5) * step
-        height = 64 * count / peak
-        caption = f"{year} YTD" if i == len(yearly) - 1 else year
-        ET.SubElement(chart, svg + "rect", x=coord(center - width / 2), y=coord(160 - height),
-                      width=coord(width), height=coord(height), rx=coord(min(5, height / 4)), fill=color)
-        ET.SubElement(chart, svg + "text", x=coord(center), y=coord(152 - height),
-                      id=f"y{year}_count{suffix}", fill=color).text = fmt(count)
-        ET.SubElement(chart, svg + "text", x=coord(center), y="183").text = caption
-        descriptions.append(f"{caption}, {fmt(count)}")
-    root.set("aria-label", "GitHub contributions by year. " + ". ".join(descriptions))
-    ET.indent(chart, level=1)
-
-
 def update_svgs(stats: dict | None = None, burn: dict | None = None, views: str | None = None) -> None:
     mapping: dict[str, str] = {}
     if stats:
@@ -743,16 +706,6 @@ def update_svgs(stats: dict | None = None, burn: dict | None = None, views: str 
             set_text(root, key, value)
         tree.write(path, encoding="utf-8", xml_declaration=True)
 
-    if not stats:
-        return
-    yearly = stats.get("yearly_contributions") or {}
-    for path in TRAJECTORY_PATHS:
-        if not path.exists():
-            continue
-        tree = ET.parse(path)
-        update_trajectory(tree.getroot(), yearly, light=path.stem.endswith("-light"))
-        tree.write(path, encoding="utf-8", xml_declaration=True)
-
 
 def write_snapshot(stats: dict) -> None:
     SNAPSHOT_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -811,72 +764,11 @@ def write_snapshot(stats: dict) -> None:
     SNAPSHOT_PATH.write_text(json.dumps(payload, indent=2) + "\n")
 
 
-def update_readme(stats: dict) -> None:
-    """Keep the existing README and metric cards aligned with the snapshot."""
-    if not README_PATH.exists():
-        return
-    icons = f"""<!-- stack-icons:start -->
-  <img src="https://skillicons.dev/icons?i={stats['stack_icons']}" alt="Tech stack from GitHub repos" />
-  <!-- stack-icons:end -->"""
-    text = README_PATH.read_text()
-    count = f"{stats['lifetime_raw']:,}"
-    as_of = stats["synced_at"][:10]
-    text = re.sub(
-        r"\*\*[\d,]+\*\* all-time contributions \([^\n|]*snapshot\)",
-        f"**{count}** all-time contributions ({as_of} snapshot)",
-        text,
-    )
-    # Drop legacy duplicate blocks if present
-    text = re.sub(
-        r"\n*<!-- github-data:start -->[\s\S]*?<!-- github-data:end -->\n*",
-        "\n",
-        text,
-        count=1,
-    )
-    text = re.sub(
-        r"\n*<p align=\"center\">\s*<sup><!-- stack-label:start -->[\s\S]*?<!-- stack-label:end --></sup>\s*</p>\n*",
-        "\n",
-        text,
-        count=1,
-    )
-    text, n = re.subn(
-        r"<!-- stack-icons:start -->[\s\S]*?<!-- stack-icons:end -->",
-        icons,
-        text,
-        count=1,
-    )
-    if "ytd_raw" in stats and "| Contribution-calendar total (YTD) |" in text:
-        synced_label = stats["synced_at"][:16].replace("T", " ") + " UTC"
-        text = re.sub(
-            r"(Figures from the \[repository's GitHub snapshot\]\(data/github-snapshot\.json\), collected )\*\*[^*]+\*\*",
-            rf"\1**{synced_label}**",
-            text,
-        )
-        table_updates = [
-            ("Contribution-calendar total (YTD)", fmt(stats["ytd_raw"])),
-            ("Rolling 1-year calendar contributions", fmt(stats.get("rolling_1yr_raw", stats["ytd_raw"]))),
-            ("Commits", fmt(stats["commits_raw"])),
-            ("Pull requests", fmt(stats["prs_raw"])),
-            ("Reviews", fmt(stats["reviews_raw"])),
-            ("Issues", fmt(stats["issues_raw"])),
-            ("All-time contributions", fmt(stats["lifetime_raw"])),
-        ]
-        for row_label, row_val in table_updates:
-            text = re.sub(
-                rf"^(\| {re.escape(row_label)} \| )[\d,]+( \|)$",
-                rf"\g<1>{row_val}\2",
-                text,
-                flags=re.MULTILINE,
-            )
-    README_PATH.write_text(text)
-
-
 def main() -> int:
     stats = None
     if TOKEN:
         stats = fetch_stats()
         write_snapshot(stats)
-        update_readme(stats)
         print("Synced profile from full GitHub account:")
         for k in (
             "public_raw",
