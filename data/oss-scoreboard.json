@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 227,
-  "total": 227,
-  "company_total": 143,
+  "external_merged_total": 228,
+  "total": 228,
+  "company_total": 144,
   "goal": 200,
   "organizations": [
     {
@@ -160,7 +160,7 @@
     {
       "owner": "microsoft",
       "company": "Microsoft",
-      "count": 15,
+      "count": 16,
       "prs": [
         "https://github.com/microsoft/SandDance/pull/870",
         "https://github.com/microsoft/jbpf/pull/136",
@@ -176,7 +176,8 @@
         "https://github.com/microsoft/physical-ai-toolchain/pull/2077",
         "https://github.com/microsoft/physical-ai-toolchain/pull/2076",
         "https://github.com/microsoft/hve-core/pull/3280",
-        "https://github.com/microsoft/winget-pkgs/pull/459049"
+        "https://github.com/microsoft/winget-pkgs/pull/459049",
+        "https://github.com/microsoft/vscode-cmake-tools/pull/5208"
       ]
     },
     {
@@ -2261,6 +2262,19 @@
       "id": 5863924271,
       "merge_commit": "10598e8b2ec64c1bf75b61b4f6eab74c99de75cf",
       "company": "NVIDIA"
+    },
+    {
+      "repo": "microsoft/vscode-cmake-tools",
+      "owner": "microsoft",
+      "number": 5208,
+      "url": "https://github.com/microsoft/vscode-cmake-tools/pull/5208",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-18T14:13:17Z",
+      "title": "Track active presets while running and restoring workflow steps",
+      "id": 5868692670,
+      "merge_commit": "a6c1843718853bf76b32e0456b8d98fb2460a9f6",
+      "company": "Microsoft"
     }
   ],
   "selected_case_studies": [
@@ -5108,9 +5122,22 @@
       "id": 5863924271,
       "merge_commit": "10598e8b2ec64c1bf75b61b4f6eab74c99de75cf",
       "company": "NVIDIA"
+    },
+    {
+      "repo": "microsoft/vscode-cmake-tools",
+      "owner": "microsoft",
+      "number": 5208,
+      "url": "https://github.com/microsoft/vscode-cmake-tools/pull/5208",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-18T14:13:17Z",
+      "title": "Track active presets while running and restoring workflow steps",
+      "id": 5868692670,
+      "merge_commit": "a6c1843718853bf76b32e0456b8d98fb2460a9f6",
+      "company": "Microsoft"
     }
   ],
-  "organization_owned_merged_total": 191,
+  "organization_owned_merged_total": 192,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -5291,7 +5318,7 @@
       "owner": "microsoft",
       "type": "Organization",
       "repository": "microsoft/SandDance",
-      "count": 15
+      "count": 16
     },
     {
       "owner": "MoonshotAI",
@@ -5435,7 +5462,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 168,
+  "public_open_total": 167,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5635,7 +5662,6 @@
     "https://github.com/microsoft/pyright/pull/11924",
     "https://github.com/microsoft/pyright/pull/11935",
     "https://github.com/microsoft/vscode-cmake-tools/pull/5207",
-    "https://github.com/microsoft/vscode-cmake-tools/pull/5208",
     "https://github.com/microsoft/winget-pkgs/pull/459052",
     "https://github.com/openai/openai-cookbook/pull/3229",
     "https://github.com/openai/openai-cookbook/pull/3246",
