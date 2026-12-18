@@ -1,36 +1,36 @@
 {
   "login": "mangeshraut712",
   "source": "GitHub GraphQL + REST (public owned-repo inventory + all-year contribution calendars)",
-  "synced_at": "2026-12-18T05:42:04Z",
+  "synced_at": "2026-12-18T06:24:22Z",
   "created_at": "2021-11-27",
   "location": "Pune \u00b7 Philadelphia",
   "bio": "Building production systems: speech VAD \u00b7 RAG eval \u00b7 agents \u00b7 full-stack | Open to Software Engineer roles (Pune \u00b7 Philadelphia \u00b7 remote)",
-  "public_repos": 149,
-  "owned_non_fork": 48,
+  "public_repos": 150,
+  "owned_non_fork": 49,
   "stars_on_owned": 15,
   "forks_on_owned": 5,
   "followers": 22,
   "following": 94,
   "contributed_to_repos": 219,
-  "contributions_all_time": 12413,
-  "contributions_rolling_1yr": 11106,
+  "contributions_all_time": 12418,
+  "contributions_rolling_1yr": 11111,
   "contributions_by_year": {
     "2021": 1,
     "2022": 0,
     "2023": 3,
     "2024": 10,
     "2025": 1633,
-    "2026": 10766
+    "2026": 10771
   },
   "ytd": {
     "year": 2026,
-    "contributions": 10766,
-    "commits": 6455,
+    "contributions": 10771,
+    "commits": 6460,
     "pull_requests": 2901,
     "issues": 290,
     "reviews": 479,
     "private": 541,
-    "avg_per_day": "30.59",
+    "avg_per_day": "30.60",
     "best_day": 832,
     "best_date": "Nov 10",
     "longest_streak_days": 59
@@ -40,9 +40,9 @@
     "Python": 14,
     "JavaScript": 10,
     "Jupyter Notebook": 3,
+    "HTML": 2,
     "Lean": 1,
-    "PHP": 1,
-    "HTML": 1
+    "PHP": 1
   },
   "stack": {
     "icons": "ts,js,py,swift,react,nextjs,tailwind,fastapi,express,postgres,supabase,mongodb,docker,vercel,pytorch",
