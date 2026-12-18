@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/561677a6e411cd50be3a40c9718d67779de8ad8d/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/561677a6e411cd50be3a40c9718d67779de8ad8d/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/561677a6e411cd50be3a40c9718d67779de8ad8d/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/banner-dark.svg" />
   </picture>
 </p>
 
@@ -79,9 +79,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/75ab0ce7823eddc97309eea37203ff5d8a4aed99/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/75ab0ce7823eddc97309eea37203ff5d8a4aed99/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/75ab0ce7823eddc97309eea37203ff5d8a4aed99/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -189,9 +189,9 @@ PRs have landed in **22 of 26 target groups**. Each organization links to its la
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/561677a6e411cd50be3a40c9718d67779de8ad8d/merges-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/561677a6e411cd50be3a40c9718d67779de8ad8d/merges-light.svg" />
-    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/561677a6e411cd50be3a40c9718d67779de8ad8d/merges-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/merges-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/merges-light.svg" />
+    <img alt="Target pull requests merged each month over the last six months, including the current partial month." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/d3a2dadc1af7070e89b7108655e5ad96163d08c4/merges-dark.svg" />
   </picture>
 </p>
 
