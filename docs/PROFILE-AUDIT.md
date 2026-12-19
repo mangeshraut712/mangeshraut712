@@ -544,3 +544,9 @@ The [merge ledger](../data/oss-scoreboard.json) matched the 208 public upstream 
 The [speech model card](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/vad/MODEL_CARD.md) supplies the mean frame F1 for clean and noisy clips. The September 11 CI figures cited above came from an earlier run. The [retrieval report](https://github.com/mangeshraut712/ai-ml-portfolio/blob/89aedf8fed26c9e07b3269af242810ccaae770e5/labs/llm-eval/RESULTS.md) supplies Recall@5 and MRR for 40 questions using offline TF-IDF. These are recorded measurements. The profile refresh did not rerun either benchmark.
 
 The [Incident Desk demo](https://mangeshraut712.github.io/agent-console/) is a recorded replay with seeded telemetry. The [2×2 lab](https://mangeshraut712.github.io/ai-rubiks-cube/legacy-2x2-solver/index.html) runs the deterministic solver. The [VoteDine preview](https://mangeshraut712.github.io/VoteDine/) is a static frontend. Real-time voting requires the application server.
+
+## December 19, 2026 (IST): Pulse.js #97, #98 and #100
+
+GitHub records three public upstream merges by `mangeshraut712`: [#97](https://github.com/iam-mrkeyboard/pulse-js/pull/97) reconciles mismatched list rows during hydration; [#98](https://github.com/iam-mrkeyboard/pulse-js/pull/98) preloads static imports for a hydration entry; [#100](https://github.com/iam-mrkeyboard/pulse-js/pull/100) preserves JSON-LD and other raw text in templates. They merged at 21:35:02, 21:35:07 and 21:35:12 IST respectively. The [ledger](../data/oss-scoreboard.json) records the canonical commit and timestamp for each. This verifies merge status, not a release or an upstream test rerun.
+
+The ledger records **231 public external merges**, **19** short of 250. The **144 target-group merges** are unchanged: Pulse.js is individually owned and outside the target groups.

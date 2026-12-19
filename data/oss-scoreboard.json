@@ -3,8 +3,8 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 228,
-  "total": 228,
+  "external_merged_total": 231,
+  "total": 231,
   "company_total": 144,
   "goal": 200,
   "organizations": [
@@ -5135,6 +5135,42 @@
       "id": 5868692670,
       "merge_commit": "a6c1843718853bf76b32e0456b8d98fb2460a9f6",
       "company": "Microsoft"
+    },
+    {
+      "repo": "iam-mrkeyboard/pulse-js",
+      "owner": "iam-mrkeyboard",
+      "number": 97,
+      "url": "https://github.com/iam-mrkeyboard/pulse-js/pull/97",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-19T16:05:02Z",
+      "title": "fix: reconcile mismatched List rows during hydration",
+      "id": 7119716061,
+      "merge_commit": "5113f2098a97a8062d00108ca8443f748b62a45e"
+    },
+    {
+      "repo": "iam-mrkeyboard/pulse-js",
+      "owner": "iam-mrkeyboard",
+      "number": 98,
+      "url": "https://github.com/iam-mrkeyboard/pulse-js/pull/98",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-19T16:05:07Z",
+      "title": "feat(build): preload static imports for each hydration entry",
+      "id": 7119937252,
+      "merge_commit": "6558c5c33dc8fb201bca5e2828c75754cdc31def"
+    },
+    {
+      "repo": "iam-mrkeyboard/pulse-js",
+      "owner": "iam-mrkeyboard",
+      "number": 100,
+      "url": "https://github.com/iam-mrkeyboard/pulse-js/pull/100",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-19T16:05:12Z",
+      "title": "fix(compiler): preserve JSON-LD and other raw text in templates",
+      "id": 7120741007,
+      "merge_commit": "bc614e35130060524b44d76e0dd6ee81fbbb9404"
     }
   ],
   "organization_owned_merged_total": 192,
@@ -5265,6 +5301,12 @@
       "type": "Organization",
       "repository": "google-gemini/cookbook",
       "count": 1
+    },
+    {
+      "owner": "iam-mrkeyboard",
+      "type": "User",
+      "repository": "iam-mrkeyboard/pulse-js",
+      "count": 3
     },
     {
       "owner": "IBM",
