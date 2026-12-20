@@ -3,8 +3,8 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 233,
-  "total": 233,
+  "external_merged_total": 234,
+  "total": 234,
   "company_total": 144,
   "goal": 200,
   "organizations": [
@@ -5195,9 +5195,21 @@
       "title": "fix: derive attention head widths separately for encoder and decoder estimates",
       "id": 7119677936,
       "merge_commit": "b1db130231c569350f481b87030721188ae6b43a"
+    },
+    {
+      "repo": "brekkylab/backlot",
+      "owner": "brekkylab",
+      "number": 2033,
+      "url": "https://github.com/brekkylab/backlot/pull/2033",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-20T11:49:30Z",
+      "title": "slack: conversations.history returns client message keys in the order Slack sends them",
+      "id": 7124229386,
+      "merge_commit": "f94bd88a03a63cfc96d613c92670b1aa3cdadc85"
     }
   ],
-  "organization_owned_merged_total": 192,
+  "organization_owned_merged_total": 193,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -5234,7 +5246,7 @@
       "owner": "brekkylab",
       "type": "Organization",
       "repository": "brekkylab/backlot",
-      "count": 24
+      "count": 25
     },
     {
       "owner": "CapSoftware",
