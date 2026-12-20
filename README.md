@@ -174,7 +174,7 @@ At the smallest budget, the **762M** model had lower loss than the **1.2B** mode
 ## Open-source contributions
 
 <!-- merges:start -->
-PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 19 December 2026 (IST).
+PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 20 December 2026 (IST).
 
 | Progress | Achieved | Goal |
 | :--- | ---: | ---: |

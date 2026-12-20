@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-19",
+  "checked_on": "2026-12-20",
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 231,
-  "total": 231,
+  "external_merged_total": 233,
+  "total": 233,
   "company_total": 144,
   "goal": 200,
   "organizations": [
@@ -5171,6 +5171,30 @@
       "title": "fix(compiler): preserve JSON-LD and other raw text in templates",
       "id": 7120741007,
       "merge_commit": "bc614e35130060524b44d76e0dd6ee81fbbb9404"
+    },
+    {
+      "repo": "kaushikharsh99/skemora",
+      "owner": "kaushikharsh99",
+      "number": 143,
+      "url": "https://github.com/kaushikharsh99/skemora/pull/143",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-20T05:13:01Z",
+      "title": "fix: count scheduled Mllama cross-attention blocks once",
+      "id": 7120001847,
+      "merge_commit": "faa023f9bf06019d35ca9ead634e2170b2b78645"
+    },
+    {
+      "repo": "kaushikharsh99/skemora",
+      "owner": "kaushikharsh99",
+      "number": 141,
+      "url": "https://github.com/kaushikharsh99/skemora/pull/141",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-20T05:14:10Z",
+      "title": "fix: derive attention head widths separately for encoder and decoder estimates",
+      "id": 7119677936,
+      "merge_commit": "b1db130231c569350f481b87030721188ae6b43a"
     }
   ],
   "organization_owned_merged_total": 192,
@@ -5318,6 +5342,12 @@
       "owner": "intel",
       "type": "Organization",
       "repository": "intel/dokimi",
+      "count": 2
+    },
+    {
+      "owner": "kaushikharsh99",
+      "type": "User",
+      "repository": "kaushikharsh99/skemora",
       "count": 2
     },
     {

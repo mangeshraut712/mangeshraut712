@@ -550,3 +550,9 @@ The [Incident Desk demo](https://mangeshraut712.github.io/agent-console/) is a r
 GitHub records three public upstream merges by `mangeshraut712`: [#97](https://github.com/iam-mrkeyboard/pulse-js/pull/97) reconciles mismatched list rows during hydration; [#98](https://github.com/iam-mrkeyboard/pulse-js/pull/98) preloads static imports for a hydration entry; [#100](https://github.com/iam-mrkeyboard/pulse-js/pull/100) preserves JSON-LD and other raw text in templates. They merged at 21:35:02, 21:35:07 and 21:35:12 IST respectively. The [ledger](../data/oss-scoreboard.json) records the canonical commit and timestamp for each. This verifies merge status, not a release or an upstream test rerun.
 
 The ledger records **231 public external merges**, **19** short of 250. The **144 target-group merges** are unchanged: Pulse.js is individually owned and outside the target groups.
+
+## December 20, 2026 (IST): Skemora #141 and #143
+
+GitHub records two public upstream merges by `mangeshraut712`: [#143](https://github.com/kaushikharsh99/skemora/pull/143) counts scheduled Mllama cross-attention blocks once, and [#141](https://github.com/kaushikharsh99/skemora/pull/141) derives attention head widths separately for encoder and decoder estimates. They merged at 10:43:01 and 10:44:10 IST, respectively. The [ledger](../data/oss-scoreboard.json) records each canonical merge commit and timestamp. This verifies merge status, not a release or a fresh test run.
+
+The ledger records **233 public external merges**, **17** short of 250. The **144 target-group merges** are unchanged: Skemora is individually owned and outside the target groups.
