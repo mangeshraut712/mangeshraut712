@@ -3,8 +3,8 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 234,
-  "total": 234,
+  "external_merged_total": 237,
+  "total": 237,
   "company_total": 144,
   "goal": 200,
   "organizations": [
@@ -5207,6 +5207,42 @@
       "title": "slack: conversations.history returns client message keys in the order Slack sends them",
       "id": 7124229386,
       "merge_commit": "f94bd88a03a63cfc96d613c92670b1aa3cdadc85"
+    },
+    {
+      "repo": "kaushikharsh99/skemora",
+      "owner": "kaushikharsh99",
+      "number": 154,
+      "url": "https://github.com/kaushikharsh99/skemora/pull/154",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-20T13:35:44Z",
+      "title": "fix(evidence): keep lazy shard reads on the loaded revision",
+      "id": 7135786873,
+      "merge_commit": "c841a2b9ae2a7f27d597f5a1a9ca9eb0cd4e062e"
+    },
+    {
+      "repo": "kaushikharsh99/skemora",
+      "owner": "kaushikharsh99",
+      "number": 153,
+      "url": "https://github.com/kaushikharsh99/skemora/pull/153",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-20T13:35:48Z",
+      "title": "fix(vision): preserve both dimensions of rectangular patches",
+      "id": 7135727893,
+      "merge_commit": "820c12cdfdb82a8517a108b5fdc74fe206588b27"
+    },
+    {
+      "repo": "kaushikharsh99/skemora",
+      "owner": "kaushikharsh99",
+      "number": 152,
+      "url": "https://github.com/kaushikharsh99/skemora/pull/152",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-20T13:35:55Z",
+      "title": "fix(evidence): require shapes for every indexed weight before verification",
+      "id": 7135363189,
+      "merge_commit": "ac237df462f69fd8e1c26bdf819384fb6d01ca63"
     }
   ],
   "organization_owned_merged_total": 193,
@@ -5360,7 +5396,7 @@
       "owner": "kaushikharsh99",
       "type": "User",
       "repository": "kaushikharsh99/skemora",
-      "count": 2
+      "count": 5
     },
     {
       "owner": "Lightning-AI",

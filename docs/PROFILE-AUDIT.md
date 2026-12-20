@@ -562,3 +562,9 @@ The ledger records **233 public external merges**, **17** short of 250. The **14
 [Backlot #2033](https://github.com/brekkylab/backlot/pull/2033) preserves Slack's message key order in `conversations.history`. GitHub records `mangeshraut712` as the author and an upstream merge at 17:19:30 IST in commit `f94bd88a03a63cfc96d613c92670b1aa3cdadc85`. This verifies the merge, not a release or a fresh API test.
 
 The [ledger](../data/oss-scoreboard.json) records **234 public external merges**, **16** short of 250 (93.6%). The **144 target-group merges** are unchanged: Backlot is organization-owned and outside the target groups.
+
+## December 20, 2026 (IST): Skemora #152–#154
+
+GitHub records three public Skemora merges by `mangeshraut712`: [#154](https://github.com/kaushikharsh99/skemora/pull/154) keeps lazy shard reads on the loaded revision; [#153](https://github.com/kaushikharsh99/skemora/pull/153) preserves both dimensions of rectangular patches; [#152](https://github.com/kaushikharsh99/skemora/pull/152) requires shape metadata for each indexed weight before verification. They merged at 19:05:44, 19:05:48 and 19:05:55 IST respectively. The [ledger](../data/oss-scoreboard.json) records the canonical commit and timestamp for each. This verifies merge status, not a release or a fresh test run.
+
+The ledger now records **237 public external merges**, **13** short of 250 (94.8%). The **144 target-group merges** are unchanged: Skemora is individually owned and outside the target groups.
