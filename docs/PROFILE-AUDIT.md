@@ -574,3 +574,9 @@ The ledger now records **237 public external merges**, **13** short of 250 (94.8
 [NVIDIA CUDA-Q Pulse #1029](https://github.com/NVIDIA/cudaq-pulse/pull/1029) reports invalid system-file qudit indices at the fields where they occur. GitHub records `mangeshraut712` as the author and the upstream merge at 03:12:26 IST in commit `ca1fb2f81550f01c8fe614909708cfd1659fbc8e`. This verifies the merge, not a release or a fresh upstream test run.
 
 The [ledger](../data/oss-scoreboard.json) records **238 public external merges**, **12** short of 250 (95.2%), and **145 target-group merges** toward 200. NVIDIA accounts for **7** of the target-group merges.
+
+## December 21, 2026 (IST): Microsoft Power Query #444
+
+[Microsoft Power Query #444](https://github.com/microsoft/powerquery-language-services/pull/444) allows a zero after the leading decimal point in M numeric literals. GitHub records `mangeshraut712` as the author and the upstream merge at 20:54:59 IST in commit `de4f0183e78ae043111283f144d16a0d5de8c207`. This verifies the merge, not a release or a fresh upstream test run.
+
+The [ledger](../data/oss-scoreboard.json) records **239 public external merges**, **11** short of 250 (95.6%), and **146 target-group merges**, **54** short of 200 (73%). Microsoft accounts for **17** target-group merges. [Microsoft FreeHand #849](https://github.com/microsoft/FreeHand/pull/849) closed unmerged after [#851](https://github.com/microsoft/FreeHand/pull/851) superseded it and did not add an authored merge.
