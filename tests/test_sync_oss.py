@@ -79,7 +79,9 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(data["target_open_prs"], [target_open])
         self.assertIn("01 January 2099", updated)
         self.assertIn(f"[{old[1] + 2:,} verified upstream merges](data/oss-scoreboard.json)", updated)
-        self.assertIn(f"**{old[0] + 1:,}** of those merges", updated)
+        target_row = f"| Target organizations · merged PRs | {old[0] + 1:,} | {data['goal']:,} |"
+        self.assertEqual(updated.count(target_row), 1)
+        self.assertNotIn(f"**{old[0] + 1:,}** of those merges", updated)
         self.assertNotIn("new-org/example", updated)
         self.assertNotIn("| 2099-01 | 1 |", updated)
         self.assertIn("https://github.com/google-gemini/example/pull/2", updated)
@@ -154,6 +156,7 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(depth("<!-- merges:start -->"), 1)
         self.assertEqual(depth("<!-- targets:start -->"), 1)
         self.assertEqual(depth("<!-- watchlist:start -->"), 2)
+        self.assertEqual(section.count("First-merge watchlist"), 1)
         self.assertEqual(depth("<!-- watchlist:end -->"), 2)
         self.assertEqual(section.count("<details>"), section.count("</details>"))
 

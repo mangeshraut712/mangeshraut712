@@ -175,13 +175,12 @@ def watchlist(data):
     opened = defaultdict(list)
     for url in data["first_merge_open_prs"]:
         opened[urlparse(url).path.split("/")[1].lower()].append(url)
-    lines = ["#### First-merge watchlist", "",
-             f"**{len(data['first_merge_open_prs'])} open PRs** across groups awaiting their first merge. "
+    lines = [f"**{len(data['first_merge_open_prs'])} open PRs** across groups awaiting their first merge. "
              "Select a count to see the live list.", "",
              "| Target group | Open PRs and examples |",
              "| :--- | :--- |"]
     if not pending:
-        return "#### First-merge watchlist\n\nEvery target group has a verified merge."
+        return "Every target group has a verified merge."
 
     def count(groups):
         return sum(len(opened[g["owner"].lower()]) for g in groups)
@@ -253,7 +252,7 @@ def render(text, data, today):
     summary = (
         f"As of {today:%d %B %Y} (IST), the public ledger records "
         f"[{data['total']:,} verified upstream merges](data/oss-scoreboard.json). "
-        f"**{merged:,}** of those merges span **{len({r['company'] for r in rows})} of "
+        f"Target-org merges span **{len({r['company'] for r in rows})} of "
         f"{len({g['company'] for g in data['organizations']})} target groups**."
     )
     calendar = json.loads((ROOT / "data/github-public-calendar.json").read_text())

@@ -187,7 +187,7 @@ At the smallest budget, the **762M** model had lower loss than the **1.2B** mode
 <summary>Verified upstream merges, five fixes and the target organizations</summary>
 
 <!-- merges:start -->
-As of 21 December 2026 (IST), the public ledger records [239 verified upstream merges](data/oss-scoreboard.json). **146** of those merges span **22 of 26 target groups**.
+As of 21 December 2026 (IST), the public ledger records [239 verified upstream merges](data/oss-scoreboard.json). Target-org merges span **22 of 26 target groups**.
 
 | Progress | Achieved | Goal |
 | :--- | ---: | ---: |
@@ -200,9 +200,7 @@ The [GitHub contribution calendar](https://github.com/users/mangeshraut712/contr
 <details>
 <summary>How contributions are counted</summary>
 
-The target table counts distinct public PRs authored by me and merged into repositories owned by the GitHub owners in the [target-group ledger](data/oss-scoreboard.json). Owners are grouped under one organization label; for example, Google includes `google-deepmind` and LG includes `webosose`. Each PR counts once, using its ID, canonical URL, merge timestamp and merge commit.
-
-Self-owned repositories and PRs outside the configured target owners do not count toward this target goal. Open, approved and closed-unmerged PRs do not count as merges. The ledger also holds a broader upstream inventory with its own exclusions; that total is separate from the target table. These are authored merged PRs, not a separate audit of who clicked Merge. GitHub calendar contributions measure activity and are a different metric.
+The target table counts each public PR I authored and that merged upstream once, using its ID, canonical URL, merge timestamp, and commit. It excludes self-owned repos, repos outside the target groups, and PRs that never merged. Owners can share a group: Google includes `google-deepmind` and LG includes `webosose`. The wider upstream total uses its own scope.
 
 [Counting and reconciliation code](scripts/sync_oss.py) · [Scope and evidence checks](tests/test_oss_scoreboard.py)
 
@@ -239,8 +237,6 @@ Self-owned repositories and PRs outside the configured target owners do not coun
 <summary>First-merge watchlist</summary>
 
 <!-- watchlist:start -->
-#### First-merge watchlist
-
 **66 open PRs** across groups awaiting their first merge. Select a count to see the live list.
 
 | Target group | Open PRs and examples |
