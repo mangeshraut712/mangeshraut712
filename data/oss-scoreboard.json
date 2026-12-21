@@ -5609,7 +5609,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 192,
+  "public_open_total": 195,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5828,6 +5828,7 @@
     "https://github.com/microsoft/vscode-documentdb/pull/1207",
     "https://github.com/microsoft/vscode-documentdb/pull/1209",
     "https://github.com/microsoft/vscode-documentdb/pull/1210",
+    "https://github.com/microsoft/vscode-documentdb/pull/1211",
     "https://github.com/microsoft/winget-pkgs/pull/459052",
     "https://github.com/openai/openai-cookbook/pull/3229",
     "https://github.com/openai/openai-cookbook/pull/3246",
