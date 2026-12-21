@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3e4f4884360355e4b566897fbb35e9d17c6ec93f/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3e4f4884360355e4b566897fbb35e9d17c6ec93f/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3e4f4884360355e4b566897fbb35e9d17c6ec93f/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5adc92f93eb3b559990da7248520ea40de64a0b3/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5adc92f93eb3b559990da7248520ea40de64a0b3/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5adc92f93eb3b559990da7248520ea40de64a0b3/banner-dark.svg" />
   </picture>
 </p>
 
@@ -79,9 +79,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3e4f4884360355e4b566897fbb35e9d17c6ec93f/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3e4f4884360355e4b566897fbb35e9d17c6ec93f/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/3e4f4884360355e4b566897fbb35e9d17c6ec93f/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5adc92f93eb3b559990da7248520ea40de64a0b3/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5adc92f93eb3b559990da7248520ea40de64a0b3/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/5adc92f93eb3b559990da7248520ea40de64a0b3/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -174,14 +174,14 @@ At the smallest budget, the **762M** model had lower loss than the **1.2B** mode
 ## Open-source contributions
 
 <!-- merges:start -->
-PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 20 December 2026 (IST).
+PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 21 December 2026 (IST).
 
 | Progress | Achieved | Goal |
 | :--- | ---: | ---: |
-| Target organizations · merged PRs | 144 | 200 |
-| 2026 GitHub contributions | 10,880 | 13,000 |
+| Target organizations · merged PRs | 145 | 200 |
+| 2026 GitHub contributions | 10,928 | 13,000 |
 
-GitHub contributions are calendar activity, not merged PRs. [Contribution snapshot](data/github-snapshot.json) (2026-12-19 UTC) · [Merge evidence](data/oss-scoreboard.json).
+GitHub contributions are calendar activity, not merged PRs. [Contribution snapshot](data/github-snapshot.json) (2026-12-21 UTC) · [Merge evidence](data/oss-scoreboard.json).
 <!-- merges:end -->
 
 <details>
@@ -214,8 +214,7 @@ Self-owned repositories and PRs outside the configured target owners do not coun
 | 16 | [Microsoft](https://github.com/microsoft/vscode-cmake-tools/pull/5208) |
 | 12 | [AMD](https://github.com/amd/gaia/pull/9882) |
 | 8 | [Apple](https://github.com/apple/pkl-intellij/pull/294) |
-| 7 | [Adobe](https://github.com/adobe/react-spectrum/pull/10841) |
-| 6 | [NVIDIA](https://github.com/NVIDIA/cudaq-pulse/pull/1033) |
+| 7 | [Adobe](https://github.com/adobe/react-spectrum/pull/10841) · [NVIDIA](https://github.com/NVIDIA/cudaq-pulse/pull/1029) |
 | 5 | [Google](https://github.com/google/adk-go/pull/2972) · [IBM](https://github.com/carbon-design-system/carbon/pull/24312) · [Salesforce](https://github.com/salesforce/zana/pull/1029) |
 | 4 | [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/258) |
 | 3 | [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
