@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 238,
-  "total": 238,
-  "company_total": 145,
+  "external_merged_total": 239,
+  "total": 239,
+  "company_total": 146,
   "goal": 200,
   "organizations": [
     {
@@ -160,7 +160,7 @@
     {
       "owner": "microsoft",
       "company": "Microsoft",
-      "count": 16,
+      "count": 17,
       "prs": [
         "https://github.com/microsoft/SandDance/pull/870",
         "https://github.com/microsoft/jbpf/pull/136",
@@ -177,7 +177,8 @@
         "https://github.com/microsoft/physical-ai-toolchain/pull/2076",
         "https://github.com/microsoft/hve-core/pull/3280",
         "https://github.com/microsoft/winget-pkgs/pull/459049",
-        "https://github.com/microsoft/vscode-cmake-tools/pull/5208"
+        "https://github.com/microsoft/vscode-cmake-tools/pull/5208",
+        "https://github.com/microsoft/powerquery-language-services/pull/444"
       ]
     },
     {
@@ -2289,6 +2290,19 @@
       "id": 5860591981,
       "merge_commit": "ca1fb2f81550f01c8fe614909708cfd1659fbc8e",
       "company": "NVIDIA"
+    },
+    {
+      "repo": "microsoft/powerquery-language-services",
+      "owner": "microsoft",
+      "number": 444,
+      "url": "https://github.com/microsoft/powerquery-language-services/pull/444",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T15:24:59Z",
+      "title": "Accept zero after a leading decimal point in M numeric literals",
+      "id": 5921797872,
+      "merge_commit": "de4f0183e78ae043111283f144d16a0d5de8c207",
+      "company": "Microsoft"
     }
   ],
   "selected_case_studies": [
@@ -5270,9 +5284,22 @@
       "id": 5860591981,
       "merge_commit": "ca1fb2f81550f01c8fe614909708cfd1659fbc8e",
       "company": "NVIDIA"
+    },
+    {
+      "repo": "microsoft/powerquery-language-services",
+      "owner": "microsoft",
+      "number": 444,
+      "url": "https://github.com/microsoft/powerquery-language-services/pull/444",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T15:24:59Z",
+      "title": "Accept zero after a leading decimal point in M numeric literals",
+      "id": 5921797872,
+      "merge_commit": "de4f0183e78ae043111283f144d16a0d5de8c207",
+      "company": "Microsoft"
     }
   ],
-  "organization_owned_merged_total": 194,
+  "organization_owned_merged_total": 195,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -5465,7 +5492,7 @@
       "owner": "microsoft",
       "type": "Organization",
       "repository": "microsoft/SandDance",
-      "count": 16
+      "count": 17
     },
     {
       "owner": "MoonshotAI",
@@ -5609,7 +5636,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 195,
+  "public_open_total": 212,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5697,6 +5724,7 @@
     "https://github.com/Comcast/plax/pull/180",
     "https://github.com/IBM/ado/pull/1778",
     "https://github.com/IBM/ado/pull/1779",
+    "https://github.com/IBM/carbon-components-ember/pull/1606",
     "https://github.com/IBM/javacore-analyser/pull/707",
     "https://github.com/IBM/javacore-analyser/pull/708",
     "https://github.com/IBM/javacore-analyser/pull/710",
@@ -5756,6 +5784,9 @@
     "https://github.com/awslabs/stickler/pull/715",
     "https://github.com/awslabs/stickler/pull/716",
     "https://github.com/awslabs/visual-asset-management-system/pull/2890",
+    "https://github.com/awslabs/visual-asset-management-system/pull/2982",
+    "https://github.com/awslabs/visual-asset-management-system/pull/2983",
+    "https://github.com/awslabs/visual-asset-management-system/pull/2984",
     "https://github.com/cisco-open/app-simulator/pull/226",
     "https://github.com/cisco-open/app-simulator/pull/227",
     "https://github.com/cisco-open/martian-bank-demo/pull/64",
@@ -5795,7 +5826,6 @@
     "https://github.com/meta/astryx/pull/14167",
     "https://github.com/meta/lexical-ios/pull/85",
     "https://github.com/microsoft/FreeHand/pull/808",
-    "https://github.com/microsoft/FreeHand/pull/849",
     "https://github.com/microsoft/LakeBench/pull/147",
     "https://github.com/microsoft/LakeBench/pull/149",
     "https://github.com/microsoft/LakeBench/pull/150",
@@ -5816,7 +5846,6 @@
     "https://github.com/microsoft/physical-ai-toolchain/pull/2170",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2290",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2291",
-    "https://github.com/microsoft/powerquery-language-services/pull/444",
     "https://github.com/microsoft/powerquery-language-services/pull/445",
     "https://github.com/microsoft/pyright/pull/11924",
     "https://github.com/microsoft/pyright/pull/11935",
