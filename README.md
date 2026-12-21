@@ -57,6 +57,12 @@ Open any preview to try the app. Each source link goes to its GitHub repository.
 
 ## Engineering
 
+### Case studies
+
+- **Actions Nurse** · [Why did the CLI find the failing test and then crash?](docs/case-studies/actions-nurse.md) I replayed the same two lines with three different line endings. [PR #53](https://github.com/mangeshraut712/actions-nurse/pull/53) · [Follow-up fix](https://github.com/mangeshraut712/actions-nurse/commit/415dae46b2f77ca430bc68c2962109d46b0d2a32)
+- **Google ADK Go** · [How did a stream deadlock with a sibling tool?](docs/case-studies/google-adk-go.md) I turned a reviewer’s mutex example into a regression test. [PR #1980](https://github.com/google/adk-go/pull/1980)
+- **AWS Stickler** · [Why did two decimals match only inside a set?](docs/case-studies/aws-stickler.md) I tested where exact comparison should preserve text, type and nesting. [PR #716](https://github.com/awslabs/stickler/pull/716)
+
 ### What happens when a client retries a write?
 
 I built [ForgeAPI](https://mangeshraut712.github.io/forge-api-platform/) around a common failure. The server creates a task, but the connection drops before the client receives the response. A retry with the same key and payload should return the original task.
