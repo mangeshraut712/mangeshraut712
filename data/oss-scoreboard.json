@@ -5145,7 +5145,7 @@
       "merged": true,
       "merged_at": "2026-12-19T16:05:02Z",
       "title": "fix: reconcile mismatched List rows during hydration",
-      "id": 7119716061,
+      "id": 5921937655,
       "merge_commit": "5113f2098a97a8062d00108ca8443f748b62a45e"
     },
     {
@@ -5157,7 +5157,7 @@
       "merged": true,
       "merged_at": "2026-12-19T16:05:07Z",
       "title": "feat(build): preload static imports for each hydration entry",
-      "id": 7119937252,
+      "id": 5922117657,
       "merge_commit": "6558c5c33dc8fb201bca5e2828c75754cdc31def"
     },
     {
@@ -5169,7 +5169,7 @@
       "merged": true,
       "merged_at": "2026-12-19T16:05:12Z",
       "title": "fix(compiler): preserve JSON-LD and other raw text in templates",
-      "id": 7120741007,
+      "id": 5922768753,
       "merge_commit": "bc614e35130060524b44d76e0dd6ee81fbbb9404"
     },
     {
@@ -5181,7 +5181,7 @@
       "merged": true,
       "merged_at": "2026-12-20T05:13:01Z",
       "title": "fix: count scheduled Mllama cross-attention blocks once",
-      "id": 7120001847,
+      "id": 5922169860,
       "merge_commit": "faa023f9bf06019d35ca9ead634e2170b2b78645"
     },
     {
@@ -5193,7 +5193,7 @@
       "merged": true,
       "merged_at": "2026-12-20T05:14:10Z",
       "title": "fix: derive attention head widths separately for encoder and decoder estimates",
-      "id": 7119677936,
+      "id": 5921906696,
       "merge_commit": "b1db130231c569350f481b87030721188ae6b43a"
     },
     {
@@ -5205,7 +5205,7 @@
       "merged": true,
       "merged_at": "2026-12-20T11:49:30Z",
       "title": "slack: conversations.history returns client message keys in the order Slack sends them",
-      "id": 7124229386,
+      "id": 5925623045,
       "merge_commit": "f94bd88a03a63cfc96d613c92670b1aa3cdadc85"
     },
     {
@@ -5217,7 +5217,7 @@
       "merged": true,
       "merged_at": "2026-12-20T13:35:44Z",
       "title": "fix(evidence): keep lazy shard reads on the loaded revision",
-      "id": 7135786873,
+      "id": 5935036320,
       "merge_commit": "c841a2b9ae2a7f27d597f5a1a9ca9eb0cd4e062e"
     },
     {
@@ -5229,7 +5229,7 @@
       "merged": true,
       "merged_at": "2026-12-20T13:35:48Z",
       "title": "fix(vision): preserve both dimensions of rectangular patches",
-      "id": 7135727893,
+      "id": 5934988593,
       "merge_commit": "820c12cdfdb82a8517a108b5fdc74fe206588b27"
     },
     {
@@ -5241,7 +5241,7 @@
       "merged": true,
       "merged_at": "2026-12-20T13:35:55Z",
       "title": "fix(evidence): require shapes for every indexed weight before verification",
-      "id": 7135363189,
+      "id": 5934693512,
       "merge_commit": "ac237df462f69fd8e1c26bdf819384fb6d01ca63"
     }
   ],
