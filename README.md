@@ -7,9 +7,9 @@ I’m **Mangesh Raut**. I turn hard-to-reproduce failures into tests you can rer
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9dcf4e7a4cbdfe5ee7df6676ce0f160ee8bcb89d/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9dcf4e7a4cbdfe5ee7df6676ce0f160ee8bcb89d/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9dcf4e7a4cbdfe5ee7df6676ce0f160ee8bcb89d/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/35e87a7865c9e13f0cfc1224bdb64e209cdf69e1/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/35e87a7865c9e13f0cfc1224bdb64e209cdf69e1/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/35e87a7865c9e13f0cfc1224bdb64e209cdf69e1/banner-dark.svg" />
   </picture>
 </p>
 
@@ -109,9 +109,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9dcf4e7a4cbdfe5ee7df6676ce0f160ee8bcb89d/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9dcf4e7a4cbdfe5ee7df6676ce0f160ee8bcb89d/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9dcf4e7a4cbdfe5ee7df6676ce0f160ee8bcb89d/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/35e87a7865c9e13f0cfc1224bdb64e209cdf69e1/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/35e87a7865c9e13f0cfc1224bdb64e209cdf69e1/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/35e87a7865c9e13f0cfc1224bdb64e209cdf69e1/sequence-dark.svg" />
   </picture>
 </p>
 
