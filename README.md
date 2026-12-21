@@ -1,10 +1,3 @@
-# I build developer tools for reliable CI and AI infrastructure
-
-I’m **Mangesh Raut**. I turn hard-to-reproduce failures into tests you can rerun.
-
-<details>
-<summary>Contact, portfolio and profile artwork</summary>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/35e87a7865c9e13f0cfc1224bdb64e209cdf69e1/banner-dark.svg" />
@@ -12,6 +5,10 @@ I’m **Mangesh Raut**. I turn hard-to-reproduce failures into tests you can rer
     <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/35e87a7865c9e13f0cfc1224bdb64e209cdf69e1/banner-dark.svg" />
   </picture>
 </p>
+
+# I build developer tools for reliable CI and AI infrastructure
+
+I’m **Mangesh Raut**. I turn hard-to-reproduce failures into tests you can rerun.
 
 <p align="center">
   <a href="https://mangeshraut712.github.io/"><img src="https://img.shields.io/badge/Portfolio-0071E3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
@@ -28,8 +25,6 @@ I’m **Mangesh Raut**. I turn hard-to-reproduce failures into tests you can rer
   <a href="https://www.paypal.com/ncp/payment/LXNHJ5SUGNP82"><img src="https://img.shields.io/badge/PayPal-0071E3?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal" /></a>
   <a href="https://www.buymeacoffee.com/mangeshraut"><img src="https://img.shields.io/badge/Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
 </p>
-
-</details>
 
 ## Featured projects
 
