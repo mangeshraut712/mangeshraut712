@@ -1,3 +1,10 @@
+# I build developer tools for reliable CI and AI infrastructure
+
+I’m **Mangesh Raut**. I turn hard-to-reproduce failures into tests you can rerun.
+
+<details>
+<summary>Contact, portfolio and profile artwork</summary>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9dcf4e7a4cbdfe5ee7df6676ce0f160ee8bcb89d/banner-dark.svg" />
@@ -5,8 +12,6 @@
     <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/9dcf4e7a4cbdfe5ee7df6676ce0f160ee8bcb89d/banner-dark.svg" />
   </picture>
 </p>
-
-I’m **Mangesh Raut**. I build tools for developers and study how AI systems fail. I like bug reports that come with a trace, a sample input or a recording I can turn into a regression test.
 
 <p align="center">
   <a href="https://mangeshraut712.github.io/"><img src="https://img.shields.io/badge/Portfolio-0071E3?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
@@ -24,6 +29,22 @@ I’m **Mangesh Raut**. I build tools for developers and study how AI systems fa
   <a href="https://www.buymeacoffee.com/mangeshraut"><img src="https://img.shields.io/badge/Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
 </p>
 
+</details>
+
+## Featured projects
+
+**Actions Nurse** · CI logs can bury errors. I built a CLI that finds the same pytest failure on line 2 across three line endings. [Replay it offline](docs/case-studies/actions-nurse.md).
+
+**Codex Insights** · To avoid double counting, I split usage by agent in this continuation of cosformula’s Codex Session Insights. A [synthetic test](https://github.com/mangeshraut712/codex-insights/blob/8c51dae67799f1d575c9b459f920113b873f8d21/test/usage.test.js#L153-L168) shows 100 tokens for the main agent and 300 for workers.
+
+**ML Field Notes** · A top-five score can hide a worse first result. I built an [offline ranking test for 40 questions](https://github.com/mangeshraut712/ai-ml-portfolio/blob/da414636225c27d8918be68679dada218185c4ed/labs/llm-eval/README.md#compare-retrieval-at-equal-cutoffs). On the bias–variance question, reranking pushed the relevant FAQ from first to second.
+
+### Merged upstream · Google ADK Go
+
+OpenAI requests dropped code and output from Gemini history. In [PR #1956](https://github.com/google/adk-go/pull/1956), I preserved both as text. The [regression test](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/completions/request_test.go#L160-L225) checked the serialized Chat Completions JSON for one `assistant` message with exactly two fenced blocks, `print(1)` followed by `1`.
+
+[Try my Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) · [Read the case studies](#case-studies)
+
 <p align="center">
   <a href="#featured-projects">Projects</a> ·
   <a href="#engineering">Engineering</a> ·
@@ -33,7 +54,8 @@ I’m **Mangesh Raut**. I build tools for developers and study how AI systems fa
   <a href="#writing">Writing</a>
 </p>
 
-## Featured projects
+<details>
+<summary>More browser demos and developer tools</summary>
 
 Open any preview to try the app. Each source link goes to its GitHub repository.
 
@@ -51,9 +73,11 @@ Open any preview to try the app. Each source link goes to its GitHub repository.
 
 | Task | Tool |
 | :--- | :--- |
-| Turn a reviewer’s comment into a regression test and a patch. | [Merge Guide walkthrough](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) · [Install](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/a28cd0bdccbd0f45b06f81f6a9ab2505905d989e/docs/installer.md) |
+| Turn a reviewer’s comment into a regression test and a patch. | [Install Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/a28cd0bdccbd0f45b06f81f6a9ab2505905d989e/docs/installer.md) |
 | Find recurring patterns in local Codex sessions and choose what to share. | [Install Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) |
 | Trace a failed CI job back to the annotation that explains it. | [Replay a failure with Actions Nurse](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) |
+
+</details>
 
 ## Engineering
 
@@ -179,15 +203,18 @@ At the smallest budget, the **762M** model had lower loss than the **1.2B** mode
 
 ## Open-source contributions
 
+<details>
+<summary>Verified upstream merges, five fixes and the target organizations</summary>
+
 <!-- merges:start -->
-PRs have landed in **22 of 26 target groups**. Each organization links to its latest merge as of 21 December 2026 (IST).
+As of 21 December 2026 (IST), the public ledger records [239 verified upstream merges](data/oss-scoreboard.json). **146** of those merges span **22 of 26 target groups**.
 
 | Progress | Achieved | Goal |
 | :--- | ---: | ---: |
 | Target organizations · merged PRs | 146 | 200 |
 | 2026 GitHub contributions | 11,138 | 13,000 |
 
-GitHub contributions are calendar activity, not merged PRs. [GitHub contribution calendar](https://github.com/users/mangeshraut712/contributions?from=2026-01-01&to=2026-12-31) (2026-12-21 UTC) · [Merge evidence](data/oss-scoreboard.json).
+The [GitHub contribution calendar](https://github.com/users/mangeshraut712/contributions?from=2026-01-01&to=2026-12-31) counts activity across GitHub (2026-12-21 UTC). Each group in the target table links to its latest merge.
 <!-- merges:end -->
 
 <details>
@@ -228,6 +255,9 @@ Self-owned repositories and PRs outside the configured target owners do not coun
 | 1 | [GitHub](https://github.com/github/gitignore/pull/4942) · [Meta](https://github.com/meta/lexical/pull/9707) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
 <!-- targets:end -->
 
+<details>
+<summary>First-merge watchlist</summary>
+
 <!-- watchlist:start -->
 #### First-merge watchlist
 
@@ -240,6 +270,10 @@ Self-owned repositories and PRs outside the configured target owners do not coun
 | **Anthropic** | [13 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Aanthropics&type=pullrequests)<br>[claude-agent-sdk-python #1536](https://github.com/anthropics/claude-agent-sdk-python/pull/1536) |
 | **JPMorgan Chase** | [11 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests)<br>[jupyter-fs #409](https://github.com/jpmorganchase/jupyter-fs/pull/409) |
 <!-- watchlist:end -->
+
+</details>
+
+</details>
 
 ## Writing
 

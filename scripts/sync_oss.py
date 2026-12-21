@@ -249,19 +249,21 @@ def merge_chart(rows, today, dark):
 
 def render(text, data, today):
     rows = data["merge_evidence"]
-    summary = (f"PRs have landed in **{len({r['company'] for r in rows})} of "
-               f"{len({g['company'] for g in data['organizations']})} target groups**. "
-               f"Each organization links to its latest merge as of {today:%d %B %Y} (IST).")
-    calendar = json.loads((ROOT / "data/github-public-calendar.json").read_text())
     merged, goal = data["company_total"], data["goal"]
+    summary = (
+        f"As of {today:%d %B %Y} (IST), the public ledger records "
+        f"[{data['total']:,} verified upstream merges](data/oss-scoreboard.json). "
+        f"**{merged:,}** of those merges span **{len({r['company'] for r in rows})} of "
+        f"{len({g['company'] for g in data['organizations']})} target groups**."
+    )
+    calendar = json.loads((ROOT / "data/github-public-calendar.json").read_text())
     summary += (
         "\n\n| Progress | Achieved | Goal |\n"
         "| :--- | ---: | ---: |\n"
         f"| Target organizations · merged PRs | {merged:,} | {goal:,} |\n"
         f"| {calendar['year']} GitHub contributions | {calendar['contributions']:,} | 13,000 |\n\n"
-        f"GitHub contributions are calendar activity, not merged PRs. "
-        f"[GitHub contribution calendar]({calendar['source']}) ({calendar['checked_at'][:10]} UTC) · "
-        "[Merge evidence](data/oss-scoreboard.json)."
+        f"The [GitHub contribution calendar]({calendar['source']}) counts activity across GitHub "
+        f"({calendar['checked_at'][:10]} UTC). Each group in the target table links to its latest merge."
     )
     text = replace_block(text, "merges", summary)
     text = replace_block(text, "targets", target_table(data))

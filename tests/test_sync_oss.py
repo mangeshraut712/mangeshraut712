@@ -78,6 +78,8 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(data["public_open_total"], 2)
         self.assertEqual(data["target_open_prs"], [target_open])
         self.assertIn("01 January 2099", updated)
+        self.assertIn(f"[{old[1] + 2:,} verified upstream merges](data/oss-scoreboard.json)", updated)
+        self.assertIn(f"**{old[0] + 1:,}** of those merges", updated)
         self.assertNotIn("new-org/example", updated)
         self.assertNotIn("| 2099-01 | 1 |", updated)
         self.assertIn("https://github.com/google-gemini/example/pull/2", updated)
@@ -139,6 +141,21 @@ class SyncTests(unittest.TestCase):
         )
         self.assertIn(f"[GitHub contribution calendar]({public['source']})", updated)
         self.assertIn(f"({public['checked_at'][:10]} UTC)", updated)
+
+    def test_refresh_keeps_the_watchlist_inside_collapsed_contributions(self):
+        text = render((ROOT / "README.md").read_text(), self.data,
+                      date.fromisoformat(self.data["checked_on"]))
+        section = text.split("## Open-source contributions", 1)[1].split("\n## ", 1)[0]
+
+        def depth(marker):
+            before, _ = section.split(marker)
+            return before.count("<details>") - before.count("</details>")
+
+        self.assertEqual(depth("<!-- merges:start -->"), 1)
+        self.assertEqual(depth("<!-- targets:start -->"), 1)
+        self.assertEqual(depth("<!-- watchlist:start -->"), 2)
+        self.assertEqual(depth("<!-- watchlist:end -->"), 2)
+        self.assertEqual(section.count("<details>"), section.count("</details>"))
 
     def test_generated_tables_match_evidence_and_survive_refresh(self):
         data = self.data
