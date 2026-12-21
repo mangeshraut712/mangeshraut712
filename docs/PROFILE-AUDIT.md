@@ -568,3 +568,9 @@ The [ledger](../data/oss-scoreboard.json) records **234 public external merges**
 GitHub records three public Skemora merges by `mangeshraut712`: [#154](https://github.com/kaushikharsh99/skemora/pull/154) keeps lazy shard reads on the loaded revision; [#153](https://github.com/kaushikharsh99/skemora/pull/153) preserves both dimensions of rectangular patches; [#152](https://github.com/kaushikharsh99/skemora/pull/152) requires shape metadata for each indexed weight before verification. They merged at 19:05:44, 19:05:48 and 19:05:55 IST respectively. The [ledger](../data/oss-scoreboard.json) records the canonical commit and timestamp for each. This verifies merge status, not a release or a fresh test run.
 
 The ledger now records **237 public external merges**, **13** short of 250 (94.8%). The **144 target-group merges** are unchanged: Skemora is individually owned and outside the target groups.
+
+## December 21, 2026 (IST): NVIDIA CUDA-Q Pulse #1029
+
+[NVIDIA CUDA-Q Pulse #1029](https://github.com/NVIDIA/cudaq-pulse/pull/1029) reports invalid system-file qudit indices at the fields where they occur. GitHub records `mangeshraut712` as the author and the upstream merge at 03:12:26 IST in commit `ca1fb2f81550f01c8fe614909708cfd1659fbc8e`. This verifies the merge, not a release or a fresh upstream test run.
+
+The [ledger](../data/oss-scoreboard.json) records **238 public external merges**, **12** short of 250 (95.2%), and **145 target-group merges** toward 200. NVIDIA accounts for **7** of the target-group merges.
