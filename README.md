@@ -26,22 +26,7 @@ I’m **Mangesh Raut**. I turn hard-to-reproduce failures into tests you can rer
   <a href="https://www.buymeacoffee.com/mangeshraut"><img src="https://img.shields.io/badge/Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>
 </p>
 
-## Featured projects
-
-**Actions Nurse** · CI logs can bury errors. I built a CLI that finds the same pytest failure on line 2 across three line endings. [Replay it offline](docs/case-studies/actions-nurse.md).
-
-**Codex Insights** · To avoid double counting, I split usage by agent in this continuation of cosformula’s Codex Session Insights. A [synthetic test](https://github.com/mangeshraut712/codex-insights/blob/8c51dae67799f1d575c9b459f920113b873f8d21/test/usage.test.js#L153-L168) shows 100 tokens for the main agent and 300 for workers.
-
-**ML Field Notes** · A top-five score can hide a worse first result. I built an [offline ranking test for 40 questions](https://github.com/mangeshraut712/ai-ml-portfolio/blob/da414636225c27d8918be68679dada218185c4ed/labs/llm-eval/README.md#compare-retrieval-at-equal-cutoffs). On the bias–variance question, reranking pushed the relevant FAQ from first to second.
-
-### Merged upstream · Google ADK Go
-
-OpenAI requests dropped code and output from Gemini history. In [PR #1956](https://github.com/google/adk-go/pull/1956), I preserved both as text. The [regression test](https://github.com/google/adk-go/blob/ded357e351dee44c023398a49d314aa326a59c94/model/openaimodel/internal/completions/request_test.go#L160-L225) checked the serialized Chat Completions JSON for one `assistant` message with exactly two fenced blocks, `print(1)` followed by `1`.
-
-[Try my Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/main/docs/walkthrough.md) · [Read the case studies](#case-studies)
-
 <p align="center">
-  <a href="#featured-projects">Projects</a> ·
   <a href="#engineering">Engineering</a> ·
   <a href="#benchmarks">Benchmarks</a> ·
   <a href="#research-and-learning">Research</a> ·

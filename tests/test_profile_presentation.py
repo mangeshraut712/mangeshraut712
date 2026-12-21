@@ -92,7 +92,7 @@ class PresentationTests(unittest.TestCase):
 
     def test_profile_layout_and_target_aliases(self):
         text = (ROOT / "README.md").read_text()
-        self.assertLess(text.index("banner-light.svg"), text.index("## Featured projects"))
+        self.assertLess(text.index("banner-light.svg"), text.index("## Engineering"))
         headings = re.findall(r"^## (.+)$", text, re.M)
         self.assertEqual(len(headings), len(set(headings)))
         for theme in ("dark", "light"):
