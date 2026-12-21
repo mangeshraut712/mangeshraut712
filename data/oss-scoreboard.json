@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-21",
+  "checked_on": "2026-12-22",
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 239,
-  "total": 239,
-  "company_total": 146,
+  "external_merged_total": 244,
+  "total": 244,
+  "company_total": 149,
   "goal": 200,
   "organizations": [
     {
@@ -59,7 +59,7 @@
     {
       "owner": "awslabs",
       "company": "Amazon/AWS",
-      "count": 57,
+      "count": 60,
       "prs": [
         "https://github.com/awslabs/visual-asset-management-system/pull/2175",
         "https://github.com/awslabs/visual-asset-management-system/pull/2172",
@@ -117,7 +117,10 @@
         "https://github.com/awslabs/visual-asset-management-system/pull/2296",
         "https://github.com/awslabs/stickler/pull/557",
         "https://github.com/awslabs/visual-asset-management-system/pull/2441",
-        "https://github.com/awslabs/visual-asset-management-system/pull/2431"
+        "https://github.com/awslabs/visual-asset-management-system/pull/2431",
+        "https://github.com/awslabs/stickler/pull/558",
+        "https://github.com/awslabs/stickler/pull/694",
+        "https://github.com/awslabs/stickler/pull/711"
       ]
     },
     {
@@ -2303,6 +2306,45 @@
       "id": 5921797872,
       "merge_commit": "de4f0183e78ae043111283f144d16a0d5de8c207",
       "company": "Microsoft"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 558,
+      "url": "https://github.com/awslabs/stickler/pull/558",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T21:45:37Z",
+      "title": "test: harden README defaults and example checks",
+      "id": 5236480406,
+      "merge_commit": "9c78196c0e027ce3103281c4ed31b6e2fa8423a9",
+      "company": "Amazon/AWS"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 694,
+      "url": "https://github.com/awslabs/stickler/pull/694",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T21:49:23Z",
+      "title": "fix(tests): skip the deep JSON nesting tests by capability, not Python version",
+      "id": 5580150963,
+      "merge_commit": "3b07c89699835034ac0ba451c0665381eddcbcd7",
+      "company": "Amazon/AWS"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 711,
+      "url": "https://github.com/awslabs/stickler/pull/711",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T21:54:22Z",
+      "title": "fix(decisions): read any real number as a probability (#701)",
+      "id": 5595728220,
+      "merge_commit": "f86d434e828847a2e5a60abf94ecbdaed306b386",
+      "company": "Amazon/AWS"
     }
   ],
   "selected_case_studies": [
@@ -5297,9 +5339,72 @@
       "id": 5921797872,
       "merge_commit": "de4f0183e78ae043111283f144d16a0d5de8c207",
       "company": "Microsoft"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 558,
+      "url": "https://github.com/awslabs/stickler/pull/558",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T21:45:37Z",
+      "title": "test: harden README defaults and example checks",
+      "id": 5236480406,
+      "merge_commit": "9c78196c0e027ce3103281c4ed31b6e2fa8423a9",
+      "company": "Amazon/AWS"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 694,
+      "url": "https://github.com/awslabs/stickler/pull/694",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T21:49:23Z",
+      "title": "fix(tests): skip the deep JSON nesting tests by capability, not Python version",
+      "id": 5580150963,
+      "merge_commit": "3b07c89699835034ac0ba451c0665381eddcbcd7",
+      "company": "Amazon/AWS"
+    },
+    {
+      "repo": "awslabs/stickler",
+      "owner": "awslabs",
+      "number": 711,
+      "url": "https://github.com/awslabs/stickler/pull/711",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T21:54:22Z",
+      "title": "fix(decisions): read any real number as a probability (#701)",
+      "id": 5595728220,
+      "merge_commit": "f86d434e828847a2e5a60abf94ecbdaed306b386",
+      "company": "Amazon/AWS"
+    },
+    {
+      "repo": "falbany/STDF-Viewer-NG",
+      "owner": "falbany",
+      "number": 75,
+      "url": "https://github.com/falbany/STDF-Viewer-NG/pull/75",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T21:49:51Z",
+      "title": "fix: allow relative filenames in both export dialogs",
+      "id": 5933990795,
+      "merge_commit": "fdf2c81ee4c674798620c01b41ae00d8466a3fe2"
+    },
+    {
+      "repo": "falbany/STDF-Viewer-NG",
+      "owner": "falbany",
+      "number": 77,
+      "url": "https://github.com/falbany/STDF-Viewer-NG/pull/77",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-21T21:36:19Z",
+      "title": "fix: use test flags for filtered and uncached failure markers",
+      "id": 5951303791,
+      "merge_commit": "3a18f6ac8df48cd8adc465eb035139c9dea379a3"
     }
   ],
-  "organization_owned_merged_total": 195,
+  "organization_owned_merged_total": 198,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -5330,7 +5435,7 @@
       "owner": "awslabs",
       "type": "Organization",
       "repository": "awslabs/visual-asset-management-system",
-      "count": 57
+      "count": 60
     },
     {
       "owner": "brekkylab",
@@ -5397,6 +5502,12 @@
       "type": "Organization",
       "repository": "existence-master/Sentient",
       "count": 1
+    },
+    {
+      "owner": "falbany",
+      "type": "User",
+      "repository": "falbany/STDF-Viewer-NG",
+      "count": 2
     },
     {
       "owner": "finos",
@@ -5636,7 +5747,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 218,
+  "public_open_total": 214,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5774,11 +5885,8 @@
     "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/272",
     "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/279",
     "https://github.com/awslabs/social-messaging-agent-runtime-toolkit/pull/282",
-    "https://github.com/awslabs/stickler/pull/558",
     "https://github.com/awslabs/stickler/pull/687",
     "https://github.com/awslabs/stickler/pull/693",
-    "https://github.com/awslabs/stickler/pull/694",
-    "https://github.com/awslabs/stickler/pull/711",
     "https://github.com/awslabs/stickler/pull/712",
     "https://github.com/awslabs/stickler/pull/713",
     "https://github.com/awslabs/stickler/pull/715",
@@ -5877,6 +5985,7 @@
     "https://github.com/supabase/storage/pull/1800",
     "https://github.com/supabase/supabase-js/pull/3022",
     "https://github.com/supabase/supabase-js/pull/3124",
+    "https://github.com/supabase/supabase-js/pull/3125",
     "https://github.com/supabase/supabase/pull/53197",
     "https://github.com/supabase/supabase/pull/55090",
     "https://github.com/vercel/email-prompt/pull/43",
