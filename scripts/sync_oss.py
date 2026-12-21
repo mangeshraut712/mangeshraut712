@@ -252,17 +252,15 @@ def render(text, data, today):
     summary = (f"PRs have landed in **{len({r['company'] for r in rows})} of "
                f"{len({g['company'] for g in data['organizations']})} target groups**. "
                f"Each organization links to its latest merge as of {today:%d %B %Y} (IST).")
-    snapshot = json.loads((ROOT / "data/github-snapshot.json").read_text())
-    yearly = snapshot["ytd"]
+    calendar = json.loads((ROOT / "data/github-public-calendar.json").read_text())
     merged, goal = data["company_total"], data["goal"]
-    contributions = yearly["contributions"]
     summary += (
         "\n\n| Progress | Achieved | Goal |\n"
         "| :--- | ---: | ---: |\n"
         f"| Target organizations · merged PRs | {merged:,} | {goal:,} |\n"
-        f"| {yearly['year']} GitHub contributions | {contributions:,} | 13,000 |\n\n"
+        f"| {calendar['year']} GitHub contributions | {calendar['contributions']:,} | 13,000 |\n\n"
         f"GitHub contributions are calendar activity, not merged PRs. "
-        f"[Contribution snapshot](data/github-snapshot.json) ({snapshot['synced_at'][:10]} UTC) · "
+        f"[GitHub contribution calendar]({calendar['source']}) ({calendar['checked_at'][:10]} UTC) · "
         "[Merge evidence](data/oss-scoreboard.json)."
     )
     text = replace_block(text, "merges", summary)

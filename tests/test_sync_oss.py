@@ -129,6 +129,17 @@ class SyncTests(unittest.TestCase):
             zero = text
         self.assertEqual(set(data["target_open_prs"]), links)
 
+    def test_progress_uses_public_calendar_evidence(self):
+        public = json.loads((ROOT / "data/github-public-calendar.json").read_text())
+        text = (ROOT / "README.md").read_text()
+        updated = render(text, self.data, date.fromisoformat(self.data["checked_on"]))
+        self.assertIn(
+            f"| {public['year']} GitHub contributions | {public['contributions']:,} | 13,000 |",
+            updated,
+        )
+        self.assertIn(f"[GitHub contribution calendar]({public['source']})", updated)
+        self.assertIn(f"({public['checked_at'][:10]} UTC)", updated)
+
     def test_generated_tables_match_evidence_and_survive_refresh(self):
         data = self.data
         text = (ROOT / "README.md").read_text()

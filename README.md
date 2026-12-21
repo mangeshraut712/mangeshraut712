@@ -179,9 +179,9 @@ PRs have landed in **22 of 26 target groups**. Each organization links to its la
 | Progress | Achieved | Goal |
 | :--- | ---: | ---: |
 | Target organizations · merged PRs | 145 | 200 |
-| 2026 GitHub contributions | 10,929 | 13,000 |
+| 2026 GitHub contributions | 11,138 | 13,000 |
 
-GitHub contributions are calendar activity, not merged PRs. [Contribution snapshot](data/github-snapshot.json) (2026-12-21 UTC) · [Merge evidence](data/oss-scoreboard.json).
+GitHub contributions are calendar activity, not merged PRs. [GitHub contribution calendar](https://github.com/users/mangeshraut712/contributions?from=2026-01-01&to=2026-12-31) (2026-12-21 UTC) · [Merge evidence](data/oss-scoreboard.json).
 <!-- merges:end -->
 
 <details>
