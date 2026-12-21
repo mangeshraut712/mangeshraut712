@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-21",
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 237,
-  "total": 237,
-  "company_total": 144,
+  "external_merged_total": 238,
+  "total": 238,
+  "company_total": 145,
   "goal": 200,
   "organizations": [
     {
@@ -200,14 +200,15 @@
     {
       "owner": "NVIDIA",
       "company": "NVIDIA",
-      "count": 6,
+      "count": 7,
       "prs": [
         "https://github.com/NVIDIA/cuda-python/pull/3240",
         "https://github.com/NVIDIA/cuda-python/pull/3241",
         "https://github.com/NVIDIA/cuda-python/pull/3224",
         "https://github.com/NVIDIA/TensorRT-Model-Connect/pull/1863",
         "https://github.com/NVIDIA/TensorRT-Model-Connect/pull/1862",
-        "https://github.com/NVIDIA/cudaq-pulse/pull/1033"
+        "https://github.com/NVIDIA/cudaq-pulse/pull/1033",
+        "https://github.com/NVIDIA/cudaq-pulse/pull/1029"
       ]
     },
     {
@@ -2275,6 +2276,19 @@
       "id": 5868692670,
       "merge_commit": "a6c1843718853bf76b32e0456b8d98fb2460a9f6",
       "company": "Microsoft"
+    },
+    {
+      "repo": "NVIDIA/cudaq-pulse",
+      "owner": "NVIDIA",
+      "number": 1029,
+      "url": "https://github.com/NVIDIA/cudaq-pulse/pull/1029",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-20T21:42:26Z",
+      "title": "Report invalid system-file qudit indices at their fields",
+      "id": 5860591981,
+      "merge_commit": "ca1fb2f81550f01c8fe614909708cfd1659fbc8e",
+      "company": "NVIDIA"
     }
   ],
   "selected_case_studies": [
@@ -5243,9 +5257,22 @@
       "title": "fix(evidence): require shapes for every indexed weight before verification",
       "id": 5934693512,
       "merge_commit": "ac237df462f69fd8e1c26bdf819384fb6d01ca63"
+    },
+    {
+      "repo": "NVIDIA/cudaq-pulse",
+      "owner": "NVIDIA",
+      "number": 1029,
+      "url": "https://github.com/NVIDIA/cudaq-pulse/pull/1029",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-20T21:42:26Z",
+      "title": "Report invalid system-file qudit indices at their fields",
+      "id": 5860591981,
+      "merge_commit": "ca1fb2f81550f01c8fe614909708cfd1659fbc8e",
+      "company": "NVIDIA"
     }
   ],
-  "organization_owned_merged_total": 193,
+  "organization_owned_merged_total": 194,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -5456,7 +5483,7 @@
       "owner": "NVIDIA",
       "type": "Organization",
       "repository": "NVIDIA/cuda-python",
-      "count": 6
+      "count": 7
     },
     {
       "owner": "oceanbase",
@@ -5582,7 +5609,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 201,
+  "public_open_total": 192,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5670,7 +5697,6 @@
     "https://github.com/Comcast/plax/pull/180",
     "https://github.com/IBM/ado/pull/1778",
     "https://github.com/IBM/ado/pull/1779",
-    "https://github.com/IBM/carbon-components-ember/pull/1526",
     "https://github.com/IBM/javacore-analyser/pull/707",
     "https://github.com/IBM/javacore-analyser/pull/708",
     "https://github.com/IBM/javacore-analyser/pull/710",
@@ -5679,7 +5705,6 @@
     "https://github.com/IBM/mcp-context-forge/pull/7745",
     "https://github.com/IBM/mcp-context-forge/pull/7773",
     "https://github.com/NVIDIA/cuda-rust/pull/1644",
-    "https://github.com/NVIDIA/cudaq-pulse/pull/1029",
     "https://github.com/Netflix/dgs-codegen/pull/996",
     "https://github.com/Netflix/hollow/pull/876",
     "https://github.com/Netflix/metaflow-docs/pull/200",
@@ -5770,6 +5795,7 @@
     "https://github.com/meta/astryx/pull/14167",
     "https://github.com/meta/lexical-ios/pull/85",
     "https://github.com/microsoft/FreeHand/pull/808",
+    "https://github.com/microsoft/FreeHand/pull/849",
     "https://github.com/microsoft/LakeBench/pull/147",
     "https://github.com/microsoft/LakeBench/pull/149",
     "https://github.com/microsoft/LakeBench/pull/150",
@@ -5777,14 +5803,16 @@
     "https://github.com/microsoft/LakeBench/pull/152",
     "https://github.com/microsoft/RD-Agent/pull/1575",
     "https://github.com/microsoft/RD-Agent/pull/1576",
+    "https://github.com/microsoft/RD-Agent/pull/1588",
+    "https://github.com/microsoft/RD-Agent/pull/1589",
+    "https://github.com/microsoft/RD-Agent/pull/1590",
+    "https://github.com/microsoft/RD-Agent/pull/1591",
     "https://github.com/microsoft/SandDance/pull/882",
     "https://github.com/microsoft/SandDance/pull/885",
     "https://github.com/microsoft/apm/pull/6763",
     "https://github.com/microsoft/jbpf/pull/137",
     "https://github.com/microsoft/monaco-editor/pull/5552",
     "https://github.com/microsoft/monaco-editor/pull/5665",
-    "https://github.com/microsoft/onnxruntime/pull/34075",
-    "https://github.com/microsoft/onnxruntime/pull/34077",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2170",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2290",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2291",
@@ -5798,6 +5826,8 @@
     "https://github.com/microsoft/vscode-cmake-tools/pull/5255",
     "https://github.com/microsoft/vscode-documentdb/pull/1206",
     "https://github.com/microsoft/vscode-documentdb/pull/1207",
+    "https://github.com/microsoft/vscode-documentdb/pull/1209",
+    "https://github.com/microsoft/vscode-documentdb/pull/1210",
     "https://github.com/microsoft/winget-pkgs/pull/459052",
     "https://github.com/openai/openai-cookbook/pull/3229",
     "https://github.com/openai/openai-cookbook/pull/3246",
