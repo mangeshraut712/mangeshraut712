@@ -580,3 +580,9 @@ The [ledger](../data/oss-scoreboard.json) records **238 public external merges**
 [Microsoft Power Query #444](https://github.com/microsoft/powerquery-language-services/pull/444) allows a zero after the leading decimal point in M numeric literals. GitHub records `mangeshraut712` as the author and the upstream merge at 20:54:59 IST in commit `de4f0183e78ae043111283f144d16a0d5de8c207`. This verifies the merge, not a release or a fresh upstream test run.
 
 The [ledger](../data/oss-scoreboard.json) records **239 public external merges**, **11** short of 250 (95.6%), and **146 target-group merges**, **54** short of 200 (73%). Microsoft accounts for **17** target-group merges. [Microsoft FreeHand #849](https://github.com/microsoft/FreeHand/pull/849) closed unmerged after [#851](https://github.com/microsoft/FreeHand/pull/851) superseded it and did not add an authored merge.
+
+## December 22, 2026 (IST): Stickler and STDF Viewer
+
+GitHub records five public upstream merges authored by `mangeshraut712`: AWS Labs Stickler [#558](https://github.com/awslabs/stickler/pull/558), [#694](https://github.com/awslabs/stickler/pull/694), and [#711](https://github.com/awslabs/stickler/pull/711); and STDF Viewer [#75](https://github.com/falbany/STDF-Viewer-NG/pull/75) and [#77](https://github.com/falbany/STDF-Viewer-NG/pull/77). The [ledger](../data/oss-scoreboard.json) records each exact merge timestamp and commit. This verifies merges, not releases or independent upstream test runs.
+
+The ledger records **244 public external merges** (6 short of 250) and **149 target-group merges** (51 short of 200). Three count toward Amazon/AWS; the two individually owned STDF Viewer merges count only toward the overall total.
