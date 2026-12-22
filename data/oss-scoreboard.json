@@ -5747,7 +5747,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 214,
+  "public_open_total": 213,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -5835,7 +5835,6 @@
     "https://github.com/Comcast/plax/pull/180",
     "https://github.com/IBM/ado/pull/1778",
     "https://github.com/IBM/ado/pull/1779",
-    "https://github.com/IBM/carbon-components-ember/pull/1606",
     "https://github.com/IBM/javacore-analyser/pull/707",
     "https://github.com/IBM/javacore-analyser/pull/708",
     "https://github.com/IBM/javacore-analyser/pull/710",
