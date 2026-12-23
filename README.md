@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8ec3a11abe2855e88ad83a0fc72f6fc7e108537c/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8ec3a11abe2855e88ad83a0fc72f6fc7e108537c/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8ec3a11abe2855e88ad83a0fc72f6fc7e108537c/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/114f90d0c24c162e57d7ccd570e50395ef9f0827/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/114f90d0c24c162e57d7ccd570e50395ef9f0827/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/114f90d0c24c162e57d7ccd570e50395ef9f0827/banner-dark.svg" />
   </picture>
 </p>
 
@@ -89,9 +89,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8ec3a11abe2855e88ad83a0fc72f6fc7e108537c/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8ec3a11abe2855e88ad83a0fc72f6fc7e108537c/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/8ec3a11abe2855e88ad83a0fc72f6fc7e108537c/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/114f90d0c24c162e57d7ccd570e50395ef9f0827/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/114f90d0c24c162e57d7ccd570e50395ef9f0827/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/114f90d0c24c162e57d7ccd570e50395ef9f0827/sequence-dark.svg" />
   </picture>
 </p>
 
