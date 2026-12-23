@@ -94,8 +94,11 @@ def reconcile(data, records, types, today, opened):
     if any(r["url"] in opened for r in records.values()):
         raise ValueError("A pull request cannot be both open and merged")
     old = {r["id"]: r for r in data["external_merge_evidence"]}
-    if old.keys() - records.keys():
-        raise ValueError("Previously verified PRs missing. Review the inventory before publishing.")
+    missing = old.keys() - records.keys()
+    if missing:
+        details = ", ".join(f"{key}: {old[key]['url']}" for key in sorted(missing))
+        raise ValueError(f"Previously verified PRs missing. Review the inventory before publishing. "
+                         f"Missing records ({len(missing)}): {details}")
     # Preserve the target list even when an owner has no merges yet.
     targets = {g["owner"].lower(): g for g in data["organizations"]}
     if len(targets) != len(data["organizations"]):

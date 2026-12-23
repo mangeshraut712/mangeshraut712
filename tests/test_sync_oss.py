@@ -41,6 +41,22 @@ class SyncTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             reconcile(self.data, {}, {}, date.today(), set())
 
+    def test_missing_verified_prs_identify_exact_records_without_mutation(self):
+        data = {"external_merge_evidence": [
+            {"id": 3, "url": "https://github.com/example/project/pull/3"},
+            {"id": 2, "url": "https://github.com/example/project/pull/2"},
+            {"id": 1, "url": "https://github.com/example/project/pull/1"},
+        ]}
+        original = json.dumps(data)
+        records = {2: data["external_merge_evidence"][1]}
+        with self.assertRaisesRegex(ValueError, "Previously verified PRs missing") as caught:
+            reconcile(data, records, {}, date.today(), set())
+        message = str(caught.exception)
+        self.assertIn("1: https://github.com/example/project/pull/1", message)
+        self.assertIn("3: https://github.com/example/project/pull/3", message)
+        self.assertNotIn("https://github.com/example/project/pull/2", message)
+        self.assertEqual(json.dumps(data), original)
+
     def test_concurrent_inventory_change_restarts_from_first_page(self):
         api = Mock(side_effect=[page([pr(1)], 2, "next"), page([pr(2)], 3),
                                 page([pr(1), pr(2), pr(3)], 3)])
