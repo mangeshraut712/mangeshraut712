@@ -1,11 +1,11 @@
 {
-  "checked_on": "2026-12-24",
+  "checked_on": "2026-12-25",
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 280,
-  "total": 280,
-  "company_total": 177,
+  "external_merged_total": 282,
+  "total": 282,
+  "company_total": 179,
   "goal": 200,
   "organizations": [
     {
@@ -176,7 +176,7 @@
     {
       "owner": "microsoft",
       "company": "Microsoft",
-      "count": 30,
+      "count": 32,
       "prs": [
         "https://github.com/microsoft/SandDance/pull/870",
         "https://github.com/microsoft/jbpf/pull/136",
@@ -207,7 +207,9 @@
         "https://github.com/microsoft/openaivec/pull/310",
         "https://github.com/microsoft/openaivec/pull/311",
         "https://github.com/microsoft/openaivec/pull/312",
-        "https://github.com/microsoft/openaivec/pull/322"
+        "https://github.com/microsoft/openaivec/pull/322",
+        "https://github.com/microsoft/openaivec/pull/323",
+        "https://github.com/microsoft/openaivec/pull/329"
       ]
     },
     {
@@ -2736,6 +2738,32 @@
       "title": "fix(pandas): preserve cosine similarity at extreme float32 scales",
       "id": 6026926433,
       "merge_commit": "b53bbbfc8dbdaab51fbece5466fd089175565fe6",
+      "company": "Microsoft"
+    },
+    {
+      "repo": "microsoft/openaivec",
+      "owner": "microsoft",
+      "number": 323,
+      "url": "https://github.com/microsoft/openaivec/pull/323",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-24T17:43:34Z",
+      "title": "fix(spark): preserve numeric and boolean Literal field types",
+      "id": 6027013809,
+      "merge_commit": "da88288b675b48d534261f0ea8145b4fcc52f8d3",
+      "company": "Microsoft"
+    },
+    {
+      "repo": "microsoft/openaivec",
+      "owner": "microsoft",
+      "number": 329,
+      "url": "https://github.com/microsoft/openaivec/pull/329",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-24T17:30:03Z",
+      "title": "fix(pandas): preserve zero-valued Series names when extracting fields",
+      "id": 6029442985,
+      "merge_commit": "e2ce43358e346c43ac083fbc5f4af3c64e267144",
       "company": "Microsoft"
     }
   ],
@@ -6254,9 +6282,35 @@
       "id": 6026926433,
       "merge_commit": "b53bbbfc8dbdaab51fbece5466fd089175565fe6",
       "company": "Microsoft"
+    },
+    {
+      "repo": "microsoft/openaivec",
+      "owner": "microsoft",
+      "number": 323,
+      "url": "https://github.com/microsoft/openaivec/pull/323",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-24T17:43:34Z",
+      "title": "fix(spark): preserve numeric and boolean Literal field types",
+      "id": 6027013809,
+      "merge_commit": "da88288b675b48d534261f0ea8145b4fcc52f8d3",
+      "company": "Microsoft"
+    },
+    {
+      "repo": "microsoft/openaivec",
+      "owner": "microsoft",
+      "number": 329,
+      "url": "https://github.com/microsoft/openaivec/pull/329",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-24T17:30:03Z",
+      "title": "fix(pandas): preserve zero-valued Series names when extracting fields",
+      "id": 6029442985,
+      "merge_commit": "e2ce43358e346c43ac083fbc5f4af3c64e267144",
+      "company": "Microsoft"
     }
   ],
-  "organization_owned_merged_total": 229,
+  "organization_owned_merged_total": 231,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -6455,7 +6509,7 @@
       "owner": "microsoft",
       "type": "Organization",
       "repository": "microsoft/SandDance",
-      "count": 30
+      "count": 32
     },
     {
       "owner": "MoonshotAI",
@@ -6599,7 +6653,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 453,
+  "public_open_total": 451,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
@@ -6990,8 +7044,6 @@
     "https://github.com/microsoft/monaco-editor/pull/5675",
     "https://github.com/microsoft/msvc-code-analysis-action/pull/48",
     "https://github.com/microsoft/msvc-code-analysis-action/pull/49",
-    "https://github.com/microsoft/openaivec/pull/323",
-    "https://github.com/microsoft/openaivec/pull/329",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2170",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2290",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2291",
