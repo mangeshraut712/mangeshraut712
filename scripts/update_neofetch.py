@@ -79,7 +79,7 @@ def age_string(start: date, end: date) -> str:
     # Borrowing the previous month's length instead gave negative days when
     # start fell on a day the short month does not have (Jan 31 to Mar 1).
     months = (end.year - start.year) * 12 + end.month - start.month
-    if end.day < start.day:
+    if end.day < min(start.day, monthrange(end.year, end.month)[1]):
         months -= 1
     year, month = divmod(start.year * 12 + start.month - 1 + months, 12)
     month += 1

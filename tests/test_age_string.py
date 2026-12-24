@@ -23,7 +23,10 @@ MONTH_END = [
     (date(2026, 1, 30), date(2026, 3, 1), "0 years, 1 months, 1 days"),
     (date(2024, 1, 31), date(2024, 3, 1), "0 years, 1 months, 1 days"),
     (date(2026, 3, 31), date(2026, 5, 1), "0 years, 1 months, 1 days"),
-    (date(2024, 2, 29), date(2025, 2, 28), "0 years, 11 months, 30 days"),
+    (date(2024, 2, 29), date(2025, 2, 28), "1 years, 0 months, 0 days"),
+    (date(2026, 1, 31), date(2026, 2, 27), "0 years, 0 months, 27 days"),
+    (date(2026, 1, 31), date(2026, 2, 28), "0 years, 1 months, 0 days"),
+    (date(2024, 1, 31), date(2024, 2, 29), "0 years, 1 months, 0 days"),
     (date(2024, 2, 29), date(2025, 3, 1), "1 years, 0 months, 1 days"),
 ]
 
