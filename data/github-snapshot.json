@@ -1,7 +1,7 @@
 {
   "login": "mangeshraut712",
   "source": "GitHub GraphQL + REST (public owned-repo inventory + all-year contribution calendars)",
-  "synced_at": "2026-12-23T22:17:04Z",
+  "synced_at": "2026-12-24T02:44:05Z",
   "created_at": "2021-11-27",
   "location": "Pune \u00b7 Philadelphia",
   "bio": "Building production systems: speech VAD \u00b7 RAG eval \u00b7 agents \u00b7 full-stack | Open to Software Engineer roles (Pune \u00b7 Philadelphia \u00b7 remote)",
@@ -11,29 +11,29 @@
   "forks_on_owned": 5,
   "followers": 23,
   "following": 0,
-  "contributed_to_repos": 300,
-  "contributions_all_time": 13167,
-  "contributions_rolling_1yr": 11680,
+  "contributed_to_repos": 324,
+  "contributions_all_time": 13226,
+  "contributions_rolling_1yr": 11739,
   "contributions_by_year": {
     "2021": 1,
     "2022": 0,
     "2023": 3,
     "2024": 10,
     "2025": 1633,
-    "2026": 11520
+    "2026": 11579
   },
   "ytd": {
     "year": 2026,
-    "contributions": 11520,
-    "commits": 6707,
-    "pull_requests": 3177,
-    "issues": 394,
+    "contributions": 11579,
+    "commits": 6712,
+    "pull_requests": 3203,
+    "issues": 422,
     "reviews": 597,
     "private": 544,
-    "avg_per_day": "32.27",
+    "avg_per_day": "32.34",
     "best_day": 829,
     "best_date": "Nov 10",
-    "longest_streak_days": 64
+    "longest_streak_days": 65
   },
   "primary_languages": {
     "TypeScript": 18,

@@ -3,8 +3,8 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 269,
-  "total": 269,
+  "external_merged_total": 271,
+  "total": 271,
   "company_total": 170,
   "goal": 200,
   "organizations": [
@@ -6017,6 +6017,30 @@
       "title": "fix(compiler): preserve declaration order for signal initializers",
       "id": 5951305086,
       "merge_commit": "d749b23f6c36ee5da4e148ceffc72af3896dc936"
+    },
+    {
+      "repo": "arhxam/whoburnedmore",
+      "owner": "arhxam",
+      "number": 68,
+      "url": "https://github.com/arhxam/whoburnedmore/pull/68",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-23T23:47:07Z",
+      "title": "fix: abandon incomplete Continue directory discovery",
+      "id": 5848989799,
+      "merge_commit": "e19320f3b62a06d76597ca2c2402547487037a34"
+    },
+    {
+      "repo": "arhxam/whoburnedmore",
+      "owner": "arhxam",
+      "number": 69,
+      "url": "https://github.com/arhxam/whoburnedmore/pull/69",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-23T23:48:41Z",
+      "title": "fix: verify large Claude histories with bounded request retention",
+      "id": 5859701447,
+      "merge_commit": "68bc618c9c833560c475cee12e0e4ae9693e38fd"
     }
   ],
   "organization_owned_merged_total": 220,
@@ -6044,7 +6068,7 @@
       "owner": "arhxam",
       "type": "User",
       "repository": "arhxam/whoburnedmore",
-      "count": 1
+      "count": 3
     },
     {
       "owner": "awslabs",
@@ -6362,7 +6386,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 354,
+  "public_open_total": 352,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/757",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/758",
