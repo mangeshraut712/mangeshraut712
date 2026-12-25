@@ -263,7 +263,7 @@ def render(text, data, today):
         "\n\n| Progress | Achieved | Goal |\n"
         "| :--- | ---: | ---: |\n"
         f"| Target organizations · merged PRs | {merged:,} | {goal:,} |\n"
-        f"| {calendar['year']} GitHub contributions | {calendar['contributions']:,} | 13,000 |\n\n"
+        f"| {calendar['year']} GitHub contributions | {calendar['contributions']:,} | 15,000 |\n\n"
         f"The [GitHub contribution calendar]({calendar['source']}) counts activity across GitHub "
         f"({calendar['checked_at'][:10]} UTC). Each group in the target table links to its latest merge."
     )

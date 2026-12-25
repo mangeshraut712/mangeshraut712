@@ -154,7 +154,7 @@ class SyncTests(unittest.TestCase):
         text = (ROOT / "README.md").read_text()
         updated = render(text, self.data, date.fromisoformat(self.data["checked_on"]))
         self.assertIn(
-            f"| {public['year']} GitHub contributions | {public['contributions']:,} | 13,000 |",
+            f"| {public['year']} GitHub contributions | {public['contributions']:,} | 15,000 |",
             updated,
         )
         self.assertIn(f"[GitHub contribution calendar]({public['source']})", updated)
