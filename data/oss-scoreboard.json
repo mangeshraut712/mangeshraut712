@@ -3,8 +3,8 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 289,
-  "total": 289,
+  "external_merged_total": 290,
+  "total": 290,
   "company_total": 180,
   "goal": 200,
   "organizations": [
@@ -6408,6 +6408,18 @@
       "title": "fix: leave gallery arrow keys to focused media controls",
       "id": 6022201923,
       "merge_commit": "b3a3aac6f435b19f45eda05da1137024db415950"
+    },
+    {
+      "repo": "openvibely/openvibely",
+      "owner": "openvibely",
+      "number": 2317,
+      "url": "https://github.com/openvibely/openvibely/pull/2317",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T07:16:48Z",
+      "title": "Require speech from the current recording before auto-sending a draft",
+      "id": 6022194856,
+      "merge_commit": "11d178d8ef01ec63d21598a3b9725243c646bcac"
     }
   ],
   "organization_owned_merged_total": 232,
@@ -6651,7 +6663,7 @@
       "owner": "openvibely",
       "type": "User",
       "repository": "openvibely/openvibely",
-      "count": 6
+      "count": 7
     },
     {
       "owner": "ProstoAndriuha",
