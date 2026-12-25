@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-12-25",
+  "checked_on": "2026-12-26",
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 290,
-  "total": 290,
+  "external_merged_total": 292,
+  "total": 292,
   "company_total": 180,
   "goal": 200,
   "organizations": [
@@ -6420,9 +6420,33 @@
       "title": "Require speech from the current recording before auto-sending a draft",
       "id": 6022194856,
       "merge_commit": "11d178d8ef01ec63d21598a3b9725243c646bcac"
+    },
+    {
+      "repo": "BasedHardware/omi",
+      "owner": "BasedHardware",
+      "number": 29480,
+      "url": "https://github.com/BasedHardware/omi/pull/29480",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T20:53:33Z",
+      "title": "fix(python): preserve fallback transcripts in Parakeet segments",
+      "id": 5955637484,
+      "merge_commit": "70c7b282a456ef42ed0342466485922a4363b0c9"
+    },
+    {
+      "repo": "BasedHardware/omi",
+      "owner": "BasedHardware",
+      "number": 29481,
+      "url": "https://github.com/BasedHardware/omi/pull/29481",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T20:53:33Z",
+      "title": "fix(go-sdk): retry the final Whisper batch after a failed Stop",
+      "id": 5956337336,
+      "merge_commit": "991dfb05dbd7ddef62495d9abaf90631da027071"
     }
   ],
-  "organization_owned_merged_total": 232,
+  "organization_owned_merged_total": 234,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -6460,6 +6484,12 @@
       "type": "Organization",
       "repository": "awslabs/visual-asset-management-system",
       "count": 71
+    },
+    {
+      "owner": "BasedHardware",
+      "type": "Organization",
+      "repository": "BasedHardware/omi",
+      "count": 2
     },
     {
       "owner": "brekkylab",
@@ -6777,7 +6807,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 391,
+  "public_open_total": 388,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/765",
     "https://github.com/CiscoDevNet/ansible-nd/pull/738",
@@ -7096,7 +7126,6 @@
     "https://github.com/microsoft/vscode-documentdb/pull/1228",
     "https://github.com/microsoft/vscode-documentdb/pull/1229",
     "https://github.com/microsoft/winget-pkgs/pull/459052",
-    "https://github.com/openai/openai-cookbook/pull/3229",
     "https://github.com/openai/openai-cookbook/pull/3246",
     "https://github.com/openai/simple-evals/pull/140",
     "https://github.com/openai/simple-evals/pull/161",
