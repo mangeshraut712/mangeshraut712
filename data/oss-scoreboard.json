@@ -3,8 +3,8 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 283,
-  "total": 283,
+  "external_merged_total": 289,
+  "total": 289,
   "company_total": 180,
   "goal": 200,
   "organizations": [
@@ -6336,6 +6336,78 @@
       "id": 5775683084,
       "merge_commit": "862d5227a1f0a0928d8165f5bc3d7f2e1f4de91a",
       "company": "Anthropic"
+    },
+    {
+      "repo": "openvibely/openvibely",
+      "owner": "openvibely",
+      "number": 2313,
+      "url": "https://github.com/openvibely/openvibely/pull/2313",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T05:46:10Z",
+      "title": "refactor(agentlibrary): share frontmatter parsing for skill preferences",
+      "id": 6022187942,
+      "merge_commit": "2f151ef038c8d91b56dfadbf3633bbb66a145f2d"
+    },
+    {
+      "repo": "openvibely/openvibely",
+      "owner": "openvibely",
+      "number": 2315,
+      "url": "https://github.com/openvibely/openvibely/pull/2315",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T05:44:24Z",
+      "title": "fix: keep managed swarm stages out of bulk task activation",
+      "id": 6022191616,
+      "merge_commit": "4b4a4a42079d9789d658dff2885793639a3a2508"
+    },
+    {
+      "repo": "openvibely/openvibely",
+      "owner": "openvibely",
+      "number": 2316,
+      "url": "https://github.com/openvibely/openvibely/pull/2316",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T05:42:38Z",
+      "title": "fix: keep skill cache metadata outside installed packages",
+      "id": 6022193313,
+      "merge_commit": "c7fb07abc74a86c3f3f1361dad7a9a84014aff69"
+    },
+    {
+      "repo": "openvibely/openvibely",
+      "owner": "openvibely",
+      "number": 2318,
+      "url": "https://github.com/openvibely/openvibely/pull/2318",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T05:35:53Z",
+      "title": "fix: preserve spreadsheet error labels in previews and copied cells",
+      "id": 6022196152,
+      "merge_commit": "350f31d9398501dad6df7f23812a5c359c8b6c2c"
+    },
+    {
+      "repo": "openvibely/openvibely",
+      "owner": "openvibely",
+      "number": 2319,
+      "url": "https://github.com/openvibely/openvibely/pull/2319",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T05:34:14Z",
+      "title": "Preserve JSON source when an escape contains an unpaired surrogate",
+      "id": 6022200727,
+      "merge_commit": "718cc03d4f5213d5be56e956ce55b56fdd636e74"
+    },
+    {
+      "repo": "openvibely/openvibely",
+      "owner": "openvibely",
+      "number": 2320,
+      "url": "https://github.com/openvibely/openvibely/pull/2320",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-25T05:30:01Z",
+      "title": "fix: leave gallery arrow keys to focused media controls",
+      "id": 6022201923,
+      "merge_commit": "b3a3aac6f435b19f45eda05da1137024db415950"
     }
   ],
   "organization_owned_merged_total": 232,
@@ -6574,6 +6646,12 @@
       "type": "Organization",
       "repository": "openai/codex-security",
       "count": 1
+    },
+    {
+      "owner": "openvibely",
+      "type": "User",
+      "repository": "openvibely/openvibely",
+      "count": 6
     },
     {
       "owner": "ProstoAndriuha",

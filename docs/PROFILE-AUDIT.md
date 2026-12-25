@@ -604,3 +604,9 @@ Six previously verified Pulse.js PRs (#97, #98, #100, #103, #104 and #105) are n
 [Microsoft FreeHand #955](https://github.com/microsoft/FreeHand/pull/955) highlights dense terminal search matches in one pass. GitHub records `mangeshraut712` as the author and the upstream merge at 20:07:44 IST in commit `c47a161b4fd736ae8fafe7f2c596bdbc6bfd6a26`. This verifies the merge, not a release or a fresh test run.
 
 The [ledger](../data/oss-scoreboard.json) records **263 currently verifiable public external merges**, including **170 target-group merges** (30 short of 200; 85%). Seven unavailable historical records remain preserved separately.
+
+## December 25, 2026 (IST): External merge inventory checkpoint
+
+GitHub records six distinct public upstream merges authored by `mangeshraut712` and merged by the repository owner in `openvibely/openvibely`: [#2320](https://github.com/openvibely/openvibely/pull/2320), [#2319](https://github.com/openvibely/openvibely/pull/2319), [#2318](https://github.com/openvibely/openvibely/pull/2318), [#2316](https://github.com/openvibely/openvibely/pull/2316), [#2315](https://github.com/openvibely/openvibely/pull/2315), [#2313](https://github.com/openvibely/openvibely/pull/2313). The [ledger](../data/oss-scoreboard.json) preserves each canonical merge time and commit. This is passive merge bookkeeping, not a new contribution assignment or a new independent test run.
+
+The reconciled ledger contains **289 currently verifiable public external merges**; the **target-group subtotal remains 180 of 200** (90%, 20 remaining), and 23 of 26 target groups have verified merges. The six individually owned, non-target merges count only toward the overall total.
