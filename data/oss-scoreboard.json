@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 292,
-  "total": 292,
-  "company_total": 180,
+  "external_merged_total": 293,
+  "total": 293,
+  "company_total": 181,
   "goal": 200,
   "organizations": [
     {
@@ -413,9 +413,10 @@
     {
       "owner": "github",
       "company": "GitHub",
-      "count": 1,
+      "count": 2,
       "prs": [
-        "https://github.com/github/gitignore/pull/4942"
+        "https://github.com/github/gitignore/pull/4942",
+        "https://github.com/github/user-engagement-metrics/pull/5"
       ]
     },
     {
@@ -2780,6 +2781,19 @@
       "id": 5775683084,
       "merge_commit": "862d5227a1f0a0928d8165f5bc3d7f2e1f4de91a",
       "company": "Anthropic"
+    },
+    {
+      "repo": "github/user-engagement-metrics",
+      "owner": "github",
+      "number": 5,
+      "url": "https://github.com/github/user-engagement-metrics/pull/5",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-26T00:16:10Z",
+      "title": "test: cover short and empty final pages in get_user_repos",
+      "id": 6002826455,
+      "merge_commit": "1b8be8b0eda7e439e39a8754a87b9ad370b5d037",
+      "company": "GitHub"
     }
   ],
   "selected_case_studies": [
@@ -6444,9 +6458,22 @@
       "title": "fix(go-sdk): retry the final Whisper batch after a failed Stop",
       "id": 5956337336,
       "merge_commit": "991dfb05dbd7ddef62495d9abaf90631da027071"
+    },
+    {
+      "repo": "github/user-engagement-metrics",
+      "owner": "github",
+      "number": 5,
+      "url": "https://github.com/github/user-engagement-metrics/pull/5",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-26T00:16:10Z",
+      "title": "test: cover short and empty final pages in get_user_repos",
+      "id": 6002826455,
+      "merge_commit": "1b8be8b0eda7e439e39a8754a87b9ad370b5d037",
+      "company": "GitHub"
     }
   ],
-  "organization_owned_merged_total": 234,
+  "organization_owned_merged_total": 235,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -6579,7 +6606,7 @@
       "owner": "github",
       "type": "Organization",
       "repository": "github/gitignore",
-      "count": 1
+      "count": 2
     },
     {
       "owner": "google",
@@ -6807,7 +6834,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 388,
+  "public_open_total": 387,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/765",
     "https://github.com/CiscoDevNet/ansible-nd/pull/738",
@@ -6966,7 +6993,6 @@
     "https://github.com/github/cost-center-automation/pull/63",
     "https://github.com/github/depstubber/pull/36",
     "https://github.com/github/depstubber/pull/37",
-    "https://github.com/github/user-engagement-metrics/pull/5",
     "https://github.com/google-deepmind/formal-conjectures/pull/10467",
     "https://github.com/google-deepmind/loft/pull/12",
     "https://github.com/google-deepmind/loft/pull/14",
