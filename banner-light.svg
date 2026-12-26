@@ -53,7 +53,7 @@
     <tspan x="404" y="94" fill="#555960">·</tspan><tspan x="520" y="94" text-anchor="end" fill="#0066CC" font-weight="700">Account age</tspan><tspan x="528" y="94" fill="#555960">:</tspan><tspan id="uptime_data_light" x="540" fill="#1D1D1F">5 years, 0 months, 29 days</tspan>
     <tspan x="404" y="112" fill="#555960">·</tspan><tspan x="520" y="112" text-anchor="end" fill="#0066CC" font-weight="700">Location</tspan><tspan x="528" y="112" fill="#555960">:</tspan><tspan id="host_data_light" x="540" fill="#1D1D1F">Pune · Philadelphia</tspan>
     <tspan x="404" y="130" fill="#555960">·</tspan><tspan x="520" y="130" text-anchor="end" fill="#0066CC" font-weight="700">Role</tspan><tspan x="528" y="130" fill="#555960">:</tspan><tspan id="role_data_light" x="540" fill="#1D1D1F">Applied AI Engineer</tspan>
-    <tspan x="404" y="148" fill="#555960">·</tspan><tspan x="520" y="148" text-anchor="end" fill="#0066CC" font-weight="700">Target OSS</tspan><tspan x="528" y="148" fill="#555960">:</tspan><tspan x="540" fill="#1D1D1F" id="oss_summary" font-weight="700">55 repos with merges · 405 open PRs</tspan>
+    <tspan x="404" y="148" fill="#555960">·</tspan><tspan x="520" y="148" text-anchor="end" fill="#0066CC" font-weight="700">Target OSS</tspan><tspan x="528" y="148" fill="#555960">:</tspan><tspan x="540" fill="#1D1D1F" id="oss_summary" font-weight="700">55 repos with merges · 404 open PRs</tspan>
     <tspan x="404" y="164" fill="#D2D2D7">───────────────────────────────────────────────────────────────────────────────</tspan>
     <tspan x="404" y="182" fill="#555960">·</tspan><tspan x="520" y="182" text-anchor="end" fill="#0066CC" font-weight="700">Languages</tspan><tspan x="528" y="182" fill="#555960">:</tspan><tspan id="langs_data_light" x="540" fill="#1D1D1F">TypeScript · Python · JavaScript · Lean</tspan>
     <tspan x="404" y="200" fill="#555960">·</tspan><tspan x="520" y="200" text-anchor="end" fill="#0066CC" font-weight="700">AI</tspan><tspan x="528" y="200" fill="#555960">:</tspan><tspan id="focus_ai_data_light" x="540" fill="#1D1D1F">WebRTC VAD · RAG/BM25 · MCP · PyTorch</tspan>
@@ -79,6 +79,6 @@
   <rect x="514" y="448" width="18" height="10" rx="2" fill="#BF5AF2" />
   <rect x="536" y="448" width="18" height="10" rx="2" fill="#64D2FF" />
   <rect x="558" y="448" width="18" height="10" rx="2" fill="#F5F5F7" stroke="#D2D2D7" />
-  <text id="github_as_of" x="600" y="449" fill="#555960" font-family="monospace" font-size="10">GitHub · 2026-12-26 19:03:18Z</text>
-  <text id="wbm_as_of" x="600" y="461" fill="#555960" font-family="monospace" font-size="10">WBM · 2026-12-26 19:03:19Z</text>
+  <text id="github_as_of" x="600" y="449" fill="#555960" font-family="monospace" font-size="10">GitHub · 2026-12-26 22:43:20Z</text>
+  <text id="wbm_as_of" x="600" y="461" fill="#555960" font-family="monospace" font-size="10">WBM · 2026-12-26 22:43:21Z</text>
 </svg>
