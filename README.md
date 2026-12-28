@@ -63,6 +63,7 @@ Open any preview to try the app. Each source link goes to its GitHub repository.
 
 ### Case studies
 
+- **Fleet Desk** · [When is an approved pull request ready?](docs/case-studies/fleet-desk.md) A running check and a passing check can both leave the failure list empty. [Try the sample board](https://mangeshraut712.github.io/fleet-desk/)
 - **Actions Nurse** · [Why did the CLI find the failing test and then crash?](docs/case-studies/actions-nurse.md) I replayed the same two lines with three different line endings. [PR #53](https://github.com/mangeshraut712/actions-nurse/pull/53) · [Follow-up fix](https://github.com/mangeshraut712/actions-nurse/commit/415dae46b2f77ca430bc68c2962109d46b0d2a32)
 - **Google ADK Go** · [How did a stream deadlock with a sibling tool?](docs/case-studies/google-adk-go.md) I turned a reviewer’s mutex example into a regression test. [PR #1980](https://github.com/google/adk-go/pull/1980)
 - **AWS Stickler** · [Why did two decimals match only inside a set?](docs/case-studies/aws-stickler.md) I tested where exact comparison should preserve text, type and nesting. [PR #716](https://github.com/awslabs/stickler/pull/716)
