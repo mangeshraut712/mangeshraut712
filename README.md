@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ce8be4e855f488de2c6963b0f9b95439ad0e2f/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ce8be4e855f488de2c6963b0f9b95439ad0e2f/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ce8be4e855f488de2c6963b0f9b95439ad0e2f/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/23d9414efffe16f08484e174d6e17c5a3c5f32b9/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/23d9414efffe16f08484e174d6e17c5a3c5f32b9/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/23d9414efffe16f08484e174d6e17c5a3c5f32b9/banner-dark.svg" />
   </picture>
 </p>
 
@@ -89,9 +89,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ce8be4e855f488de2c6963b0f9b95439ad0e2f/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ce8be4e855f488de2c6963b0f9b95439ad0e2f/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/c8ce8be4e855f488de2c6963b0f9b95439ad0e2f/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/23d9414efffe16f08484e174d6e17c5a3c5f32b9/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/23d9414efffe16f08484e174d6e17c5a3c5f32b9/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/23d9414efffe16f08484e174d6e17c5a3c5f32b9/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -187,11 +187,11 @@ At the smallest budget, the **762M** model had lower loss than the **1.2B** mode
 <summary>Verified upstream merges, five fixes and the target organizations</summary>
 
 <!-- merges:start -->
-As of 28 December 2026 (IST), the public ledger records [294 verified upstream merges](data/oss-scoreboard.json). Target-org merges span **23 of 26 target groups**.
+As of 28 December 2026 (IST), the public ledger records [299 verified upstream merges](data/oss-scoreboard.json). Target-org merges span **23 of 26 target groups**.
 
 | Progress | Achieved | Goal |
 | :--- | ---: | ---: |
-| Target organizations · merged PRs | 181 | 200 |
+| Target organizations · merged PRs | 182 | 200 |
 | 2026 GitHub contributions | 12,301 | 15,000 |
 
 The [GitHub contribution calendar](https://github.com/users/mangeshraut712/contributions?from=2026-01-01&to=2026-12-31) counts activity across GitHub (2026-12-25 UTC). Each group in the target table links to its latest merge.
@@ -221,7 +221,7 @@ The target table counts each public PR I authored and that merged upstream once,
 <!-- targets:start -->
 | Merged PRs per group | Target organizations · latest merge |
 | ---: | :--- |
-| 71 | [Amazon/AWS](https://github.com/awslabs/stickler/pull/769) |
+| 72 | [Amazon/AWS](https://github.com/awslabs/visual-asset-management-system/pull/3086) |
 | 32 | [Microsoft](https://github.com/microsoft/openaivec/pull/323) |
 | 12 | [AMD](https://github.com/amd/gaia/pull/9882) |
 | 8 | [Apple](https://github.com/apple/pkl-intellij/pull/294) |
