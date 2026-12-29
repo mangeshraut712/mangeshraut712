@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 302,
-  "total": 302,
-  "company_total": 183,
+  "external_merged_total": 303,
+  "total": 303,
+  "company_total": 184,
   "goal": 200,
   "organizations": [
     {
@@ -406,10 +406,11 @@
     {
       "owner": "intel",
       "company": "Intel",
-      "count": 2,
+      "count": 3,
       "prs": [
         "https://github.com/intel/dokimi/pull/705",
-        "https://github.com/intel/llvm/pull/23734"
+        "https://github.com/intel/llvm/pull/23734",
+        "https://github.com/intel/torch-tweak/pull/217"
       ]
     },
     {
@@ -2822,6 +2823,19 @@
       "id": 6027680036,
       "merge_commit": "d79ce23b2932339624b1709fe18c66e528b9d907",
       "company": "Amazon/AWS"
+    },
+    {
+      "repo": "intel/torch-tweak",
+      "owner": "intel",
+      "number": 217,
+      "url": "https://github.com/intel/torch-tweak/pull/217",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-29T13:01:10Z",
+      "title": "fix(logging): restore caller warning filters",
+      "id": 6028134049,
+      "merge_commit": "45a8d512564b8f32e53062d18dce4a6338dacecc",
+      "company": "Intel"
     }
   ],
   "selected_case_studies": [
@@ -6609,9 +6623,22 @@
       "title": "fix: reject malformed grep include globs before searching",
       "id": 6022189704,
       "merge_commit": "f7d78d71e5d88de7ace8a9694b44e9c632a9e45b"
+    },
+    {
+      "repo": "intel/torch-tweak",
+      "owner": "intel",
+      "number": 217,
+      "url": "https://github.com/intel/torch-tweak/pull/217",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-29T13:01:10Z",
+      "title": "fix(logging): restore caller warning filters",
+      "id": 6028134049,
+      "merge_commit": "45a8d512564b8f32e53062d18dce4a6338dacecc",
+      "company": "Intel"
     }
   ],
-  "organization_owned_merged_total": 239,
+  "organization_owned_merged_total": 240,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -6774,7 +6801,7 @@
       "owner": "intel",
       "type": "Organization",
       "repository": "intel/dokimi",
-      "count": 2
+      "count": 3
     },
     {
       "owner": "kaushikharsh99",
@@ -6978,7 +7005,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 432,
+  "public_open_total": 435,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/765",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/766",
@@ -7027,6 +7054,7 @@
     "https://github.com/jpmorganchase/jupyter-fs/pull/428",
     "https://github.com/xai-org/xai-cookbook/pull/105",
     "https://github.com/xai-org/xai-cookbook/pull/106",
+    "https://github.com/xai-org/xai-proto/pull/89",
     "https://github.com/xdevplatform/chat-xdk/pull/78",
     "https://github.com/xdevplatform/samples/pull/221",
     "https://github.com/xdevplatform/samples/pull/222",
@@ -7057,6 +7085,7 @@
     "https://github.com/Comcast/weasel/pull/24",
     "https://github.com/IBM/ado/pull/1778",
     "https://github.com/IBM/ado/pull/1779",
+    "https://github.com/IBM/alchemy-logging/pull/842",
     "https://github.com/IBM/contextforge-web-ui/pull/327",
     "https://github.com/IBM/ibmi-mcp-server/pull/311",
     "https://github.com/IBM/ibmi-mcp-server/pull/314",
@@ -7227,6 +7256,7 @@
     "https://github.com/google-deepmind/mujoco/pull/3801",
     "https://github.com/google-deepmind/mujoco/pull/3804",
     "https://github.com/google-deepmind/mujoco/pull/4244",
+    "https://github.com/google-gemini/cookbook/pull/1715",
     "https://github.com/google/adk-go/pull/1980",
     "https://github.com/google/argh/pull/244",
     "https://github.com/google/argh/pull/245",
@@ -7277,7 +7307,6 @@
     "https://github.com/intel/dokimi/pull/2354",
     "https://github.com/intel/torch-tweak/pull/213",
     "https://github.com/intel/torch-tweak/pull/215",
-    "https://github.com/intel/torch-tweak/pull/217",
     "https://github.com/jpmorganchase/dataquery-sdk/pull/101",
     "https://github.com/jpmorganchase/dataquery-sdk/pull/97",
     "https://github.com/jpmorganchase/jupyter-fs/pull/428",
@@ -7343,6 +7372,7 @@
     "https://github.com/microsoft/monaco-editor/pull/5675",
     "https://github.com/microsoft/msvc-code-analysis-action/pull/48",
     "https://github.com/microsoft/msvc-code-analysis-action/pull/49",
+    "https://github.com/microsoft/openaivec/pull/337",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2170",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2290",
     "https://github.com/microsoft/physical-ai-toolchain/pull/2291",
@@ -7438,6 +7468,7 @@
     "https://github.com/webosose/ares-cli/pull/113",
     "https://github.com/xai-org/xai-cookbook/pull/105",
     "https://github.com/xai-org/xai-cookbook/pull/106",
+    "https://github.com/xai-org/xai-proto/pull/89",
     "https://github.com/xdevplatform/chat-xdk/pull/78",
     "https://github.com/xdevplatform/samples/pull/221",
     "https://github.com/xdevplatform/samples/pull/222",
