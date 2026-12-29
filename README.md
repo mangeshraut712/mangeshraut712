@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/7d8e494047dd9da020d4a1741f65929cbeb4e0c1/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/7d8e494047dd9da020d4a1741f65929cbeb4e0c1/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/7d8e494047dd9da020d4a1741f65929cbeb4e0c1/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/bd5de3cda5d7be3d2c4ab206b60fb0bb541509a0/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/bd5de3cda5d7be3d2c4ab206b60fb0bb541509a0/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/bd5de3cda5d7be3d2c4ab206b60fb0bb541509a0/banner-dark.svg" />
   </picture>
 </p>
 
@@ -90,9 +90,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/7d8e494047dd9da020d4a1741f65929cbeb4e0c1/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/7d8e494047dd9da020d4a1741f65929cbeb4e0c1/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/7d8e494047dd9da020d4a1741f65929cbeb4e0c1/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/bd5de3cda5d7be3d2c4ab206b60fb0bb541509a0/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/bd5de3cda5d7be3d2c4ab206b60fb0bb541509a0/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/bd5de3cda5d7be3d2c4ab206b60fb0bb541509a0/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -188,11 +188,11 @@ At the smallest budget, the **762M** model had lower loss than the **1.2B** mode
 <summary>Verified upstream merges, five fixes and the target organizations</summary>
 
 <!-- merges:start -->
-As of 29 December 2026 (IST), the public ledger records [302 verified upstream merges](data/oss-scoreboard.json). Target-org merges span **23 of 26 target groups**.
+As of 29 December 2026 (IST), the public ledger records [303 verified upstream merges](data/oss-scoreboard.json). Target-org merges span **23 of 26 target groups**.
 
 | Progress | Achieved | Goal |
 | :--- | ---: | ---: |
-| Target organizations · merged PRs | 183 | 200 |
+| Target organizations · merged PRs | 184 | 200 |
 | 2026 GitHub contributions | 12,301 | 15,000 |
 
 The [GitHub contribution calendar](https://github.com/users/mangeshraut712/contributions?from=2026-01-01&to=2026-12-31) counts activity across GitHub (2026-12-25 UTC). Each group in the target table links to its latest merge.
@@ -230,8 +230,8 @@ The target table counts each public PR I authored and that merged upstream once,
 | 6 | [Google](https://github.com/google/dtoolkit/pull/207) |
 | 5 | [IBM](https://github.com/carbon-design-system/carbon/pull/24312) |
 | 4 | [Sarvam AI](https://github.com/sarvamai/sarvam-ai-cookbook/pull/258) |
-| 3 | [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
-| 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [GitHub](https://github.com/github/user-engagement-metrics/pull/5) · [Intel](https://github.com/intel/llvm/pull/23734) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Meta](https://github.com/meta/astryx/pull/14167) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Vercel](https://github.com/vercel/streamdown/pull/792) |
+| 3 | [Intel](https://github.com/intel/torch-tweak/pull/217) · [Walmart](https://github.com/walmartlabs/concord/pull/1428) |
+| 2 | [Comcast](https://github.com/Comcast/fishymetrics/pull/192) · [GitHub](https://github.com/github/user-engagement-metrics/pull/5) · [LG](https://github.com/fosslight/fosslight_util/pull/334) · [Meta](https://github.com/meta/astryx/pull/14167) · [Netflix](https://github.com/Netflix/vmaf/pull/1712) · [Vercel](https://github.com/vercel/streamdown/pull/792) |
 | 1 | [Anthropic](https://github.com/anthropics/buffa/pull/860) · [Moonshot AI](https://github.com/MoonshotAI/kimi-code/pull/2416) · [OpenAI](https://github.com/openai/codex-security/pull/754) · [Samsung](https://github.com/Samsung/CredSweeper/pull/997) · [Supabase](https://github.com/supabase/pg-toolbelt/pull/743) |
 <!-- targets:end -->
 
@@ -239,12 +239,12 @@ The target table counts each public PR I authored and that merged upstream once,
 <summary>First-merge watchlist</summary>
 
 <!-- watchlist:start -->
-**54 open PRs** across groups awaiting their first merge. Select a count to see the live list.
+**55 open PRs** across groups awaiting their first merge. Select a count to see the live list.
 
 | Target group | Open PRs and examples |
 | :--- | :--- |
 | **Cisco** | [32 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests)<br>[terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1011](https://github.com/CiscoTestAutomation/genieparser/pull/1011) · [ChezScheme #1173](https://github.com/cisco/ChezScheme/pull/1173) · [cisco-api-guide-mcp #3](https://github.com/cisco-open/cisco-api-guide-mcp/pull/3) |
-| **SpaceX / xAI** | [19 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests)<br>[xai-cookbook #105](https://github.com/xai-org/xai-cookbook/pull/105) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [k8s-workers #15](https://github.com/anysphere/k8s-workers/pull/15) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
+| **SpaceX / xAI** | [20 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests)<br>[xai-cookbook #105](https://github.com/xai-org/xai-cookbook/pull/105) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [k8s-workers #15](https://github.com/anysphere/k8s-workers/pull/15) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
 | **JPMorgan Chase** | [3 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests)<br>[dataquery-sdk #101](https://github.com/jpmorganchase/dataquery-sdk/pull/101) |
 <!-- watchlist:end -->
 
