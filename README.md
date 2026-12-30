@@ -57,6 +57,8 @@ Open any preview to try the app. Each source link goes to its GitHub repository.
 | Find recurring patterns in local Codex sessions and choose what to share. | [Install Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) |
 | Trace a failed CI job back to the annotation that explains it. | [Replay a failure with Actions Nurse](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) |
 
+Prefer to work offline? The [Contributor Toolkit](https://buymeacoffee.com/mangeshraut/e/619357) is a $25 one-time download with a PR planner, token comparison worksheet and CI triage exercises. All three skills are free.
+
 </details>
 
 ## Engineering
