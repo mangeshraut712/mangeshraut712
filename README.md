@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/806b585cab6c9f5038e76f73bb71759f18c5b66a/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/806b585cab6c9f5038e76f73bb71759f18c5b66a/banner-light.svg" />
-    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/806b585cab6c9f5038e76f73bb71759f18c5b66a/banner-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/48ecaf6e3b810509589f1c44194a825ee9874f4a/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/48ecaf6e3b810509589f1c44194a825ee9874f4a/banner-light.svg" />
+    <img alt="Mangesh Raut · Software engineer working on applied AI and developer tools · Open to work" width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/48ecaf6e3b810509589f1c44194a825ee9874f4a/banner-dark.svg" />
   </picture>
 </p>
 
@@ -90,9 +90,9 @@ In [Incident Desk](https://mangeshraut712.github.io/agent-console/), when messag
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/806b585cab6c9f5038e76f73bb71759f18c5b66a/sequence-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/806b585cab6c9f5038e76f73bb71759f18c5b66a/sequence-light.svg" />
-    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/806b585cab6c9f5038e76f73bb71759f18c5b66a/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/48ecaf6e3b810509589f1c44194a825ee9874f4a/sequence-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/48ecaf6e3b810509589f1c44194a825ee9874f4a/sequence-light.svg" />
+    <img alt="Ignore duplicates and emit consecutive messages. At the default 200-message limit, only a new highest sequence number replaces the lowest buffered one." width="820" src="https://raw.githubusercontent.com/mangeshraut712/mangeshraut712/48ecaf6e3b810509589f1c44194a825ee9874f4a/sequence-dark.svg" />
   </picture>
 </p>
 
@@ -239,11 +239,11 @@ The target table counts each public PR I authored and that merged upstream once,
 <summary>First-merge watchlist</summary>
 
 <!-- watchlist:start -->
-**60 open PRs** across groups awaiting their first merge. Select a count to see the live list.
+**61 open PRs** across groups awaiting their first merge. Select a count to see the live list.
 
 | Target group | Open PRs and examples |
 | :--- | :--- |
-| **Cisco** | [32 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests)<br>[terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1011](https://github.com/CiscoTestAutomation/genieparser/pull/1011) · [ChezScheme #1173](https://github.com/cisco/ChezScheme/pull/1173) · [cisco-api-guide-mcp #3](https://github.com/cisco-open/cisco-api-guide-mcp/pull/3) |
+| **Cisco** | [33 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3ACiscoDevNet+org%3ACiscoTestAutomation+org%3Acisco+org%3Acisco-open&type=pullrequests)<br>[terraform-provider-aci #1525](https://github.com/CiscoDevNet/terraform-provider-aci/pull/1525) · [genieparser #1011](https://github.com/CiscoTestAutomation/genieparser/pull/1011) · [ChezScheme #1173](https://github.com/cisco/ChezScheme/pull/1173) · [cisco-api-guide-mcp #3](https://github.com/cisco-open/cisco-api-guide-mcp/pull/3) |
 | **SpaceX / xAI** | [23 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Axai-org+org%3Axdevplatform+org%3Aanysphere+org%3Acursor&type=pullrequests)<br>[xai-cookbook #105](https://github.com/xai-org/xai-cookbook/pull/105) · [chat-xdk #78](https://github.com/xdevplatform/chat-xdk/pull/78) · [k8s-workers #15](https://github.com/anysphere/k8s-workers/pull/15) · [plugins #1195](https://github.com/cursor/plugins/pull/1195) |
 | **JPMorgan Chase** | [5 open](https://github.com/search?q=is%3Apr+is%3Aopen+is%3Apublic+author%3Amangeshraut712+org%3Ajpmorganchase&type=pullrequests)<br>[dataquery-sdk #101](https://github.com/jpmorganchase/dataquery-sdk/pull/101) |
 <!-- watchlist:end -->
