@@ -53,7 +53,7 @@ Open any preview to try the app. Each source link goes to its GitHub repository.
 
 | Task | Tool |
 | :--- | :--- |
-| Turn a reviewer’s comment into a regression test and a patch. | [Install Merge Guide](https://github.com/mangeshraut712/mangeshs-merge-guide/blob/a28cd0bdccbd0f45b06f81f6a9ab2505905d989e/docs/installer.md) |
+| Turn a reviewer’s comment into a regression test and a patch. | [Install Merge Guide](https://mangeshraut712.github.io/mangeshs-merge-guide/merge-guide/#install) |
 | Find recurring patterns in local Codex sessions and choose what to share. | [Install Codex Insights](https://github.com/mangeshraut712/codex-insights#install-insights) |
 | Trace a failed CI job back to the annotation that explains it. | [Replay a failure with Actions Nurse](https://github.com/mangeshraut712/actions-nurse/blob/2912742614013e4b4b924fbabf899ac2c22afee9/docs/historic-ci-case-study.md#offline-cli-replay) |
 
