@@ -49,7 +49,8 @@ Open any preview to try the app. Each source link goes to its GitHub repository.
 
 ### Developer tools
 
-[Explore the three skills](https://mangeshraut712.github.io/mangeshs-merge-guide/) or start with a task.
+**[Get started with the three free tools](https://mangeshraut712.github.io/mangeshs-merge-guide/start/)** · Trace a failed build, check for an existing fix and review your token use.
+
 
 | Task | Tool |
 | :--- | :--- |
