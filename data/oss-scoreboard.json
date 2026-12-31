@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 307,
-  "total": 307,
-  "company_total": 187,
+  "external_merged_total": 308,
+  "total": 308,
+  "company_total": 188,
   "goal": 200,
   "organizations": [
     {
@@ -317,10 +317,11 @@
     {
       "owner": "fosslight",
       "company": "LG",
-      "count": 2,
+      "count": 3,
       "prs": [
         "https://github.com/fosslight/fosslight_util/pull/328",
-        "https://github.com/fosslight/fosslight_util/pull/334"
+        "https://github.com/fosslight/fosslight_util/pull/334",
+        "https://github.com/fosslight/fosslight_util/pull/346"
       ]
     },
     {
@@ -2878,6 +2879,19 @@
       "id": 6024294986,
       "merge_commit": "f8a95c287fc1456c271b58dd0d71a46708309ffd",
       "company": "Intel"
+    },
+    {
+      "repo": "fosslight/fosslight_util",
+      "owner": "fosslight",
+      "number": 346,
+      "url": "https://github.com/fosslight/fosslight_util/pull/346",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-31T05:18:55Z",
+      "title": "Preserve known source paths when merging YAML entries",
+      "id": 6022752990,
+      "merge_commit": "75477c53cd433b4b83f19f8a35ed19e04a6144cf",
+      "company": "LG"
     }
   ],
   "selected_case_studies": [
@@ -6729,9 +6743,22 @@
       "id": 6024294986,
       "merge_commit": "f8a95c287fc1456c271b58dd0d71a46708309ffd",
       "company": "Intel"
+    },
+    {
+      "repo": "fosslight/fosslight_util",
+      "owner": "fosslight",
+      "number": 346,
+      "url": "https://github.com/fosslight/fosslight_util/pull/346",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-31T05:18:55Z",
+      "title": "Preserve known source paths when merging YAML entries",
+      "id": 6022752990,
+      "merge_commit": "75477c53cd433b4b83f19f8a35ed19e04a6144cf",
+      "company": "LG"
     }
   ],
-  "organization_owned_merged_total": 243,
+  "organization_owned_merged_total": 244,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -6858,7 +6885,7 @@
       "owner": "fosslight",
       "type": "Organization",
       "repository": "fosslight/fosslight_util",
-      "count": 2
+      "count": 3
     },
     {
       "owner": "github",
@@ -7098,7 +7125,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 435,
+  "public_open_total": 434,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/765",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/766",
@@ -7341,7 +7368,6 @@
     "https://github.com/fosslight/fosslight/pull/1196",
     "https://github.com/fosslight/fosslight/pull/1198",
     "https://github.com/fosslight/fosslight/pull/1213",
-    "https://github.com/fosslight/fosslight_util/pull/346",
     "https://github.com/fosslight/fosslight_util/pull/348",
     "https://github.com/github/cost-center-automation/pull/62",
     "https://github.com/github/cost-center-automation/pull/63",
