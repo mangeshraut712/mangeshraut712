@@ -7098,7 +7098,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 436,
+  "public_open_total": 435,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/765",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/766",
@@ -7343,7 +7343,6 @@
     "https://github.com/fosslight/fosslight/pull/1213",
     "https://github.com/fosslight/fosslight_util/pull/346",
     "https://github.com/fosslight/fosslight_util/pull/348",
-    "https://github.com/fosslight/fosslight_util/pull/349",
     "https://github.com/github/cost-center-automation/pull/62",
     "https://github.com/github/cost-center-automation/pull/63",
     "https://github.com/github/depstubber/pull/36",
