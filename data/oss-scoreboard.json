@@ -3,9 +3,9 @@
   "source": "GitHub public pull requests by mangeshraut712, reconciled by author, base repository and PR. Merge evidence includes timestamps and commits.",
   "search_url": "https://github.com/search?q=author%3Amangeshraut712+is%3Apr+is%3Amerged+is%3Apublic+-user%3Amangeshraut712+-user%3Adayx61+-org%3Ahuggingface+-user%3ARoojool&type=pullrequests",
   "scope": "Personal target groups by GitHub owner, including groups with zero merges. Owners in one group share a single count. CodeSync landings excluded.",
-  "external_merged_total": 308,
-  "total": 308,
-  "company_total": 188,
+  "external_merged_total": 309,
+  "total": 309,
+  "company_total": 189,
   "goal": 200,
   "organizations": [
     {
@@ -225,10 +225,11 @@
     {
       "owner": "Netflix",
       "company": "Netflix",
-      "count": 2,
+      "count": 3,
       "prs": [
         "https://github.com/Netflix/dgs-codegen/pull/997",
-        "https://github.com/Netflix/vmaf/pull/1712"
+        "https://github.com/Netflix/vmaf/pull/1712",
+        "https://github.com/Netflix/hollow/pull/910"
       ]
     },
     {
@@ -2892,6 +2893,19 @@
       "id": 6022752990,
       "merge_commit": "75477c53cd433b4b83f19f8a35ed19e04a6144cf",
       "company": "LG"
+    },
+    {
+      "repo": "Netflix/hollow",
+      "owner": "Netflix",
+      "number": 910,
+      "url": "https://github.com/Netflix/hollow/pull/910",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-31T23:49:42Z",
+      "title": "docs: clarify that the Movie layout diagram shows raw values",
+      "id": 6025070900,
+      "merge_commit": "f87c1818bf711f1426522312abdc72693e6a4567",
+      "company": "Netflix"
     }
   ],
   "selected_case_studies": [
@@ -6756,9 +6770,22 @@
       "id": 6022752990,
       "merge_commit": "75477c53cd433b4b83f19f8a35ed19e04a6144cf",
       "company": "LG"
+    },
+    {
+      "repo": "Netflix/hollow",
+      "owner": "Netflix",
+      "number": 910,
+      "url": "https://github.com/Netflix/hollow/pull/910",
+      "author": "mangeshraut712",
+      "merged": true,
+      "merged_at": "2026-12-31T23:49:42Z",
+      "title": "docs: clarify that the Movie layout diagram shows raw values",
+      "id": 6025070900,
+      "merge_commit": "f87c1818bf711f1426522312abdc72693e6a4567",
+      "company": "Netflix"
     }
   ],
-  "organization_owned_merged_total": 244,
+  "organization_owned_merged_total": 245,
   "organization_owned_scope": "Subset of external_merge_evidence whose repository owner has GitHub account type Organization; includes owners outside the company goal.",
   "external_owner_evidence": [
     {
@@ -6981,7 +7008,7 @@
       "owner": "Netflix",
       "type": "Organization",
       "repository": "Netflix/dgs-codegen",
-      "count": 2
+      "count": 3
     },
     {
       "owner": "NVIDIA",
@@ -7238,7 +7265,6 @@
     "https://github.com/Netflix/hollow/pull/876",
     "https://github.com/Netflix/hollow/pull/905",
     "https://github.com/Netflix/hollow/pull/907",
-    "https://github.com/Netflix/hollow/pull/910",
     "https://github.com/Netflix/metaflow-docs/pull/200",
     "https://github.com/Netflix/metaflow-docs/pull/201",
     "https://github.com/Netflix/metaflow-docs/pull/202",
@@ -7539,6 +7565,7 @@
     "https://github.com/microsoft/vscode-documentdb/pull/1229",
     "https://github.com/microsoft/vscode-json-languageservice/pull/454",
     "https://github.com/microsoft/winget-pkgs/pull/459052",
+    "https://github.com/openai/codex-security/pull/4622",
     "https://github.com/openai/simple-evals/pull/140",
     "https://github.com/openai/simple-evals/pull/161",
     "https://github.com/openai/simple-evals/pull/163",
