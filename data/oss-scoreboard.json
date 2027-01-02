@@ -7152,7 +7152,7 @@
   ],
   "count_correction": "Previous total 61 omitted IBM/alchemy-logging#807 and walmartlabs/json-to-simple-graphql-schema#50 from the company allowlist while already including both in the external total.",
   "search_merged_total_before_dayx61_exclusion_checked_on": "2026-11-17",
-  "public_open_total": 438,
+  "public_open_total": 439,
   "first_merge_open_prs": [
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/765",
     "https://github.com/CiscoDevNet/ansible-dcnm/pull/766",
@@ -7336,6 +7336,7 @@
     "https://github.com/apple/swift-distributed-tracing/pull/269",
     "https://github.com/apple/swift-nio/pull/3879",
     "https://github.com/apple/swift-nio/pull/3880",
+    "https://github.com/apple/swift-protobuf/pull/2440",
     "https://github.com/awslabs/amazon-quicksight-embedding-sdk/pull/261",
     "https://github.com/awslabs/amazon-quicksight-embedding-sdk/pull/263",
     "https://github.com/awslabs/amazon-quicksight-embedding-sdk/pull/264",
